@@ -109,10 +109,46 @@ fun balanceChemicalReaction(equation: String): BalancedReactionResult {
     )
 }
 
-private fun splitReactionSide(side: String): List<String> =
-    side.split("+")
+/**
+ * Splits one side of an equation into terms, treating `+` as a term separator
+ * unless it is an ionic charge.
+ *
+ * A `+` is a charge sign when the next non-space character is another `+`
+ * (the separator that follows an ion), a `-`, or the end of the side. That is
+ * what makes equations such as `Fe3+ + 3OH- -> Fe(OH)3` and
+ * `Ag+ + Cl- -> AgCl` balance instead of being split into `Fe3` / `OH-`.
+ * Compact input without spaces (`H2+O2`) still splits, which matches how the
+ * tool is usually typed; genuinely ambiguous input like `Na+Cl-` is read as
+ * two terms, the worse case being an unbalanced equation rather than a wrong one.
+ */
+private fun splitReactionSide(side: String): List<String> {
+    val terms = mutableListOf<String>()
+    val current = StringBuilder()
+    var index = 0
+    while (index < side.length) {
+        val char = side[index]
+        if (char != '+') {
+            current.append(char)
+            index++
+            continue
+        }
+        val nextNonSpace = side.substring(index + 1).firstOrNull { !it.isWhitespace() }
+        val plusIsCharge = nextNonSpace == null || nextNonSpace == '+' || nextNonSpace == '-'
+        when {
+            current.isBlank() -> Unit // stray leading/trailing separator
+            plusIsCharge -> current.append('+')
+            else -> {
+                terms.add(current.toString())
+                current.clear()
+            }
+        }
+        index++
+    }
+    if (current.isNotBlank()) terms.add(current.toString())
+    return terms
         .map { stripLeadingCoefficient(it.trim()) }
         .filter { it.isNotBlank() }
+}
 
 private fun stripLeadingCoefficient(value: String): String =
     value.dropWhile { it.isDigit() }.trim()

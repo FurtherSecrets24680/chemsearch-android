@@ -23,6 +23,9 @@ import java.io.IOException
 
 private val Context.chemSearchSettingsDataStore by preferencesDataStore(name = "chemsearch_settings")
 
+/** Legacy SharedPreferences key, kept stable so the migration can read it. */
+internal const val PREF_COMPOUND_OF_DAY_HIDDEN = "compound_of_day_hidden"
+
 data class AppSettingsSnapshot(
     val isDarkTheme: Boolean,
     val colorScheme: AppColorScheme,
@@ -42,7 +45,8 @@ data class AppSettingsSnapshot(
     val highContrastOutlines: Boolean,
     val cardsEnabled: Boolean,
     val language: AppLanguage,
-    val temperatureUnit: TemperatureUnit = TemperatureUnit.KELVIN
+    val temperatureUnit: TemperatureUnit = TemperatureUnit.KELVIN,
+    val compoundOfDayHidden: Boolean = false
 ) {
     companion object {
         fun fromRawValues(
@@ -64,7 +68,8 @@ data class AppSettingsSnapshot(
             highContrastOutlines: Boolean?,
             cardsEnabled: Boolean?,
             languageKey: String?,
-            temperatureUnitName: String? = null
+            temperatureUnitName: String? = null,
+            compoundOfDayHidden: Boolean? = null
         ): AppSettingsSnapshot =
             AppSettingsSnapshot(
                 isDarkTheme = isDarkTheme ?: false,
@@ -93,7 +98,8 @@ data class AppSettingsSnapshot(
                 cardsEnabled = cardsEnabled ?: false,
                 language = AppLanguage.fromPreferenceKey(languageKey),
                 temperatureUnit = TemperatureUnit.entries.firstOrNull { it.name == temperatureUnitName }
-                    ?: TemperatureUnit.KELVIN
+                    ?: TemperatureUnit.KELVIN,
+                compoundOfDayHidden = compoundOfDayHidden ?: false
             )
     }
 }
@@ -138,7 +144,8 @@ class AppSettingsStore(private val context: Context) {
                 highContrastOutlines = preferences[Keys.HIGH_CONTRAST_OUTLINES],
                 cardsEnabled = preferences[Keys.CARDS_ENABLED],
                 languageKey = preferences[Keys.LANGUAGE],
-                temperatureUnitName = preferences[Keys.TEMPERATURE_UNIT]
+                temperatureUnitName = preferences[Keys.TEMPERATURE_UNIT],
+                compoundOfDayHidden = preferences[Keys.COMPOUND_OF_DAY_HIDDEN]
             )
         }
 
@@ -169,6 +176,7 @@ class AppSettingsStore(private val context: Context) {
             preferences[Keys.CARDS_ENABLED] = prefs.getBoolean("cards_enabled", false)
             preferences[Keys.LANGUAGE] = prefs.getString("language", null) ?: AppLanguage.SYSTEM.preferenceKey
             preferences[Keys.TEMPERATURE_UNIT] = prefs.getString("temperature_unit", null) ?: TemperatureUnit.KELVIN.name
+            preferences[Keys.COMPOUND_OF_DAY_HIDDEN] = prefs.getBoolean(PREF_COMPOUND_OF_DAY_HIDDEN, false)
             preferences[Keys.MIGRATED] = true
         }
     }
@@ -249,6 +257,10 @@ class AppSettingsStore(private val context: Context) {
         dataStore.edit { it[Keys.TEMPERATURE_UNIT] = unit.name }
     }
 
+    suspend fun setCompoundOfDayHidden(hidden: Boolean) {
+        dataStore.edit { it[Keys.COMPOUND_OF_DAY_HIDDEN] = hidden }
+    }
+
     private object Keys {
         val DARK_THEME = booleanPreferencesKey("dark_theme")
         val COLOR_SCHEME = stringPreferencesKey("color_scheme")
@@ -269,6 +281,7 @@ class AppSettingsStore(private val context: Context) {
         val CARDS_ENABLED = booleanPreferencesKey("cards_enabled")
         val LANGUAGE = stringPreferencesKey("language")
         val TEMPERATURE_UNIT = stringPreferencesKey("temperature_unit")
+        val COMPOUND_OF_DAY_HIDDEN = booleanPreferencesKey(PREF_COMPOUND_OF_DAY_HIDDEN)
         val MIGRATED = booleanPreferencesKey("settings_datastore_migrated")
     }
 }

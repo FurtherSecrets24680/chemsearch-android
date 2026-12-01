@@ -61,7 +61,7 @@ fun buildNetworkDiagnosticProbeSpecs(): List<NetworkDiagnosticProbeSpec> =
             NetworkDiagnosticProbeSpec(
                 service = "NCI/CADD Fallback SDF",
                 endpoint = "https://cactus.nci.nih.gov/chemical/structure/water/sdf",
-                headers = mapOf("User-Agent" to "ChemSearch Android")
+                headers = mapOf("User-Agent" to CHEMSEARCH_USER_AGENT)
             )
         )
         add(
@@ -127,6 +127,6 @@ private fun jsonUserAgentHeaders(
     accept: String = "application/json"
 ): Map<String, String> =
     mapOf(
-        "User-Agent" to "ChemSearch/1.0 (Android; github.com/FurtherSecrets24680)",
+        "User-Agent" to CHEMSEARCH_USER_AGENT,
         "Accept" to accept
     )

@@ -86,6 +86,7 @@ import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -1559,25 +1560,6 @@ private fun BondSymbolButton(order: BondOrder, selected: Boolean, onClick: () ->
 }
 
 @Composable
-private fun BenzeneTemplateButton(onClick: () -> Unit) {
-    Surface(
-        modifier = Modifier
-            .size(width = 74.dp, height = 42.dp)
-            .clickable(onClick = onClick),
-        shape = RoundedCornerShape(20.dp),
-        color = MaterialTheme.colorScheme.surfaceVariant.copy(0.28f),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(0.32f))
-    ) {
-        Box(contentAlignment = Alignment.Center) {
-            BenzeneSymbol(
-                tint = MaterialTheme.colorScheme.onSurface.copy(0.78f),
-                modifier = Modifier.size(34.dp)
-            )
-        }
-    }
-}
-
-@Composable
 private fun RingTemplateButton(template: RingTemplate, onClick: () -> Unit) {
     Surface(
         modifier = Modifier
@@ -1757,35 +1739,6 @@ private fun BondSymbol(
                     pathEffect = PathEffect.dashPathEffect(floatArrayOf(size.width * 0.18f, size.width * 0.11f))
                 )
             }
-        }
-    }
-}
-
-@Composable
-private fun BenzeneSymbol(
-    tint: Color,
-    modifier: Modifier = Modifier
-) {
-    Canvas(modifier = modifier) {
-        val radius = size.minDimension * 0.38f
-        val center = Offset(size.width / 2f, size.height / 2f)
-        val points = (0 until 6).map { index ->
-            val angle = (-PI / 2.0) + (2.0 * PI * index / 6.0)
-            Offset(
-                x = center.x + radius * cos(angle).toFloat(),
-                y = center.y + radius * sin(angle).toFloat()
-            )
-        }
-        val stroke = size.minDimension * 0.065f
-        points.indices.forEach { index ->
-            drawLine(tint, points[index], points[(index + 1) % points.size], stroke, StrokeCap.Round)
-        }
-        listOf(0, 2, 4).forEach { index ->
-            val start = points[index]
-            val end = points[(index + 1) % points.size]
-            val inwardStart = start * 0.76f + center * 0.24f
-            val inwardEnd = end * 0.76f + center * 0.24f
-            drawLine(tint, inwardStart, inwardEnd, stroke * 0.72f, StrokeCap.Round)
         }
     }
 }
@@ -2408,7 +2361,7 @@ private fun FloatingStructureSearchButton(
                 enabled = canSearch,
                 modifier = Modifier
                     .weight(1f)
-                    .height(58.dp),
+                    .heightIn(min = 58.dp),
                 shape = RoundedCornerShape(22.dp),
                 colors = ButtonDefaults.buttonColors(
                     containerColor = MaterialTheme.colorScheme.primary,
@@ -2437,7 +2390,7 @@ private fun FloatingStructureSearchButton(
                 )
             }
             Surface(
-                modifier = Modifier.size(58.dp).clickable(onClick = onConfigClick),
+                modifier = Modifier.size(58.dp).clickable(onClick = onConfigClick, role = Role.Button),
                 shape = RoundedCornerShape(22.dp),
                 color = MaterialTheme.colorScheme.surfaceVariant.copy(0.54f),
                 border = BorderStroke(1.dp, MaterialTheme.colorScheme.outline.copy(0.2f))

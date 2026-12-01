@@ -70,7 +70,7 @@ private fun fetchCactusSdf(identifier: String): String {
         .replace("+", "%20")
     val request = Request.Builder()
         .url("https://cactus.nci.nih.gov/chemical/structure/$encoded/sdf")
-        .header("User-Agent", "ChemSearch Android")
+        .header("User-Agent", CHEMSEARCH_USER_AGENT)
         .build()
 
     ApiClient.rawHttp.newCall(request).execute().use { response ->

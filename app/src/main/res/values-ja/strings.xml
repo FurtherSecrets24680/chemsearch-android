@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">閉じる</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">設定</string>
     <string name="ui_clipboard_logs" translatable="true">ログ</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">ネットワーク診断</string>
-    <string name="ui_clipboard_memory" translatable="true">メモリ</string>
     <string name="ui_clipboard_endpoints" translatable="true">エンドポイント</string>
     <string name="ui_complete_ionic_equation" translatable="true">完全イオン式</string>
     <string name="ui_molecular_equation" translatable="true">分子式</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">すべての %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d 項目</string>
-    <string name="ui_error_no_release_tag" translatable="true">リリースタグが見つかりません。</string>
     <string name="ui_error_update_check_failed" translatable="true">更新の確認に失敗しました。</string>
     <string name="ui_error_no_apk_download_link" translatable="true">APKダウンロードリンクが見つかりません。</string>
     <string name="ui_error_update_download_failed" translatable="true">アップデートのダウンロードに失敗しました。</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">最近の検索をクリアしますか？</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">このデバイス上の最近の検索リストが削除されます。</string>
     <string name="ui_clear_all" translatable="true">すべてクリア</string>
-    <string name="ui_synonym" translatable="true">同義語</string>
     <string name="ui_regenerate" translatable="true">再生成</string>
     <string name="ui_no_ghs_classification_available" translatable="true">GHS 分類データはありません。</string>
     <string name="ui_pictograms" translatable="true">ピクトグラム</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">ディレクトリのパス</string>
     <string name="ui_leave_blank_for_default" translatable="true">空欄の場合はデフォルトを使用</string>
     <string name="ui_export_library" translatable="true">ライブラリをエクスポート</string>
-    <string name="ui_chemsearch_molfile" translatable="true">ChemSearch molfile</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">バックアップを現在のライブラリに結合するか、現在のお気に入りとダウンロードをバックアップファイルの内容に置き換えます。</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">カスタムパスを入力するか、空欄のままにしてアプリのデフォルトのキャッシュディレクトリを使用してください。</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">デフォルト: アプリの内部キャッシュ。カスタムパスは書き込み可能である必要があります。</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">設定</string>
-    <string name="ui_settings_2" translatable="true">設定</string>
     <string name="ui_theme_mode" translatable="true">テーマモード</string>
     <string name="ui_color_scheme" translatable="true">配色</string>
     <string name="ui_language">言語</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">言語を適用するためにアプリが再起動します。</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">化合物を検索すると自動的に表示されます</string>
     <string name="ui_chemsearch_app_icon" translatable="true">ChemSearch アプリアイコン</string>
     <string name="ui_move_up" translatable="true">上へ移動</string>
     <string name="ui_move_down" translatable="true">下へ移動</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">法的情報と安全性</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">保存した化合物、オフラインコピー、周期表、化学データベースを開きます。</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">並べ替えモード: 矢印でお気に入りを移動します。</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">矢印をタップしてお気に入りを移動します。</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">カードをタップして開きます。お気に入りはこのデバイスにのみ保存されます。</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">並べ替えモード: 矢印で項目を移動します。</string>
     <string name="ui_no_matches_found" translatable="true">一致するものが見つかりませんでした。</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">マスクされた設定をコピーしました</string>
     <string name="ui_copied_d_lines" translatable="true">%1$d 行をコピーしました</string>
     <string name="ui_diagnostics_copied" translatable="true">診断結果をコピーしました</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">メモリスナップショットをコピーしました</string>
     <string name="ui_all_preferences_wiped" translatable="true">すべての設定を消去しました。アプリを再起動してください。</string>
     <string name="ui_grant_notification_permission" translatable="true">最初に通知の権限を許可してください</string>
     <string name="ui_test_notification_sent" translatable="true">テスト通知を送信しました</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">デバッグ設定</string>
     <string name="ui_sharedpreferences_dump" translatable="true">SharedPreferences ダンプ</string>
     <string name="ui_no_keys_stored" translatable="true">保存されたキーはありません。</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">ライブログ</string>
-    <string name="ui_logs" translatable="true">logs</string>
     <string name="ui_network_diagnostics" translatable="true">ネットワーク診断</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">メモリ情報</string>
     <string name="ui_jvm_heap" translatable="true">JVM ヒープ</string>
     <string name="ui_system_ram" translatable="true">システム RAM</string>
     <string name="ui_low_memory" translatable="true">メモリ不足</string>
-    <string name="ui_memory" translatable="true">メモリ</string>
     <string name="ui_wipe_all_preferences" translatable="true">すべての設定を消去しますか？</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">これにより、従来の設定、暗号化されたキー記録、履歴、お気に入り、デバッグフラグが消去されます。DataStore の設定、Room のダウンロード、キャッシュファイルは削除されません。デバッグ設定は再度解除する必要があります。</string>
     <string name="ui_wipe_now" translatable="true">今すぐ消去</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">今すぐクラッシュ</string>
     <string name="ui_verbose_logging" translatable="true">詳細ログ</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">エンドポイント</string>
     <string name="ui_hide_debug_settings" translatable="true">デバッグ設定を非表示</string>
     <string name="ui_debug_settings_title" translatable="true">デバッグ設定</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Logcat とアプリ内バッファでデバッグ/情報ログ (「ChemSearch」とタグ付けされたログ) を有効にします。エラーは常にキャプチャされます。ノイズを減らすには無効にします。</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">試薬の制限</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">モル比（制限試薬基準）</string>
     <string name="ui_theoretical_yield" translatable="true">理論収率</string>
-    <string name="ui_excess_reactants" translatable="true">過剰反応物</string>
     <string name="ui_target_product" translatable="true">対象の生成物：</string>
     <string name="ui_actual_yield_optional" translatable="true">実際の収率（任意）</string>
     <string name="ui_e_g_1_25" translatable="true">例：1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">デバッグ設定のロックを解除するにはどうすればよいですか?</string>
     <string name="ui_faq_debug_a" translatable="true">About 画面でビルド番号を5回タップします。デバッグ設定は、診断、エンドポイントチェック、ログ、開発テスト用です。</string>
     <string name="ui_frequently_asked_questions" translatable="true">よくある質問</string>
-    <string name="ui_settings_favorites" translatable="true">お気に入り</string>
     <string name="ui_formula_display" translatable="true">数式表示</string>
     <string name="ui_import_settings" translatable="true">設定をインポート</string>
     <string name="ui_live_log_viewer" translatable="true">ライブログビューアー</string>
     <string name="ui_ai_provider_and_keys" translatable="true">AI プロバイダーとキー</string>
-    <string name="ui_dark_mode" translatable="true">ダークモード</string>
     <string name="ui_search_history" translatable="true">履歴を検索</string>
     <string name="ui_autosuggestions" translatable="true">自動提案</string>
     <string name="ui_compact_mode" translatable="true">コンパクトモード</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">画面ごとにさらにコンテンツを表示する</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">穏やかなトランジションとサイズ変更を使用する</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">新しいバージョンが利用可能になったら通知する</string>
-    <string name="ui_subtitle_try_different" translatable="true">別の名前、数式、またはCIDを試してください。</string>
     <string name="ui_subtitle_quick_answers" translatable="true">ChemSearch に関する簡単な回答</string>
     <string name="ui_subtitle_substances_etc" translatable="true">物質、イオン、グループ、反応</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">星の下にあるダウンロードアイコンをタップしてください</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">任意のコンパウンドのスターアイコンをタップ</string>
     <string name="ui_subtitle_throws_exception" translatable="true">テスト用に処理されていない例外を投げます</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM ヒープ+システムRAM</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">AMOLED モード</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">すべての配色の真の黒の背景</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">AMOLEDモードを使用するにはダークモードをオンにしてください</string>
-    <string name="ui_currently_dark" translatable="true">現在はダーク</string>
-    <string name="ui_currently_light" translatable="true">現在ライト</string>
     <string name="ui_structure_view_2d" translatable="true">2D</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">最後に使用したもの</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">エメラルド</string>
     <string name="ui_color_rose" translatable="true">バラ</string>
     <string name="ui_color_amber" translatable="true">アンバー</string>
-    <string name="ui_section_data" translatable="true">データ</string>
     <string name="ui_section_updates" translatable="true">更新</string>
     <string name="ui_reference" translatable="true">参照</string>
     <string name="ui_open" translatable="true">開く</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">記載されている場合、単位体積当たりの質量は標準条件に近いです。</string>
     <string name="ui_trend_melting_point_desc" translatable="true">元素が固体から液体に変化する温度。</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">元素が液体から気体に変化する温度。</string>
-    <string name="ui_trend_variable" translatable="true">不安定な</string>
     <string name="ui_trend_electronegativity" translatable="true">電気陰性度</string>
     <string name="ui_trend_atomic_radius" translatable="true">原子半径</string>
     <string name="ui_trend_ionization_energy" translatable="true">イオン化エネルギー</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d リストされた値 · 範囲 %2$s</string>
     <string name="ui_na" translatable="true">なし</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">正確な</string>
-    <string name="ui_structure_search_similar" translatable="true">似ています</string>
-    <string name="ui_structure_search_contains" translatable="true">以下を含む</string>
-    <string name="ui_structure_search_part_of" translatable="true">の一部</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">同じ構造を見つける</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">近くの2D一致を見つける</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">この図面を含む化合物を検索</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">この図面内の構造を見つける</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">シクロプロパン</string>
-    <string name="ui_ring_cyclobutane" translatable="true">シクロブタン</string>
-    <string name="ui_ring_cyclopentane" translatable="true">シクロペンタン</string>
-    <string name="ui_ring_cyclohexane" translatable="true">シクロヘキサン</string>
-    <string name="ui_ring_cycloheptane" translatable="true">シクロヘプタン</string>
-    <string name="ui_ring_cyclooctane" translatable="true">シクロオクタン</string>
-    <string name="ui_ring_benzene" translatable="true">ベンゼン語</string>
-    <string name="ui_ring_pyridine" translatable="true">ピリジン</string>
-    <string name="ui_ring_furan" translatable="true">フラン</string>
-    <string name="ui_ring_thiophene" translatable="true">チオフェネ</string>
-    <string name="ui_ring_pyrrole" translatable="true">ピロール</string>
-    <string name="ui_ring_imidazole" translatable="true">イミダゾール</string>
-    <string name="ui_ring_oxazole" translatable="true">オキサゾール</string>
-    <string name="ui_ring_thiazole" translatable="true">ティアゾール語</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">エチルチェーン</string>
-    <string name="ui_chain_propyl" translatable="true">プロピルチェーン</string>
-    <string name="ui_chain_butyl" translatable="true">ブチルチェーン</string>
-    <string name="ui_chain_hexyl" translatable="true">ヘキシルチェーン</string>
-    <string name="ui_chain_carbonyl" translatable="true">カルボニル</string>
-    <string name="ui_chain_nitrile" translatable="true">ニトリル</string>
-    <string name="ui_chain_hydroxyl" translatable="true">ヒドロキシル</string>
-    <string name="ui_chain_amino" translatable="true">アミノ</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">PubChem が構造を比較できるように、少なくとも 1 つの結合を追加します。</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">検索する前にすべてのフラグメントを接続します。</string>
-    <string name="ui_structure_warning_large" translatable="true">非常に大きな図面は遅くなるか、PubChemによって拒否される可能性があります。</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">芳香族結合はV2000芳香族結合型4として輸出されています。</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">数式を入力してください</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">「%1$s」付近の数式を解析できませんでした</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">数式を解析できませんでした</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">要素数は0より大きくなければなりません</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">無効な先頭乗数</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">乗算器は数式の後に続く必要があります</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">無効な数式文字 \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">閉じていないグループ</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">一致しない終了グループ</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">PubChem 3D コンフォーマー</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">生成されたフォールバック</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">アンドロイドオフライン先</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">PubChem GHS分類</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">チャージ %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">NCI/CADDリゾルバを使用して %1$s から生成された見積もり。</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">IUPAC名</string>
     <string name="ui_info_iupac_name_body" translatable="true">国際純粋応用化学連合(International Union of Pure and Applied Chemistry)によって割り当てられた系統的な名前。独自に標準的な命名規則を使用して構造を記述する。</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">PubChemが認識するSMILES文字列のみを可視化できます。PubChemにない新しい分子や仮説的な分子は結果を返しません。</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">方程式を入力する方法</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">左側に反応物を、右側に生成物を \'⟶\' で区切って入力します。化合物は \'+\' で区切ります。例: H2 + O2 ⟶ H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">反応物を左に、生成物を右に書き、「⟶」で区切ります。化合物は「+」で区切ります。例: H2 + O2 ⟶ H2O。電荷は式の後に書きます（Fe3+、OH-、2桁以上の電荷は SO4^2-）。</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">係数</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">係数を入力しないでください。アプリが決定します。H2 + O2 ⟶ H2Oであり、2H2 + O2 ⟶ 2H2Oではありません。</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">仕組み</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">バランサーは、要素数カウントの行列を構築し、正確な有理演算を用いてガウス除去を用いて整数係数を求めるシステムを解析します。</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">サポートされる数式</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">括弧付きの標準分子式がサポートされています。例えばCa(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">かっこを含む標準的な分子式に対応しています（例: Ca(OH)2、Al2(SO4)3）。原子数は下付き、電荷は上付きで表示されるため、Fe3+ + 3OH- ⟶ Fe(OH)3 は電荷でも釣り合います。</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">整数ストイチメトリーでバランスをとることができない方程式(例えば、半反応法を必要とする酸化還元反応など)は正しく解けない場合があります。</string>
     <string name="ui_balancer_info_verification_term" translatable="true">認証</string>
     <string name="ui_balancer_info_verification_body" translatable="true">結果の下の要素数表は、原子が保持されていることを示しています。バランスを手動で確認できます。</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">クリーンにする前に、構造を描画またはインポートしてください。</string>
     <string name="ui_error_paste_structure_first" translatable="true">最初にSMILES、InChI、またはmolfileを貼り付けてください。</string>
     <string name="ui_error_no_models_returned" translatable="true">モデルが返されませんでした。既定のモデルを維持します。</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">化合物が見つかりませんでした。別の名前または表記をお試しください。</string>
-    <string name="ui_error_not_found" translatable="true">見つかりません</string>
     <string name="ui_error_could_not_load_compound" translatable="true">化合物を読み込めませんでした (CID %1$d)。</string>
     <string name="ui_error_could_not_clean" translatable="true">この構造をクリーンにできませんでした。</string>
     <string name="ui_error_no_structure_matches" translatable="true">一致する構造は見つかりませんでした。</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">共有結合単位</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">水素結合受容体</string>
     <string name="ui_filter_includes_s" translatable="true">%1$s を含む</string>
-    <string name="ui_filter_no_filters" translatable="true">フィルターなし</string>
     <string name="ui_prop_exact_mass" translatable="true">精密質量</string>
     <string name="ui_saved_search_count_one" translatable="true">保存済みの検索 1 件</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">モノアイソトピック質量</string>
-    <string name="ui_db_summary_ions" translatable="true">イオン</string>
-    <string name="ui_group_period_d" translatable="true">第%1$d族、第%2$d周期</string>
     <string name="ui_prop_count_total" translatable="true">合計%1$d</string>
     <string name="ui_filter_has_ghs" translatable="true">GHSあり</string>
-    <string name="ui_db_summary_reactions" translatable="true">反応</string>
     <string name="ui_prop_hbond_donors" translatable="true">水素結合供与体</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D供与体特徴</string>
     <string name="ui_filter_mw_le_s" translatable="true">分子量 &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">定義済み%1$d</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">有効3Dローター数</string>
-    <string name="ui_db_summary_substances" translatable="true">物質</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">重原子数</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">3Dコンフォーマー数</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">官能基</string>
     <string name="ui_filter_has_3d" translatable="true">3Dあり</string>
     <string name="ui_filter_charge_s" translatable="true">電荷 %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">コンフォーマーRMSD</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">反応物 %1$d</string>
     <string name="ui_add_reactant">反応物を追加</string>
     <string name="ui_predict_reaction">生成物を予測</string>
-    <string name="ui_error_enter_two_reactants">反応物を2つ入力してください。</string>
     <string name="ui_error_enter_reactant" translatable="true">反応物を1つ以上入力してください。</string>
     <string name="ui_pred_rule_decomposition" translatable="true">分解ルール</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">酸素ガス</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">概要をコピーしました</string>
     <string name="ui_consumption_label">%1$s%%消費</string>
     <string name="ui_atom_economy_label">原子経済: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">ChemSearchを開く…</string>
     <string name="ui_widget_random_refresh" translatable="true">新しいランダムな化合物</string>
     <string name="ui_widget_todays_pick" translatable="true">今日の一枚</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">他の化合物は更新をタップ</string>
-    <string name="ui_widget_refresh" translatable="true">更新</string>
     <string name="ui_section_what_to_search" translatable="true">検索する対象</string>
     <string name="ui_section_narrow_by" translatable="true">絞り込み</string>
     <string name="ui_section_properties" translatable="true">特性</string>
     <string name="ui_section_results" translatable="true">結果</string>
     <string name="ui_name_contains" translatable="true">名前に含まれる</string>
     <string name="ui_name_contains_hint" translatable="true">例: acid や benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d個使用中</string>
     <string name="ui_filter_name_contains_s" translatable="true">名前: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">%1$d件表示</string>
     <string name="ui_widget_daily_desc" translatable="true">今日の化合物 - 毎日新しい物質</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">コピーしました</string>
     <string name="ui_copy_row_values" translatable="true">この行のすべての値をコピー</string>
     <string name="ui_structure_search_summary" translatable="true">%1$s モード · 類似度 %2$d%% · %3$d 件</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">%1$s モードを追加</string>
     <string name="ui_structure_search_import_hint" translatable="true">CCO や CC(=O)O などの SMILES、InChI、V2000 MOL ファイルを貼り付け</string>
     <string name="ui_faq_widget_daily_q" translatable="true">2 つのウィジェットの違いは何ですか？</string>
     <string name="ui_faq_widget_daily_a" translatable="true">「今日の化合物」ウィジェットはカレンダーの日付から選択を導き出すため、一日中同じ化合物を表示し、深夜に切り替わります。「ランダムな化合物」ウィジェットはオンデマンドで選択し、更新ボタンを押せばいつでも新しいものに変えられます。</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">1532 物質・211 イオン・122 官能基・326 反応を収録し、すべてオフラインで利用できます。周期表の 118 元素は周期表側に収録されており、2 つのリファレンスが重複することはありません。</string>
     <string name="ui_faq_languages_q" translatable="true">ChemSearch はどの言語に対応していますか？</string>
     <string name="ui_faq_languages_a" translatable="true">インターフェースはベンガル語・デンマーク語・ドイツ語・ギリシャ語・スペイン語・フィンランド語・フランス語・イタリア語・日本語・オランダ語・ノルウェー語・ポーランド語・ポルトガル語・ロシア語・スウェーデン語の 15 言語に完全翻訳されています。設定 > 言語からいつでも変更できます。</string>
-    <string name="ui_whats_new_section_features" translatable="true">新機能</string>
     <string name="ui_section_whats_new" translatable="true">新着情報</string>
-    <string name="ui_whats_new_intro_database" translatable="true">化合物のスペクトルを追加し、化学リファレンスデータベースを大幅に拡充</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">スペクトルデータ: 化合物で PubChem の公開 NMR・IR・質量・UV・ラマンスペクトルを表示するようになりました。</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">拡充された化学データベース</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">材料：575から1532件に拡張。酸、塩、酸化物、鉱石、ポリマー、生体分子、医薬品、染料などを収録。名前、別名、化学式でオフライン検索できます。</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">イオン：108から211件に拡張。一般的な陽イオンと陰イオンを収録。</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">官能基：71から122件に拡張。有機化学のクイックリファレンスに。</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">反応：149から326件に拡張。オフライン反応予測のカバー範囲が広がりました。</string>
-    <string name="ui_whats_new_section_changes" translatable="true">変更</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">カードモード: 既定でオフになり、よりフラットで密度の高いレイアウトになります。設定で再度オンにできます。</string>
     <string name="ui_error_search_not_found_s" translatable="true">「%1$s」に一致するものが PubChem で見つかりません。別の名前や CAS 番号を試すか、綴りを確認してください。</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem が現在リクエストを制限しています。数秒待ってから再試行してください。</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem の応答に時間がかかりすぎました。再試行してください — 非常に複雑なクエリはタイムアウトすることがあります。</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">v%1$s の新着情報</string>
     <string name="ui_trend_top_elements" translatable="true">上位5つの元素</string>
     <string name="ui_compound_of_the_day" translatable="true">本日の化合物</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">本日の化合物</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">検索画面に毎日の注目カードを表示します</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">本日の化合物を閉じる</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">本日の化合物カードを非表示にしました</string>
     <string name="ui_temperature_unit" translatable="true">温度の単位</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">元素の詳細やトレンドの融点・沸点に使用されます</string>
     <string name="ui_copy_formula" translatable="true">化学式をコピー</string>
@@ -1787,13 +1699,42 @@
     <string name="ui_offline_test_mode_footer" translatable="true">結果は決定論的です: 同じ検索は常に同じテスト化合物を返すため、UIの状態を再現できます。このモード中は端末から何も送信されません。</string>
     <string name="ui_offline_test_mode_badge" translatable="true">オフライン</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">オフラインテストモードが有効: この画面のすべての結果は擬似ダミーデータです</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">すべての結果は擬似</string>
     <string name="ui_spectral_information" translatable="true">スペクトル情報</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">PubChem スペクトルを読み込み中...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">出典: PubChem スペクトルコレクション</string>
     <string name="ui_info_spectral_what_body" translatable="true">PubChem に公開されている実験スペクトルを手法別にまとめたもの(NMR、MS、IR、UV、ラマン)。値は原著から引用しているため、装置・溶媒・単位は記録ごとに異なります。</string>
     <string name="ui_info_spectral_why_body" translatable="true">すべての物質に公開スペクトルがあるわけではありません。PubChem にない場合、このセクションは非表示のままですが、物質の PubChem ページで利用可能な情報をすべて確認できます。</string>
+    <plurals name="ui_element_count">
+        <item quantity="other">%1$d 個の元素</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="other">%1$d 行を取得</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="other">%1$d 件の一致</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="other">%1$d 件の一致が見つかりました</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="other">%1$d 件の一致する項目</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="other">%1$d 件のクラッシュレポート</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">アプリ全体の可読性・信頼性・データ安全性の修正</string>
+    <string name="ui_whats_new_section_changes" translatable="true">改善と修正</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">最近の検索、お気に入り、オフライン保存を削除すると、スナックバーに「元に戻す」が表示され、項目が復元されます。</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">反応式の係数合わせが Fe3+ や OH- をイオンとして扱うため、Fe3+ + 3OH- → Fe(OH)3 のような式も係数が合い、電荷は原子数の代わりに上付きで表示されます。</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">元素の色をコントラスト補正したため、水素・炭素・金属がライトテーマでもダークテーマでも見やすくなりました。</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">検索候補はページに重ならず、検索フィールドの直下に表示されます。</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">キャッシュを消去しても、ChemSearch が保存した化合物だけが削除されます（保存先を変更している場合も同様）。</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">各ウィジェットがそれぞれの化合物を開くようになり、画面を回転してもウィジェットやショートカットの検索が繰り返されません。</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">応答が遅い場合は再試行できるタイムアウトとして表示され、保存や検索の失敗にも適切な重要度が付きます。</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">履歴の「7日以内」「30日以内」のグループが境界の日を含むようになりました。</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">お気に入りを変更してもフィルターと並び順がリセットされません。</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">元素ページとデータベース項目ページで戻る矢印が二重に表示されなくなりました。</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">バックアップを復元しても中途半端な設定状態に戻ることはなくなりました。</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">オフラインの化学データベースをバックグラウンドで読み込み、小数点の区切りはどの言語でも統一されます。</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">ランダム化合物ボタンが最後の行を覆わなくなり、TalkBack が各タブを一度だけ読み上げます。</string>
 </resources>

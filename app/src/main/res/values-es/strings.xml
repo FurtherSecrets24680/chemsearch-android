@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Cerrar</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">Preferencias</string>
     <string name="ui_clipboard_logs" translatable="true">Registros</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Diagnóstico de red</string>
-    <string name="ui_clipboard_memory" translatable="true">Memoria</string>
     <string name="ui_clipboard_endpoints" translatable="true">Puntos finales</string>
     <string name="ui_complete_ionic_equation" translatable="true">Completa ecuación iónica</string>
     <string name="ui_molecular_equation" translatable="true">Ecuación molecular</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Todo: %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d entradas</string>
-    <string name="ui_error_no_release_tag" translatable="true">No se encontró etiqueta de lanzamiento.</string>
     <string name="ui_error_update_check_failed" translatable="true">Error al actualizar.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">No se encontró el enlace de descarga APK.</string>
     <string name="ui_error_update_download_failed" translatable="true">Error al actualizar la descarga.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">¿Borrar las búsquedas recientes?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Esto elimina la lista de búsquedas recientes de este dispositivo.</string>
     <string name="ui_clear_all" translatable="true">Borrar todo</string>
-    <string name="ui_synonym" translatable="true">Sinónimo</string>
     <string name="ui_regenerate" translatable="true">Regenerar</string>
     <string name="ui_no_ghs_classification_available" translatable="true">No hay clasificación GHS disponible.</string>
     <string name="ui_pictograms" translatable="true">PICTOGRAMAS</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Ruta del directorio</string>
     <string name="ui_leave_blank_for_default" translatable="true">Déjelo en blanco para usar el valor predeterminado</string>
     <string name="ui_export_library" translatable="true">Exportar biblioteca</string>
-    <string name="ui_chemsearch_molfile" translatable="true">Molfile de ChemSearch</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Combine la copia de seguridad con su biblioteca actual o reemplace los favoritos y descargas actuales con el archivo de copia de seguridad.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Introduzca una ruta personalizada o déjela en blanco para usar el directorio de caché predeterminado de la aplicación.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">Valor predeterminado: caché interna de la aplicación. Las rutas personalizadas deben poder escribirse.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Ajustes</string>
-    <string name="ui_settings_2" translatable="true">Ajustes</string>
     <string name="ui_theme_mode" translatable="true">Modo de tema</string>
     <string name="ui_color_scheme" translatable="true">Esquema de colores</string>
     <string name="ui_language">Idioma</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">La aplicación se reiniciará para aplicar el idioma.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Se muestra automáticamente al buscar un compuesto</string>
     <string name="ui_chemsearch_app_icon" translatable="true">Icono de la app ChemSearch</string>
     <string name="ui_move_up" translatable="true">Subir</string>
     <string name="ui_move_down" translatable="true">Bajar</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">LEGAL Y SEGURIDAD</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Abra los compuestos guardados, las copias sin conexión, la tabla periódica o la base de datos química.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Modo de reordenación: use las flechas para mover los elementos favoritos.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Toque las flechas para mover los favoritos.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Toque una tarjeta para abrirla. Los favoritos se almacenan solo en este dispositivo.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Modo de reordenación: use las flechas para mover los elementos.</string>
     <string name="ui_no_matches_found" translatable="true">No se encontraron coincidencias.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Preferencias enmascaradas copiadas</string>
     <string name="ui_copied_d_lines" translatable="true">Se copiaron %1$d líneas</string>
     <string name="ui_diagnostics_copied" translatable="true">Diagnósticos copiados</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Instantánea de memoria copiada</string>
     <string name="ui_all_preferences_wiped" translatable="true">Se borraron todas las preferencias. Reinicie la aplicación.</string>
     <string name="ui_grant_notification_permission" translatable="true">Conceda primero el permiso de notificaciones</string>
     <string name="ui_test_notification_sent" translatable="true">Notificación de prueba enviada</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">AJUSTES DE DEPURACIÓN</string>
     <string name="ui_sharedpreferences_dump" translatable="true">Volcado de SharedPreferences</string>
     <string name="ui_no_keys_stored" translatable="true">No hay claves almacenadas.</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">Registros en vivo</string>
-    <string name="ui_logs" translatable="true">logs</string>
     <string name="ui_network_diagnostics" translatable="true">Diagnóstico de red</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Información de memoria</string>
     <string name="ui_jvm_heap" translatable="true">Heap de la JVM</string>
     <string name="ui_system_ram" translatable="true">RAM del sistema</string>
     <string name="ui_low_memory" translatable="true">Memoria baja</string>
-    <string name="ui_memory" translatable="true">memoria</string>
     <string name="ui_wipe_all_preferences" translatable="true">¿Borrar todas las preferencias?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Esto borra las preferencias heredadas, los registros de claves cifradas, el historial, los favoritos y las marcas de depuración. Los ajustes de DataStore, las descargas de Room y los archivos de caché no se eliminan. Tendrá que desbloquear los ajustes de depuración de nuevo.</string>
     <string name="ui_wipe_now" translatable="true">Borrar ahora</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Fallar ahora</string>
     <string name="ui_verbose_logging" translatable="true">Registro detallado</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">puntos de conexión</string>
     <string name="ui_hide_debug_settings" translatable="true">Ocultar ajustes de depuración</string>
     <string name="ui_debug_settings_title" translatable="true">Ajustes de depuración</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Habilita los registros de depuración/información (etiquetados \'ChemSearch\') en Logcat y el búfer dentro de la aplicación. Los errores siempre se capturan. Desactivar para reducir el ruido.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Limitando reagente</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">PROPORCIONES MOLARES (respecto al reactivo limitante)</string>
     <string name="ui_theoretical_yield" translatable="true">RENDIMIENTO TEÓRICO</string>
-    <string name="ui_excess_reactants" translatable="true">REACTIVOS EN EXCESO</string>
     <string name="ui_target_product" translatable="true">Producto objetivo:</string>
     <string name="ui_actual_yield_optional" translatable="true">Rendimiento real (opcional)</string>
     <string name="ui_e_g_1_25" translatable="true">p. ej. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">¿Cómo desbloqueo la configuración de depuración?</string>
     <string name="ui_faq_debug_a" translatable="true">Toca el número de construcción en la pantalla Acerca cinco veces. Los ajustes de depuración son para diagnósticos, comprobaciones de endpoints, registros y pruebas de desarrollo.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Preguntas frecuentes</string>
-    <string name="ui_settings_favorites" translatable="true">Favoritos</string>
     <string name="ui_formula_display" translatable="true">Mostrar Fórmula</string>
     <string name="ui_import_settings" translatable="true">Importar ajustes</string>
     <string name="ui_live_log_viewer" translatable="true">Visor de log en vivo</string>
     <string name="ui_ai_provider_and_keys" translatable="true">Proveedor de IA y claves</string>
-    <string name="ui_dark_mode" translatable="true">Modo Oscuro</string>
     <string name="ui_search_history" translatable="true">Historial de búsqueda</string>
     <string name="ui_autosuggestions" translatable="true">Autosugerencias</string>
     <string name="ui_compact_mode" translatable="true">Modo de pacto</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Mostrar más contenido por pantalla</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Usar transiciones de calmer y redimensionar</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Notificar cuando una nueva versión esté disponible</string>
-    <string name="ui_subtitle_try_different" translatable="true">Pruebe un nombre diferente, fórmula o CID.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Respuestas rápidas sobre ChemSearch</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Sustancias, iones, grupos, reacciones</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Toca el icono de descarga debajo de la estrella en cualquier compuesto</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Toca el icono de la estrella en cualquier compuesto</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Arroja excepción no controlada para pruebas</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">Pila JVM + RAM del sistema</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">Modo AMOLED</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">Fondo verdadero negro para cada esquema de colores</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Enciende el modo oscuro para usar el modo AMOLED</string>
-    <string name="ui_currently_dark" translatable="true">Actualmente oscuro</string>
-    <string name="ui_currently_light" translatable="true">Luz actual</string>
     <string name="ui_structure_view_2d" translatable="true">2D</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">Último uso</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Esmeralda</string>
     <string name="ui_color_rose" translatable="true">Rosa</string>
     <string name="ui_color_amber" translatable="true">Ámbar</string>
-    <string name="ui_section_data" translatable="true">Datos</string>
     <string name="ui_section_updates" translatable="true">Actualizaciones</string>
     <string name="ui_reference" translatable="true">Referencia</string>
     <string name="ui_open" translatable="true">Abrir</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Masa por volumen de unidad cerca de las condiciones estándar cuando aparecen.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Temperatura donde el elemento cambia de sólido a líquido.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Temperatura donde el elemento cambia de líquido a gas.</string>
-    <string name="ui_trend_variable" translatable="true">Varias</string>
     <string name="ui_trend_electronegativity" translatable="true">Electronegatividad</string>
     <string name="ui_trend_atomic_radius" translatable="true">Radio atómico</string>
     <string name="ui_trend_ionization_energy" translatable="true">Energía de ionización</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d valores listados · Rango %2$s</string>
     <string name="ui_na" translatable="true">n/a</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Exacto</string>
-    <string name="ui_structure_search_similar" translatable="true">Similar</string>
-    <string name="ui_structure_search_contains" translatable="true">Contiene</string>
-    <string name="ui_structure_search_part_of" translatable="true">Parte de</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Buscar la misma estructura</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Encuentra partidas 2D cerradas</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Buscar compuestos que contengan este dibujo</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Encuentra estructuras dentro de este dibujo</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Ciclo propano</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Ciclobutano</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Cicopentano</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Ciclexano</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Cicleftano</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Ciclooctano</string>
-    <string name="ui_ring_benzene" translatable="true">Benzeno</string>
-    <string name="ui_ring_pyridine" translatable="true">Piridina</string>
-    <string name="ui_ring_furan" translatable="true">Furano</string>
-    <string name="ui_ring_thiophene" translatable="true">Tiofeno</string>
-    <string name="ui_ring_pyrrole" translatable="true">Pirrol</string>
-    <string name="ui_ring_imidazole" translatable="true">Imidazol</string>
-    <string name="ui_ring_oxazole" translatable="true">Oxazol</string>
-    <string name="ui_ring_thiazole" translatable="true">Piazol</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Cadena de etilo</string>
-    <string name="ui_chain_propyl" translatable="true">Cadena de propillo</string>
-    <string name="ui_chain_butyl" translatable="true">Cadena de Butyl</string>
-    <string name="ui_chain_hexyl" translatable="true">Cadena hexyl</string>
-    <string name="ui_chain_carbonyl" translatable="true">Carbonillo</string>
-    <string name="ui_chain_nitrile" translatable="true">Nitrilo</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Hiroxilo</string>
-    <string name="ui_chain_amino" translatable="true">Amino</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Añade al menos un vínculo para que PubChem pueda comparar una estructura.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Conecta todos los fragmentos antes de buscar.</string>
-    <string name="ui_structure_warning_large" translatable="true">Los dibujos muy grandes pueden ser lentos o pueden ser rechazados por PubChem.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Los bonos aromáticos se exportan como bono aromático V2000 tipo 4.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Introduzca una fórmula</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">No se pudo analizar la fórmula cerca de \'%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">No se pudo analizar la fórmula</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">El recuento de elementos debe ser mayor que cero</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Multiplicador principal inválido</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">Multiplicador debe ir seguido de una fórmula</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Carácter de fórmula inválido \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Grupo sin cerrar</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Grupo de cierre no igualado</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">Conformador 3D PubChem</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Fallo generado</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Desconectado de Android primero</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">Clasificación PubChem GHS</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">cobrar %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Se generó estimación a partir de %1$s usando el resolutor NCI/CADD.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">Nombre IUPAC</string>
     <string name="ui_info_iupac_name_body" translatable="true">El nombre sistemático asignado por la Unión Internacional de Química Pura y Aplicada (International Union of Pure and Applied Chemistry).</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Sólo se pueden visualizar las cadenas SMILES reconocidas por PubChem. Las moléculas nuevas o hipotéticas que no estén en PubChem no devolverán ningún resultado.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Cómo introducir ecuaciones</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Tipo de reactivantes a la izquierda y productos a la derecha, separados por \'A\'. Separar los compuestos con \'+\'. Ejemplo: H2 + O2 ► H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Escribe los reactivos a la izquierda y los productos a la derecha, separados por \'⟶\'. Separa los compuestos con \'+\'. Ejemplo: H2 + O2 ⟶ H2O. La carga va después de su fórmula: Fe3+, OH-, o SO4^2- cuando tiene más de un dígito.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Coeficientes</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">No ingrese coeficientes. La aplicación los determina. H2 + O2, no 2H2 + O2, 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Cómo funciona</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">El balanceador construye una matriz de contadores de elementos y resuelve el sistema usando la eliminación Gaussiana con la aritmética racional exacta para encontrar coeficientes enteros.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Fórmulas soportadas</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Se admiten fórmulas moleculares estándar con paréntesis, por ejemplo Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Se admiten fórmulas moleculares estándar con paréntesis, p. ej. Ca(OH)2, Al2(SO4)3. Los recuentos de átomos se muestran como subíndices y las cargas como superíndices, así que Fe3+ + 3OH- ⟶ Fe(OH)3 se ajusta también en carga.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Las ecuaciones que no pueden ser equilibradas por estoichiometria entera (por ejemplo, algunas reacciones redox que requieren un método de media-reacción) pueden no resolverse correctamente.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Verificación</string>
     <string name="ui_balancer_info_verification_body" translatable="true">La tabla de conteo de elementos debajo del resultado muestra que los átomos se conservan. Puede verificar el saldo manualmente.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Dibuja o importa una estructura antes de limpiarla.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Pega primero un SMILES, InChI o molfile.</string>
     <string name="ui_error_no_models_returned" translatable="true">No se devolvieron modelos. Se conservan los predeterminados.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">No se encontró el compuesto químico. Prueba con otro nombre u ortografía.</string>
-    <string name="ui_error_not_found" translatable="true">No encontrado</string>
     <string name="ui_error_could_not_load_compound" translatable="true">No se pudo cargar el compuesto (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">No se pudo limpiar la estructura.</string>
     <string name="ui_error_no_structure_matches" translatable="true">No se encontraron coincidencias de estructura.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Unidades de enlace covalente</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Aceptores de enlaces de hidrógeno</string>
     <string name="ui_filter_includes_s" translatable="true">Incluye %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Sin filtros</string>
     <string name="ui_prop_exact_mass" translatable="true">Masa exacta</string>
     <string name="ui_saved_search_count_one" translatable="true">1 búsqueda guardada</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Masa monoisotópica</string>
-    <string name="ui_db_summary_ions" translatable="true">Iones</string>
-    <string name="ui_group_period_d" translatable="true">Grupo %1$d, periodo %2$d</string>
     <string name="ui_prop_count_total" translatable="true">%1$d en total</string>
     <string name="ui_filter_has_ghs" translatable="true">Tiene GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Reacciones</string>
     <string name="ui_prop_hbond_donors" translatable="true">Donantes de enlaces de hidrógeno</string>
     <string name="ui_prop_donor_features_3d" translatable="true">Características de donantes 3D</string>
     <string name="ui_filter_mw_le_s" translatable="true">MW &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">%1$d definidos</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Rótores 3D efectivos</string>
-    <string name="ui_db_summary_substances" translatable="true">Sustancias</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Número de átomos pesados</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">Número de confórmeros 3D</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Grupos funcionales</string>
     <string name="ui_filter_has_3d" translatable="true">Tiene 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Carga %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">RMSD del confórmero</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Reactivo %1$d</string>
     <string name="ui_add_reactant">Añadir reactivo</string>
     <string name="ui_predict_reaction">Predecir productos</string>
-    <string name="ui_error_enter_two_reactants">Introduce dos reactivos.</string>
     <string name="ui_error_enter_reactant" translatable="true">Introduce al menos un reactivo.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Regla de descomposición</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">gas oxígeno</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Resumen copiado</string>
     <string name="ui_consumption_label">%1$s%% consumido</string>
     <string name="ui_atom_economy_label">Economía atómica: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">Abrir ChemSearch…</string>
     <string name="ui_widget_random_refresh" translatable="true">Nuevo compuesto aleatorio</string>
     <string name="ui_widget_todays_pick" translatable="true">Elección de hoy</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Toca actualizar para otro</string>
-    <string name="ui_widget_refresh" translatable="true">Actualizar</string>
     <string name="ui_section_what_to_search" translatable="true">Qué buscar</string>
     <string name="ui_section_narrow_by" translatable="true">Filtrar por</string>
     <string name="ui_section_properties" translatable="true">Propiedades</string>
     <string name="ui_section_results" translatable="true">Resultados</string>
     <string name="ui_name_contains" translatable="true">El nombre contiene</string>
     <string name="ui_name_contains_hint" translatable="true">p. ej. acid o benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d activos</string>
     <string name="ui_filter_name_contains_s" translatable="true">nombre: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">Mostrar %1$d</string>
     <string name="ui_widget_daily_desc" translatable="true">Compuesto del día - una sustancia nueva cada día</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Copiado</string>
     <string name="ui_copy_row_values" translatable="true">Copiar todos los valores de esta fila</string>
     <string name="ui_structure_search_summary" translatable="true">Modo %1$s · %2$d %% de similitud · %3$d resultados</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">Añadir modo %1$s</string>
     <string name="ui_structure_search_import_hint" translatable="true">Pega SMILES como CCO o CC(=O)O, InChI o un archivo MOL V2000</string>
     <string name="ui_faq_widget_daily_q" translatable="true">¿Cuál es la diferencia entre los dos widgets?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">El widget Compuesto del día obtiene su selección de la fecha del calendario, así que muestra el mismo compuesto todo el día y cambia a medianoche. El widget Compuesto aleatorio elige a demanda: pulsa su botón de actualizar para uno nuevo cuando quieras.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Incluye 1532 sustancias, 211 iones, 122 grupos funcionales y 326 reacciones, todo disponible sin conexión. Los 118 elementos de la tabla periódica viven en la tabla periódica, así que las dos referencias nunca se duplican.</string>
     <string name="ui_faq_languages_q" translatable="true">¿Qué idiomas admite ChemSearch?</string>
     <string name="ui_faq_languages_a" translatable="true">La interfaz viene totalmente traducida a 15 idiomas: bengalí, danés, alemán, griego, español, finés, francés, italiano, japonés, neerlandés, noruego, polaco, portugués, ruso y sueco. Cámbialo cuando quieras en Ajustes > Idioma.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Novedades</string>
     <string name="ui_section_whats_new" translatable="true">Novedades</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Se han añadido espectros de compuestos y se ha ampliado notablemente la base de datos química de referencia</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Datos espectrales: Los compuestos ahora muestran espectros publicados de NMR, IR, masas, UV y Raman de PubChem.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Base de datos química ampliada</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Sustancias: Ampliado de 575 a 1532 entradas, incluyendo ácidos, sales, óxidos, minerales, polímeros, biomoléculas, fármacos, colorantes y más. Busca por nombre, alias o fórmula, totalmente sin conexión.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Iones: Ampliado de 108 a 211 entradas, incluidos cationes y aniones comunes.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Grupos funcionales: Ampliado de 71 a 122 entradas para una referencia rápida de química orgánica.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Reacciones: Ampliado de 149 a 326 entradas, dando al predictor de reacciones sin conexión una cobertura más amplia.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Cambios</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Modo tarjetas: ahora desactivado por defecto para un diseño más plano y denso. Puedes volver a activarlo en Ajustes.</string>
     <string name="ui_error_search_not_found_s" translatable="true">No se encontró ninguna coincidencia para “%1$s” en PubChem. Prueba con otro nombre, un número CAS o revisa la ortografía.</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem está limitando las solicitudes en este momento. Espera unos segundos y vuelve a intentarlo.</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem tardó demasiado en responder. Inténtalo de nuevo — las consultas muy complejas pueden agotar el tiempo.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Novedades de la v%1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Los 5 mejores elementos</string>
     <string name="ui_compound_of_the_day" translatable="true">COMPUESTO DEL DÍA</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Compuesto del día</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Mostrar la tarjeta destacada del día en la pantalla de búsqueda</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Ocultar el compuesto del día</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Tarjeta «Compuesto del día» oculta</string>
     <string name="ui_temperature_unit" translatable="true">Unidad de temperatura</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Se usa para puntos de fusión y ebullición en detalles de elementos y tendencias</string>
     <string name="ui_copy_formula" translatable="true">Copiar fórmula</string>
@@ -1787,14 +1699,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Los resultados son deterministas: la misma búsqueda siempre produce el mismo compuesto de prueba, por lo que los estados de la interfaz son reproducibles. Nada sale del dispositivo mientras este modo esté activo.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">SIN CONEXIÓN</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">El modo de prueba sin conexión está activo: todos los resultados de esta pantalla son datos ficticios simulados</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Todos los resultados son simulados</string>
     <string name="ui_spectral_information" translatable="true">Información espectral</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">Cargando espectros de PubChem...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Fuente: colecciones espectrales de PubChem</string>
     <string name="ui_info_spectral_what_body" translatable="true">Espectros experimentales publicados en PubChem, agrupados por técnica (NMR, MS, IR, UV, Raman). Los valores provienen de la fuente original, por lo que los instrumentos, disolventes y unidades varían entre registros.</string>
     <string name="ui_info_spectral_why_body" translatable="true">No todas las sustancias tienen espectros publicados. Cuando PubChem no tiene ninguno, esta sección permanece oculta; la página de la sustancia en PubChem sigue mostrando todo lo disponible.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d elemento</item>
+        <item quantity="other">%1$d elementos</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d línea capturada</item>
+        <item quantity="other">%1$d líneas capturadas</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d coincidencia</item>
+        <item quantity="other">%1$d coincidencias</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">%1$d coincidencia encontrada</item>
+        <item quantity="other">%1$d coincidencias encontradas</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d entrada coincidente</item>
+        <item quantity="other">%1$d entradas coincidentes</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d informe de fallo</item>
         <item quantity="other">%1$d informes de fallos</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Correcciones de legibilidad, fiabilidad y seguridad de datos en toda la aplicación</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Mejoras y correcciones</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">Al borrar una búsqueda reciente, un favorito o una copia sin conexión, la barra de avisos ofrece «Deshacer» y la entrada vuelve.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">El balanceador trata Fe3+ y OH- como iones, así que ecuaciones como Fe3+ + 3OH- → Fe(OH)3 se ajustan, y las cargas se muestran como superíndices en lugar de recuentos de átomos.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Los colores de los elementos se corrigen en contraste, así que el hidrógeno, el carbono y los metales siguen visibles en temas claro y oscuro.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Las sugerencias de búsqueda se abren justo debajo del campo de búsqueda en lugar de flotar sobre la página.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">Borrar la caché elimina solo los compuestos que guardó ChemSearch, incluso con una carpeta personalizada.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Cada widget de la pantalla de inicio abre su propio compuesto, y girar la pantalla ya no repite una búsqueda de widget o atajo.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Las respuestas lentas se informan como tiempos de espera reintentables, con la gravedad correcta en guardados y búsquedas fallidos.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">Los grupos de 7 y 30 días del historial ahora incluyen su día límite.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Cambiar los favoritos ya no reinicia el filtro ni el orden.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Las páginas de elemento y de entrada de la base de datos ya no muestran dos flechas de vuelta.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Restaurar una copia de seguridad ya no puede recuperar un estado de ajustes a medio aplicar.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">La base de datos sin conexión se carga en segundo plano y los decimales conservan un solo separador en todos los idiomas.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">El botón de compuesto aleatorio ya no cubre la última fila, y TalkBack lee cada pestaña una sola vez.</string>
 </resources>

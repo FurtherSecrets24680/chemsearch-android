@@ -108,7 +108,7 @@ object OfflineTestMode {
     /** Deterministic CID for any query text (stable across runs & devices). */
     fun cidFor(query: String): Long {
         if (query.isBlank()) return pool.first()
-        val hash = query.lowercase().fold(17) { acc, c -> (acc * 31 + c.code) and 0x7FFFFFFF }
+        val hash = query.lowercase(java.util.Locale.ROOT).fold(17) { acc, c -> (acc * 31 + c.code) and 0x7FFFFFFF }
         return pool[hash % pool.size] + (hash % 1000L)
     }
 
@@ -216,7 +216,7 @@ class OfflineTestIntercept(
             "Mock Chemical ${cid % 61}", "Testolone (test)"
         )
         // One deterministic CAS-like number so the CAS row has content.
-        return base + listOf("1%02d-45-6".format((cid % 90) + 10))
+        return base + listOf(String.format(java.util.Locale.US, "1%02d-45-6", (cid % 90) + 10))
     }
 
     suspend fun fetchAdvancedProperties(cid: Long): List<AdvancedPropertyRow> {

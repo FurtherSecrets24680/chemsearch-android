@@ -17,6 +17,7 @@ import androidx.core.content.FileProvider
 import com.furthersecrets.chemsearch.BuildConfig
 import com.furthersecrets.chemsearch.R
 import com.furthersecrets.chemsearch.data.ApiClient
+import com.furthersecrets.chemsearch.data.CHEMSEARCH_USER_AGENT
 import com.furthersecrets.chemsearch.data.UpdateStatus
 import com.furthersecrets.chemsearch.ui.DebugLog
 import kotlinx.coroutines.withContext
@@ -68,7 +69,7 @@ class UpdateRepository(private val context: Context) {
 
         val request = Request.Builder()
             .url(url)
-            .header("User-Agent", "ChemSearch/${BuildConfig.VERSION_NAME} (Android; github.com/FurtherSecrets24680)")
+            .header("User-Agent", CHEMSEARCH_USER_AGENT)
             .build()
 
         ApiClient.rawHttp.newCall(request).execute().use { response ->

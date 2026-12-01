@@ -1,0 +1,10 @@
+Improvements & Fixes
+• Undo for removed history, favourites and offline copies
+• Reaction Balancer balances ions (Fe³⁺, OH⁻)
+• Elemental analysis colours readable in both themes
+• Search suggestions open under the search field
+• Widgets open their own compound; safer cache clearing
+• Slow responses report as retryable timeouts
+• Faster startup: offline database loads in the background
+
+Full changelog: https://github.com/FurtherSecrets24680/chemsearch-android/releases/tag/1.16.6

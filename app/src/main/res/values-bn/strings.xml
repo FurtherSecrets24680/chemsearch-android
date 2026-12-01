@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <string name="ui_chemsearch_2">ChemSearch</string>
     <string name="ui_close">বন্ধ করুন</string>
     <string name="ui_back">পিছনে</string>
@@ -15,7 +15,6 @@
     <string name="ui_clipboard_preferences">অভিরুচি</string>
     <string name="ui_clipboard_logs">লগ</string>
     <string name="ui_clipboard_network_diagnostics">নেটওয়ার্ক ডায়াগনস্টিকস</string>
-    <string name="ui_clipboard_memory">মেমোরি</string>
     <string name="ui_clipboard_endpoints">এন্ডপয়েন্ট</string>
     <string name="ui_complete_ionic_equation">সম্পূর্ণ আয়নীয় সমীকরণ</string>
     <string name="ui_molecular_equation">আণবিক সমীকরণ</string>
@@ -118,7 +117,6 @@
     <string name="ui_search">অনুসন্ধান করুন</string>
     <string name="ui_all_s">সমস্ত %1$s</string>
     <string name="ui_entries_count">%1$d টি এন্ট্রি</string>
-    <string name="ui_error_no_release_tag">কোনও রিলিজ ট্যাগ পাওয়া যায়নি ।</string>
     <string name="ui_error_update_check_failed">আপডেট চেক ব্যর্থ হয়েছে ।</string>
     <string name="ui_error_no_apk_download_link">কোনও APK ডাউনলোড লিঙ্ক পাওয়া যায়নি ।</string>
     <string name="ui_error_update_download_failed">আপডেট ডাউনলোড ব্যর্থ হয়েছে ।</string>
@@ -301,7 +299,6 @@
     <string name="ui_clear_recent_searches">সাম্প্রতিক অনুসন্ধানগুলি সাফ করবেন?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this">এটি এই ডিভাইসে আপনার সাম্প্রতিক অনুসন্ধান তালিকাটি সরিয়ে দেয় ।</string>
     <string name="ui_clear_all">সব পরিষ্কার করুন</string>
-    <string name="ui_synonym">&amp; সমার্থক শব্দ</string>
     <string name="ui_regenerate">পুনর্নির্মাণ করুন</string>
     <string name="ui_no_ghs_classification_available">কোনও GHS শ্রেণীবিভাগ উপলব্ধ নেই ।</string>
     <string name="ui_pictograms">পিক্টোগ্রাম</string>
@@ -359,12 +356,10 @@
     <string name="ui_directory_path">ডিরেক্টরি পাথ</string>
     <string name="ui_leave_blank_for_default">ডিফল্টের জন্য ফাঁকা ছেড়ে দিন</string>
     <string name="ui_export_library">এক্সপোর্ট লাইব্রেরি</string>
-    <string name="ui_chemsearch_molfile">ChemSearch মলফাইল</string>
     <string name="ui_merge_the_backup_with_your_current_library_or">আপনার বর্তমান লাইব্রেরির সাথে ব্যাকআপটি মার্জ করুন, বা ব্যাকআপ ফাইলের সাথে বর্তমান পছন্দসই এবং ডাউনলোডগুলি প্রতিস্থাপন করুন ।</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to">একটি কাস্টম পাথ লিখুন বা ডিফল্ট অ্যাপ ক্যাশে ডিরেক্টরি ব্যবহার করতে ফাঁকা রাখুন ।</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be">ডিফল্ট: অ্যাপের অভ্যন্তরীণ ক্যাশে । কাস্টম পাথগুলি অবশ্যই লিখনযোগ্য হতে হবে ।</string>
     <string name="ui_settings">সেটিংস</string>
-    <string name="ui_settings_2">সেটিংস</string>
     <string name="ui_theme_mode">থিম মোড</string>
     <string name="ui_color_scheme">বর্ণবিন্যাস</string>
     <string name="ui_language">ভাষা</string>
@@ -386,8 +381,6 @@
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">সভেনস্কা</string>
     <string name="ui_language_bengali">বাংলা</string>
-    <string name="ui_language_restart">ভাষা প্রয়োগ করতে অ্যাপটি আবার চালু হবে ।</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound">আপনি যখন কোনও যৌগ অনুসন্ধান করেন তখন স্বয়ংক্রিয়ভাবে দেখানো হয়</string>
     <string name="ui_chemsearch_app_icon">ChemSearch অ্যাপ আইকন</string>
     <string name="ui_move_up">উপরে উঠানো</string>
     <string name="ui_move_down">নিচে যাও</string>
@@ -400,7 +393,6 @@
     <string name="ui_legal_and_safety">আইনি এবং নিরাপত্তা</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table">সংরক্ষিত যৌগ, অফলাইন কপি, পর্যায় সারণী বা রাসায়নিক ডাটাবেস খুলুন ।</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite">রি-অর্ডার মোড: প্রিয় আইটেমগুলি সরানোর জন্য তীর ব্যবহার করুন ।</string>
-    <string name="ui_tap_the_arrows_to_move_favorites">পছন্দের স্থানান্তরের জন্য তীরগুলিতে ট্যাপ করুন ।</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored">খোলার জন্য একটি কার্ডে ট্যাপ করুন । প্রিয় জিনিসগুলো শুধুমাত্র এই ডিভাইসে সংরক্ষণ করা হয় ।</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items">রি-অর্ডার মোড: আইটেমগুলি সরানোর জন্য তীর ব্যবহার করুন ।</string>
     <string name="ui_no_matches_found">অনুরূপ কিছু পাওয়া যায়নি।</string>
@@ -424,7 +416,6 @@
     <string name="ui_copied_masked_prefs">মাস্ক করা প্রিফগুলি কপি করা হয়েছে</string>
     <string name="ui_copied_d_lines">%1$d টি লাইন কপি হয়েছে</string>
     <string name="ui_diagnostics_copied">ডায়াগনস্টিক্স কপি করা হয়েছে</string>
-    <string name="ui_copied_memory_snapshot">অনুলিপি করা মেমরির স্ন্যাপশট</string>
     <string name="ui_all_preferences_wiped">সমস্ত পছন্দ মুছে ফেলা হয়েছে । অ্যাপটি পুনরায় চালু করুন ।</string>
     <string name="ui_grant_notification_permission">প্রথমে নোটিফিকেশনের অনুমতি দিন</string>
     <string name="ui_test_notification_sent">পরীক্ষার বিজ্ঞপ্তি পাঠানো হয়েছে</string>
@@ -434,16 +425,12 @@
     <string name="ui_debug_settings">ডিবাগ সেটিংস</string>
     <string name="ui_sharedpreferences_dump">SharedPreferences ডাম্প</string>
     <string name="ui_no_keys_stored">কোনও কী সংরক্ষণ করা হয়নি ।</string>
-    <string name="ui_prefs">prefs</string>
     <string name="ui_live_logs">লাইভ লগ</string>
-    <string name="ui_logs">লগ</string>
     <string name="ui_network_diagnostics">নেটওয়ার্ক ডায়াগনস্টিকস</string>
-    <string name="ui_network_diagnostics_2">network_diagnostics</string>
     <string name="ui_memory_info">মেমরির তথ্য</string>
     <string name="ui_jvm_heap">JVM হিপ</string>
     <string name="ui_system_ram">সিস্টেম র ‍ ্যাম</string>
     <string name="ui_low_memory">কম মেমরি</string>
-    <string name="ui_memory">মেমোরি</string>
     <string name="ui_wipe_all_preferences">সমস্ত পছন্দ মুছবেন?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history">এটি উত্তরাধিকার পছন্দ, এনক্রিপ্ট করা কী রেকর্ড, ইতিহাস, পছন্দসই এবং ডিবাগ পতাকা পরিষ্কার করে । ডেটাস্টোর সেটিংস, রুম ডাউনলোড এবং ক্যাশে ফাইল মুছে ফেলা হয় না । আপনাকে আবার ডিবাগ সেটিংস আনলক করতে হবে ।</string>
     <string name="ui_wipe_now">এখনই মুছুন</string>
@@ -452,7 +439,6 @@
     <string name="ui_crash_now">এখনই ক্র্যাশ করুন</string>
     <string name="ui_verbose_logging">ক্রিয়াপদ লগিং</string>
     <string name="ui_tag_chemsearch">ট্যাগ: ChemSearch</string>
-    <string name="ui_endpoints">প্রান্তবিন্দু</string>
     <string name="ui_hide_debug_settings">ডিবাগ সেটিংস</string>
     <string name="ui_debug_settings_title">ডিবাগ সেটিংস</string>
     <string name="ui_debug_verbose_logging_body">লগক্যাট এবং ইন-অ্যাপ বাফারে ডিবাগ/তথ্য লগ (ট্যাগ করা\'ChemSearch\') সক্ষম করে । ত্রুটিগুলি সবসময় ধরা পড়ে । শব্দ কমাতে অক্ষম ।</string>
@@ -642,7 +628,6 @@
     <string name="ui_limiting_reagent_label">রিএজেন্টকে সীমাবদ্ধ করা</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent">মোল অনুপাত (রিএজেন্টকে সীমাবদ্ধ করার সাথে সম্পর্কিত)</string>
     <string name="ui_theoretical_yield">তাত্ত্বিক ফলন</string>
-    <string name="ui_excess_reactants">অতিরিক্ত বিক্রিয়ক</string>
     <string name="ui_target_product">লক্ষ্য পণ্য:</string>
     <string name="ui_actual_yield_optional">প্রকৃত ফলন (ঐচ্ছিক)</string>
     <string name="ui_e_g_1_25">যেমন 1.25</string>
@@ -824,12 +809,10 @@
     <string name="ui_faq_debug_q">ডিবাগ সেটিংস কীভাবে আনলক করব?</string>
     <string name="ui_faq_debug_a">About পর্দায় বিল্ড নম্বরে পাঁচবার ট্যাপ করুন। ডিবাগ সেটিংস ডায়াগনস্টিকস, এন্ডপয়েন্ট পরীক্ষা, লগ ও ডেভেলপমেন্ট টেস্টের জন্য।</string>
     <string name="ui_frequently_asked_questions">সাধারণ জিজ্ঞাসা</string>
-    <string name="ui_settings_favorites">প্রিয়</string>
     <string name="ui_formula_display">সূত্র প্রদর্শন</string>
     <string name="ui_import_settings">সেটিংস ইমপোর্ট</string>
     <string name="ui_live_log_viewer">লাইভ লগ ভিউয়ার</string>
     <string name="ui_ai_provider_and_keys">AI প্রোভাইডার ও কী</string>
-    <string name="ui_dark_mode">ডার্ক মোড</string>
     <string name="ui_search_history">অনুসন্ধান ইতিহাস</string>
     <string name="ui_autosuggestions">অটোসাজেশন</string>
     <string name="ui_compact_mode">কমপ্যাক্ট মোড</string>
@@ -904,18 +887,14 @@
     <string name="ui_subtitle_show_more_content">প্রতি পর্দায় বেশি কনটেন্ট দেখান</string>
     <string name="ui_subtitle_use_calmer_transitions">শান্ত ট্রানজিশন ও রিসাইজিং ব্যবহার করুন</string>
     <string name="ui_subtitle_notify_new_version">নতুন সংস্করণ পাওয়া গেলে জানান</string>
-    <string name="ui_subtitle_try_different">ভিন্ন নাম, সূত্র বা CID চেষ্টা করুন।</string>
     <string name="ui_subtitle_quick_answers">ChemSearch সম্পর্কে দ্রুত উত্তর</string>
     <string name="ui_subtitle_substances_etc">পদার্থ, আয়ন, গোষ্ঠী, বিক্রিয়া</string>
     <string name="ui_subtitle_tap_download_icon">যেকোনো যৌগে তারার নিচের ডাউনলোড আইকনে ট্যাপ করুন</string>
-    <string name="ui_subtitle_tap_star_icon">যেকোনো যৌগে তারা আইকনে ট্যাপ করুন</string>
     <string name="ui_subtitle_throws_exception">পরীক্ষার জন্য আনহ্যান্ডলড এক্সেপশন ছোঁড়ে</string>
     <string name="ui_subtitle_jvm_system_ram">JVM হিপ + সিস্টেম RAM</string>
     <string name="ui_amoled_mode">AMOLED মোড</string>
     <string name="ui_amoled_mode_dark_subtitle">প্রতিটি রঙ বিন্যাসে আসল-কালো পটভূমি</string>
     <string name="ui_amoled_mode_light_subtitle">AMOLED মোড ব্যবহারে ডার্ক মোড চালু করুন</string>
-    <string name="ui_currently_dark">এখন ডার্ক</string>
-    <string name="ui_currently_light">এখন লাইট</string>
     <string name="ui_structure_view_2d">2D</string>
     <string name="ui_structure_view_3d">3D</string>
     <string name="ui_structure_view_last_used">শেষ ব্যবহৃত</string>
@@ -940,7 +919,6 @@
     <string name="ui_color_emerald">গাঢ় সবুজ</string>
     <string name="ui_color_rose">গোলাপি</string>
     <string name="ui_color_amber">হলুদ-কমলা</string>
-    <string name="ui_section_data">ডেটা</string>
     <string name="ui_section_updates">আপডেট</string>
     <string name="ui_reference">রেফারেন্স</string>
     <string name="ui_open">খুলুন</string>
@@ -1039,7 +1017,6 @@
     <string name="ui_trend_density_desc">তালিকাভুক্ত হলে আদর্শ অবস্থার কাছে একক আয়তনে ভর।</string>
     <string name="ui_trend_melting_point_desc">মৌলটি কঠিন থেকে তরলে রূপান্তরিত হওয়ার তাপমাত্রা।</string>
     <string name="ui_trend_boiling_point_desc">মৌলটি তরল থেকে গ্যাসে রূপান্তরিত হওয়ার তাপমাত্রা।</string>
-    <string name="ui_trend_variable">ভিন্ন হয়</string>
     <string name="ui_trend_electronegativity">তড়িৎ ঋণাত্মকতা</string>
     <string name="ui_trend_atomic_radius">পারমাণবিক ব্যাসার্ধ</string>
     <string name="ui_trend_ionization_energy">আয়নীকরণ শক্তি</string>
@@ -1052,49 +1029,6 @@
     <string name="ui_no_listed_values">কোনো তালিকাভুক্ত মান নেই</string>
     <string name="ui_trend_summary_footer">%1$d টি তালিকাভুক্ত মান · পরিসর %2$s</string>
     <string name="ui_na">উপলব্ধ নয়</string>
-    <string name="ui_structure_search_exact">সঠিক</string>
-    <string name="ui_structure_search_similar">অনুরূপ</string>
-    <string name="ui_structure_search_contains">অন্তর্ভুক্ত</string>
-    <string name="ui_structure_search_part_of">অংশ</string>
-    <string name="ui_structure_search_exact_desc">একই গঠন খুঁজুন</string>
-    <string name="ui_structure_search_similar_desc">কাছাকাছি 2D মিল খুঁজুন</string>
-    <string name="ui_structure_search_contains_desc">এই আঁকা অন্তর্ভুক্ত যৌগ খুঁজুন</string>
-    <string name="ui_structure_search_part_of_desc">এই আঁকার ভেতরের গঠন খুঁজুন</string>
-    <string name="ui_ring_cyclopropane">সাইক্লোপ্রোপেন</string>
-    <string name="ui_ring_cyclobutane">সাইক্লোবিউটেন</string>
-    <string name="ui_ring_cyclopentane">সাইক্লোপেন্টেন</string>
-    <string name="ui_ring_cyclohexane">সাইক্লোহেক্সেন</string>
-    <string name="ui_ring_cycloheptane">সাইক্লোহেপ্টেন</string>
-    <string name="ui_ring_cyclooctane">সাইক্লোঅক্টেন</string>
-    <string name="ui_ring_benzene">বেনজিন</string>
-    <string name="ui_ring_pyridine">পিরিডিন</string>
-    <string name="ui_ring_furan">ফুরান</string>
-    <string name="ui_ring_thiophene">থায়োফিন</string>
-    <string name="ui_ring_pyrrole">পাইরল</string>
-    <string name="ui_ring_imidazole">ইমিডাজল</string>
-    <string name="ui_ring_oxazole">অক্সাজল</string>
-    <string name="ui_ring_thiazole">থায়াজল</string>
-    <string name="ui_chain_ethyl">ইথাইল শিকল</string>
-    <string name="ui_chain_propyl">প্রোপাইল শিকল</string>
-    <string name="ui_chain_butyl">বিউটাইল শিকল</string>
-    <string name="ui_chain_hexyl">হেক্সাইল শিকল</string>
-    <string name="ui_chain_carbonyl">কার্বনিল</string>
-    <string name="ui_chain_nitrile">নাইট্রাইল</string>
-    <string name="ui_chain_hydroxyl">হাইড্রক্সিল</string>
-    <string name="ui_chain_amino">অ্যামিনো</string>
-    <string name="ui_structure_warning_no_bonds">PubChem যেন গঠন তুলনা করতে পারে সেজন্য অন্তত একটি বন্ধন যোগ করুন।</string>
-    <string name="ui_structure_warning_disconnected">অনুসন্ধানের আগে সব খণ্ড সংযুক্ত করুন।</string>
-    <string name="ui_structure_warning_large">খুব বড় আঁকা ধীর হতে পারে বা PubChem প্রত্যাখ্যান করতে পারে।</string>
-    <string name="ui_structure_warning_aromatic">অ্যারোমেটিক বন্ধন V2000 অ্যারোমেটিক বন্ধন ধরন 4 হিসেবে এক্সপোর্ট হয়।</string>
-    <string name="ui_formula_parser_empty">একটি সূত্র লিখুন</string>
-    <string name="ui_formula_parser_invalid_char">\u0027%1$s\u0027 এর কাছে সূত্র বিশ্লেষণ করা যায়নি</string>
-    <string name="ui_formula_parser_unparseable">সূত্র বিশ্লেষণ করা যায়নি</string>
-    <string name="ui_formula_parser_zero_count">মৌলের সংখ্যা অবশ্যই শূন্যের চেয়ে বেশি হতে হবে</string>
-    <string name="ui_formula_parser_invalid_multiplier">অকার্যকর শুরুর গুণক</string>
-    <string name="ui_formula_parser_multiplier_empty">গুণকের পরে অবশ্যই একটি সূত্র থাকতে হবে</string>
-    <string name="ui_formula_parser_invalid_character">অকার্যকর সূত্র অক্ষর \u0027%1$s\u0027</string>
-    <string name="ui_formula_parser_unclosed_group">অবদ্ধ গ্রুপ</string>
-    <string name="ui_formula_parser_unmatched_group">অমিল বন্ধ গ্রুপ</string>
     <string name="ui_structure_status_pubchem_3d">PubChem 3D কনফরমার</string>
     <string name="ui_structure_status_generated_fallback">তৈরি করা ফলব্যাক</string>
     <string name="ui_structure_status_unavailable">গঠন অনুপলব্ধ</string>
@@ -1107,8 +1041,6 @@
     <string name="ui_source_pubchem_pug_view">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver">NCI/CADD রিজলভার</string>
     <string name="ui_source_unece_ghs">UNECE GHS</string>
-    <string name="ui_source_android_offline_first">Android Offline First</string>
-    <string name="ui_source_pubchem_ghs">PubChem GHS শ্রেণিবিন্যাস</string>
     <string name="ui_credit_github_repository">GitHub রিপোজিটরি</string>
     <string name="ui_credit_latest_release">সর্বশেষ রিলিজ</string>
     <string name="ui_credit_wiki">উইকি</string>
@@ -1190,7 +1122,6 @@
     <string name="ui_structure_of">%1$s এর গঠন</string>
     <string name="ui_mw">আণবিক ভর %1$s</string>
     <string name="ui_charge_value">চার্জ %1$s</string>
-    <string name="ui_sdf_fallback_message">NCI/CADD রিজলভার ব্যবহার করে %1$s থেকে তৈরি অনুমান।</string>
     <string name="ui_info_iupac_name">IUPAC নাম</string>
     <string name="ui_info_iupac_name_body">আন্তর্জাতিক বিশুদ্ধ ও ফলিত রসায়ন সংস্থা প্রদত্ত পদ্ধতিগত নাম। আদর্শ নামকরণ রীতি ব্যবহার করে গঠনটিকে অনন্যভাবে বর্ণনা করে।</string>
     <string name="ui_info_cid">CID</string>
@@ -1480,13 +1411,13 @@
     <string name="ui_smiles_info_chirality_body">SMILES এ @ এবং @@ চিহ্ন স্টেরিওকেন্দ্র নির্দেশ করে। ভিজ্যুয়ালাইজার আদর্শ ও আইসোমেরিক উভয় SMILES সামলায়।</string>
     <string name="ui_smiles_info_limitations_body">শুধু PubChem স্বীকৃত SMILES স্ট্রিং ভিজ্যুয়ালাইজ করা যায়। PubChem এ না থাকা নতুন বা কল্পিত অণু থেকে কোনো ফল আসবে না।</string>
     <string name="ui_balancer_info_how_to_enter_term">সমীকরণ কীভাবে লিখবেন</string>
-    <string name="ui_balancer_info_how_to_enter_body">বিক্রিয়ক বামে ও উৎপাদ ডানে লিখুন, মাঝে \u0027⟶\u0027 দিন। যৌগগুলি \u0027+\u0027 দিয়ে আলাদা করুন। উদাহরণ: H2 + O2 ⟶ H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">বিক্রিয়ক বাঁদিকে ও উৎপাদ ডানদিকে লিখুন, মাঝে \'⟶\' দিন। যৌগগুলো \'+\' দিয়ে আলাদা করুন। উদাহরণ: H2 + O2 ⟶ H2O। চার্জ নিজের সূত্রের পরে লেখা হয়: Fe3+, OH- বা একাধিক অঙ্কের চার্জে SO4^2-।</string>
     <string name="ui_balancer_info_coefficients_term">সহগ</string>
     <string name="ui_balancer_info_coefficients_body">সহগ লিখবেন না। অ্যাপ নিজেই নির্ণয় করে। H2 + O2 ⟶ H2O লিখুন, 2H2 + O2 ⟶ 2H2O নয়।</string>
     <string name="ui_balancer_info_how_it_works_term">কীভাবে কাজ করে</string>
     <string name="ui_balancer_info_how_it_works_body">ব্যালেন্সার মৌল গণনার ম্যাট্রিক্স তৈরি করে এবং নির্ভুল মূলদ গণিতে গাউসিয়ান অপনয়ন দিয়ে পূর্ণসংখ্যা সহগ বের করে।</string>
     <string name="ui_balancer_info_supported_formulas_term">সমর্থিত সূত্র</string>
-    <string name="ui_balancer_info_supported_formulas_body">বন্ধনীসহ আদর্শ আণবিক সূত্র সমর্থিত, যেমন Ca(OH)2, Al2(SO4)3।</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">বন্ধনীসহ সাধারণ আণবিক সূত্র সমর্থিত, যেমন Ca(OH)2, Al2(SO4)3। পরমাণুর সংখ্যা সাবস্ক্রিপ্ট ও চার্জ সুপারস্ক্রিপ্ট হিসেবে দেখানো হয়, তাই Fe3+ + 3OH- ⟶ Fe(OH)3 চার্জেও ব্যালেন্স হয়।</string>
     <string name="ui_balancer_info_limitations_body">পূর্ণসংখ্যা স্টোইচিওমেট্রিতে যে সমীকরণ ভারসাম্য হয় না (যেমন অর্ধ-বিক্রিয়া পদ্ধতি দরকার এমন কিছু redox) সঠিকভাবে সমাধান নাও হতে পারে।</string>
     <string name="ui_balancer_info_verification_term">যাচাই</string>
     <string name="ui_balancer_info_verification_body">ফলাফলের নিচের মৌল গণনা টেবিল দেখায় পরমাণু সংরক্ষিত হয়েছে। আপনি নিজেও ভারসাম্য যাচাই করতে পারেন।</string>
@@ -1538,8 +1469,6 @@
     <string name="ui_error_draw_structure_first">পরিষ্কার করার আগে গঠন আঁকুন বা ইমপোর্ট করুন।</string>
     <string name="ui_error_paste_structure_first">প্রথমে SMILES, InChI বা মলফাইল পেস্ট করুন।</string>
     <string name="ui_error_no_models_returned">কোনো মডেল ফেরত আসেনি। ডিফল্ট রাখা হলো।</string>
-    <string name="ui_error_chemical_not_found_try_other">রাসায়নিক পাওয়া যায়নি। ভিন্ন নাম বা বানান চেষ্টা করুন।</string>
-    <string name="ui_error_not_found">পাওয়া যায়নি</string>
     <string name="ui_error_could_not_load_compound">যৌগ লোড করা যায়নি (CID %1$d)।</string>
     <string name="ui_error_could_not_clean">এই গঠনটি পরিষ্কার করা যায়নি।</string>
     <string name="ui_error_no_structure_matches">কোনো গঠন মিল পাওয়া যায়নি।</string>
@@ -1587,24 +1516,18 @@
     <string name="ui_prop_covalent_units">সমযোজীভাবে বন্ধিত একক</string>
     <string name="ui_prop_hbond_acceptors">হাইড্রোজেন বন্ধন গ্রহীতা</string>
     <string name="ui_filter_includes_s">অন্তর্ভুক্ত করে %1$s</string>
-    <string name="ui_filter_no_filters">কোনো ফিল্টার নেই</string>
     <string name="ui_prop_exact_mass">নির্ভুল ভর</string>
     <string name="ui_saved_search_count_one">১ টি সংরক্ষিত অনুসন্ধান</string>
     <string name="ui_prop_monoisotopic_mass">মনোআইসোটোপিক ভর</string>
-    <string name="ui_db_summary_ions">আয়ন</string>
-    <string name="ui_group_period_d">গ্রুপ %1$d, পিরিয়ড %2$d</string>
     <string name="ui_prop_count_total">মোট %1$d</string>
     <string name="ui_filter_has_ghs">GHS আছে</string>
-    <string name="ui_db_summary_reactions">বিক্রিয়া</string>
     <string name="ui_prop_hbond_donors">হাইড্রোজেন বন্ধন দাতা</string>
     <string name="ui_prop_donor_features_3d">3D দাতা বৈশিষ্ট্য</string>
     <string name="ui_filter_mw_le_s">আণবিক ভর &amp;lt;= %1$s</string>
     <string name="ui_prop_count_defined">%1$d টি নির্ধারিত</string>
     <string name="ui_prop_effective_rotors_3d">কার্যকর 3D রোটর</string>
-    <string name="ui_db_summary_substances">পদার্থ</string>
     <string name="ui_prop_heavy_atom_count">ভারী পরমাণু সংখ্যা</string>
     <string name="ui_prop_conformer_count_3d">3D কনফরমার সংখ্যা</string>
-    <string name="ui_db_summary_functional_groups">কার্যকরী গোষ্ঠী</string>
     <string name="ui_filter_has_3d">3D আছে</string>
     <string name="ui_filter_charge_s">চার্জ %1$s</string>
     <string name="ui_prop_conformer_rmsd">কনফরমার RMSD</string>
@@ -1623,7 +1546,6 @@
     <string name="ui_reactant_n">বিক্রিয়ক %1$d</string>
     <string name="ui_add_reactant">বিক্রিয়ক যোগ করুন</string>
     <string name="ui_predict_reaction">উৎপাদ অনুমান করুন</string>
-    <string name="ui_error_enter_two_reactants">দুটি বিক্রিয়ক লিখুন।</string>
     <string name="ui_error_enter_reactant" translatable="true">অন্তত একটি বিক্রিয়ক লিখুন।</string>
     <string name="ui_pred_rule_decomposition" translatable="true">বিশ্লেষণ নিয়ম</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">অক্সিজেন গ্যাস</string>
@@ -1654,18 +1576,15 @@
     <string name="ui_rp_what_it_does_desc">এক বা দুটি বিক্রিয়ক লিখে পূর্বাভাসিত উৎপাদ, ভারসাম্যপূর্ণ সমীকরণ এবং পূর্বাভাসের ভিত্তি নিয়ম বা ডাটাবেস এন্ট্রি দেখুন।</string>
     <string name="ui_rp_best_inputs_desc">সাধারণ অজৈব জুটি সবচেয়ে ভালো কাজ করে: ক্ষার, ধাতু বা কার্বনেটের সাথে অ্যাসিড; লবণের দ্রবণে সক্রিয় ধাতু; O2 এর সাথে হাইড্রোকার্বন; এবং পরিচিত দ্বৈত যৌগ গঠনকারী দুটি মৌল।</string>
     <string name="ui_rp_limits_desc">পূর্বাভাসক শুধু সাধারণ নিয়ম জানে। জৈব রসায়ন, বিশেষ অবস্থার redox এবং প্রভাবক বা তাপ দরকার এমন বিক্রিয়া অনুপস্থিত থাকতে পারে। পূর্বাভাসের উপর নির্ভর করার আগে রেফারেন্স দেখে নিন।</string>
-    <string name="ui_widget_name_placeholder" translatable="true">ChemSearch খুলুন…</string>
     <string name="ui_widget_random_refresh" translatable="true">নতুন এলোমেলো যৌগ</string>
     <string name="ui_widget_todays_pick" translatable="true">আজকের বছাই</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">আরেকটির জন্য রিফ্রেশ ট্যাপ করুন</string>
-    <string name="ui_widget_refresh" translatable="true">রিফ্রেশ</string>
     <string name="ui_section_what_to_search" translatable="true">কী খুঁজবেন</string>
     <string name="ui_section_narrow_by" translatable="true">যা দ্বারে সীমাবদ্ধ</string>
     <string name="ui_section_properties" translatable="true">বৈশিষ্ট্য</string>
     <string name="ui_section_results" translatable="true">ফলাফল</string>
     <string name="ui_name_contains" translatable="true">নামে রয়েছে</string>
     <string name="ui_name_contains_hint" translatable="true">যেমন এসিড বা বেন্জ</string>
-    <string name="ui_filters_active_count" translatable="true">%1$dটি সক্রিয়</string>
     <string name="ui_filter_name_contains_s" translatable="true">নাম: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">%1$dটি দেখাও</string>
     <string name="ui_widget_daily_desc" translatable="true">দিনের সেরা কম্পাউন্ড - প্রতিদিন নতুন পদার্থ</string>
@@ -1676,7 +1595,6 @@
     <string name="ui_copied_short" translatable="true">কপি হয়েছে</string>
     <string name="ui_copy_row_values" translatable="true">এই সারির সব মান কপি করুন</string>
     <string name="ui_structure_search_summary" translatable="true">%1$s মোড · %2$d%% সাদৃশ্য · %3$d ফলাফল</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">%1$s মোড যোগ করুন</string>
     <string name="ui_structure_search_import_hint" translatable="true">CCO বা CC(=O)O-এর মতো SMILES, InChI বা V2000 MOL ফাইল পেস্ট করুন</string>
     <string name="ui_faq_widget_daily_q" translatable="true">দুটি উইজেটের মধ্যে পার্থক্য কী?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">দিনের যৌগ উইজেটটি ক্যালেন্ডার তারিখ থেকে তার নির্বাচন করে, তাই সারাদিন একই যৌগ দেখায় এবং মধ্যরাতে বদলায়। এলোমেলো যৌগ উইজেটটি চাহিদামতো বাছাই করে — যখনই খুশি নতুনটির জন্য তার রিফ্রেশ বোতাম চাপুন।</string>
@@ -1686,17 +1604,7 @@
     <string name="ui_faq_database_size_a" translatable="true">এতে ১৫৩২টি পদার্থ, ২১১টি আয়ন, ১২২টি ক্রিয়ামূলক গোষ্ঠী এবং ৩২৬টি বিক্রিয়া রয়েছে, সবই অফলাইনে উপলব্ধ। ১১৮টি পর্যায়-সারণি মৌল পর্যায় সারণিতে থাকে, তাই দুটি রেফারেন্স কখনো একে অপরের নকল করে না।</string>
     <string name="ui_faq_languages_q" translatable="true">ChemSearch কোন ভাষাগুলি সমর্থন করে?</string>
     <string name="ui_faq_languages_a" translatable="true">ইন্টারফেসটি ১৫টি ভাষায় সম্পূর্ণ অনূদিত: বাংলা, ড্যানিশ, জার্মান, গ্রিক, স্প্যানিশ, ফিনিশ, ফরাসি, ইতালিয়ান, জাপানি, ডাচ, নরওয়েজিয়ান, পোলিশ, পর্তুগিজ, রাশিয়ান এবং সুইডিশ। সেটিংস > ভাষা থেকে যেকোনো সময় পরিবর্তন করুন।</string>
-    <string name="ui_whats_new_section_features" translatable="true">নতুন ফিচার</string>
     <string name="ui_section_whats_new" translatable="true">নতুন কী আছে</string>
-    <string name="ui_whats_new_intro_database" translatable="true">পদার্থের বর্ণালি যোগ করা হয়েছে এবং রাসায়নিক তথ্যসূত্র ডাটাবেস উল্লেখযোগ্যভাবে সম্প্রসারিত</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">বর্ণালি তথ্য: পদার্থগুলি এখন PubChem থেকে প্রকাশিত NMR, IR, ভর, UV ও রামান বর্ণালি দেখায়।</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">সম্প্রসারিত রাসায়নিক তথ্যসূত্র ডাটাবেস</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">পদার্থ: ৫৭৫ থেকে ১৫৩২টি এন্ট্রিতে সম্প্রসারিত, যার মধ্যে অ্যাসিড, লবণ, অক্সাইড, আকরিক, পলিমার, জৈব অণু, ওষুধ, রং এবং আরও অনেক কিছু রয়েছে। নাম, উপনাম বা সংকেত দিয়ে সম্পূর্ণ অফলাইনে খুঁজুন।</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">আয়ন: ১০৮ থেকে ২১১টি এন্ট্রিতে সম্প্রসারিত, যার মধ্যে সাধারণ ক্যাটায়ন ও অ্যানায়ন রয়েছে।</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">ক্রিয়ামূলক মূলক: ৭১ থেকে ১২২টি এন্ট্রিতে সম্প্রসারিত, জৈব রসায়নের দ্রুত তথ্যসূত্রের জন্য।</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">বিক্রিয়া: ১৪৯ থেকে ৩২৬টি এন্ট্রিতে সম্প্রসারিত, যা অফলাইন বিক্রিয়া পূর্বাভাসকে আরও বিস্তৃত কভারেজ দেয়।</string>
-    <string name="ui_whats_new_section_changes" translatable="true">পরিবর্তনসমূহ</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">কার্ড মোড: এখন ডিফল্টভাবে বন্ধ, ফলে লেআউট আরও সমতল ও ঘন। সেটিংসে আবার চালু করা যায়।</string>
     <string name="ui_error_search_not_found_s" translatable="true">“%1$s”-এর জন্য PubChem-এ কোনো মিল পাওয়া যায়নি। অন্য নাম, একটি CAS নম্বর দিন বা বানান যাচাই করুন।</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem এই মুহূর্তে অনুরোধ সীমিত করছে। কয়েক সেকেন্ড অপেক্ষা করে আবার চেষ্টা করুন।</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem উত্তর দিতে বেশি সময় নিচ্ছে। আবার চেষ্টা করুন — খুব জটিল কোয়েরি সময় শেষ হতে পারে।</string>
@@ -1718,6 +1626,10 @@
     <string name="ui_about_whats_new_s" translatable="true">সংস্করণ %1$s-এ নতুন কী আছে</string>
     <string name="ui_trend_top_elements" translatable="true">সেরা ৫টি মৌল</string>
     <string name="ui_compound_of_the_day" translatable="true">আজকের যৌগ</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">আজকের যৌগ</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">অনুসন্ধান স্ক্রিনে আজকের নির্বাচিত কার্ড দেখান</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">আজকের যৌগ বন্ধ করুন</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">আজকের যৌগ কার্ড লুকানো হয়েছে</string>
     <string name="ui_temperature_unit" translatable="true">তাপমাত্রার একক</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">মৌলের বিবরণ ও ট্রেন্ডে গলনাঙ্ক এবং স্ফুটনাঙ্কের জন্য ব্যবহৃত</string>
     <string name="ui_copy_formula" translatable="true">সূত্র কপি করুন</string>
@@ -1738,14 +1650,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">ফলাফল অনুমানযোগ্য: একই অনুসন্ধানে সবসময় একই টেস্ট যৌগ মেলে, তাই UI অবস্থা পুনরুৎপাদনযোগ্য। এই মোড চালু থাকলে ডিভাইস থেকে কিছুই যায় না।</string>
     <string name="ui_offline_test_mode_badge" translatable="true">অফলাইন</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">অফলাইন টেস্ট মোড সক্রিয়: এই স্ক্রিনের প্রতিটি ফলাফল অনুকৃত ডামি ডেটা</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">সব ফলাফল অনুকৃত</string>
     <string name="ui_spectral_information" translatable="true">বর্ণালি তথ্য</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">PubChem বর্ণালি লোড হচ্ছে...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">উৎস: PubChem বর্ণালি সংগ্রহ</string>
     <string name="ui_info_spectral_what_body" translatable="true">PubChem-এ প্রকাশিত পরীক্ষামূলক বর্ণালি, কৌশল অনুযায়ী সাজানো (NMR, MS, IR, UV, Raman)। মানগুলি মূল উৎস থেকে আসে, তাই যন্ত্র, দ্রাবক ও একক রেকর্ডভেদে ভিন্ন হয়।</string>
     <string name="ui_info_spectral_why_body" translatable="true">সব পদার্থের প্রকাশিত বর্ণালি থাকে না। PubChem-এ না থাকলে এই বিভাগটি লুকানো থাকে; পদার্থটির PubChem পৃষ্ঠায় সবকিছু এখনও পাওয়া যায়।</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d টি মৌল</item>
+        <item quantity="other">%1$d টি মৌল</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d লাইন সংরক্ষিত</item>
+        <item quantity="other">%1$d লাইন সংরক্ষিত</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d টি মিল</item>
+        <item quantity="other">%1$d টি মিল</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">%1$d টি মিল পাওয়া গেছে</item>
+        <item quantity="other">%1$d টি মিল পাওয়া গেছে</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d টি মিলে যাওয়া এন্ট্রি</item>
+        <item quantity="other">%1$d টি মিলে যাওয়া এন্ট্রি</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$dটি ক্র্যাশ রিপোর্ট</item>
         <item quantity="other">%1$dটি ক্র্যাশ রিপোর্ট</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">পুরো অ্যাপে পঠনযোগ্যতা, নির্ভরযোগ্যতা ও ডেটা-নিরাপত্তার সংশোধন</string>
+    <string name="ui_whats_new_section_changes" translatable="true">উন্নতি ও সংশোধন</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">সাম্প্রতিক অনুসন্ধান, প্রিয় তালিকা বা অফলাইন কপি মুছলে স্ন্যাকবারে «ফিরিয়ে আনুন» দেখায় এবং এন্ট্রিটি ফিরে আসে।</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">ব্যালেন্সার Fe3+ ও OH- কে আয়ন হিসেবে ধরে, তাই Fe3+ + 3OH- → Fe(OH)3 এর মতো সমীকরণও ব্যালেন্স হয়, এবং চার্জ পরমাণুর সংখ্যার বদলে সুপারস্ক্রিপ্ট হিসেবে দেখানো হয়।</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">মৌলের রং কনট্রাস্ট-সংশোধিত, তাই হাইড্রোজেন, কার্বন ও ধাতু হালকা ও গাঢ় থিমে দৃশ্যমান থাকে।</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">অনুসন্ধান পরামর্শ পৃষ্ঠার উপরে ভাসার বদলে সরাসরি অনুসন্ধান ক্ষেত্রের নিচে খোলে।</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">ক্যাশ মুছলে শুধু ChemSearch-এর সংরক্ষিত যৌগগুলো মুছে যায়, কাস্টম ফোল্ডারেও।</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">প্রতিটি হোম-স্ক্রিন উইজেট নিজের যৌগ খোলে, এবং স্ক্রিন ঘোরালে উইজেট বা শর্টকাট অনুসন্ধান আর পুনরাবৃত্তি হয় না।</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">ধীর প্রতিক্রিয়া পুনরায় চেষ্টাযোগ্য টাইমআউট হিসেবে দেখানো হয়, আর ব্যর্থ সংরক্ষণ ও অনুসন্ধানে সঠিক গুরুত্ব দেখায়।</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">ইতিহাসের ৭ দিন ও ৩০ দিনের গ্রুপ এখন সীমান্তের দিনটিও অন্তর্ভুক্ত করে।</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">প্রিয় তালিকা বদলালে ফিল্টার ও সাজানোর ক্রম আর রিসেট হয় না।</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">মৌল ও ডেটাবেস এন্ট্রি পৃষ্ঠায় আর দুটি পেছনের তীর দেখায় না।</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">ব্যাকআপ পুনরুদ্ধারে আর অর্ধ-প্রয়োগ হওয়া সেটিংস ফিরে আসে না।</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">অফলাইন রসায়ন ডেটাবেস ব্যাকগ্রাউন্ডে লোড হয়, এবং সব ভাষায় দশমিকের একটিই বিভাজক থাকে।</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">র‍্যান্ডম যৌগ বোতাম আর শেষ সারি ঢাকে না, এবং TalkBack প্রতিটি ট্যাব একবার পড়ে।</string>
 </resources>

@@ -47,7 +47,9 @@ fun ChemicalDatabaseTool(
     modifier: Modifier = Modifier,
     onSearchCompound: (String) -> Unit = {},
     selectedLibraryKeys: Set<String> = emptySet(),
-    onToggleLibrarySelection: ((LibrarySelectionItem) -> Unit)? = null
+    onToggleLibrarySelection: ((LibrarySelectionItem) -> Unit)? = null,
+    /** Lets the host hide its own section header while an entry page is open. */
+    onEntryPageChange: (Boolean) -> Unit = {}
 ) {
     val compact = LocalCompactMode.current
     val context = LocalContext.current
@@ -58,6 +60,12 @@ fun ChemicalDatabaseTool(
     var selectedType by remember { mutableStateOf<String?>(null) }
     var showCategoryResults by remember { mutableStateOf(false) }
     var selectedEntry by remember { mutableStateOf<ChemicalDbEntry?>(null) }
+
+    // The entry page has its own back row and title; keeping the host header
+    // visible stacked two back affordances on top of each other.
+    LaunchedEffect(selectedEntry != null) {
+        onEntryPageChange(selectedEntry != null)
+    }
 
     val entries = remember(context) { ChemicalDatabase.load(context) }
     val entriesByCategory = remember(entries) { entries.groupBy { it.category } }

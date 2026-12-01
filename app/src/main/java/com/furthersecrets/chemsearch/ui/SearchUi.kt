@@ -143,13 +143,11 @@ private fun formulaChargeSuffix(charge: Int): String =
 private fun appendFormulaCharge(formula: String, charge: Int): String {
     val cleanFormula = formula.trim()
     if (cleanFormula.isBlank() || charge == 0) return cleanFormula
-    val hasChargeTail = listOf(
-        caretChargeRegex,
-        signThenDigitsChargeRegex,
-        digitsThenSignChargeRegex,
-        signOnlyChargeRegex
-    ).any { regex -> regex.find(cleanFormula)?.range?.last == cleanFormula.lastIndex }
-    return if (hasChargeTail) cleanFormula else cleanFormula + formulaChargeSuffix(charge)
+    return if (ChemicalFormulaFormat.hasTrailingCharge(cleanFormula)) {
+        cleanFormula
+    } else {
+        cleanFormula + formulaChargeSuffix(charge)
+    }
 }
 
 private fun normalizeHueDegrees(degrees: Float): Float =
@@ -320,7 +318,7 @@ fun SearchBar(
                         Icon(
                             Icons.AutoMirrored.Filled.ArrowForward,
                             stringResource(R.string.ui_search),
-                            tint = Color.White,
+                            tint = MaterialTheme.colorScheme.onPrimary,
                             modifier = Modifier.size(if (compact) 14.dp else 16.dp)
                         )
                     }
@@ -1171,30 +1169,6 @@ private fun compoundShareText(state: ChemUiState, context: Context): String = bu
 }.trim()
 
 @Composable
-private fun CompactIdentifier(label: String, value: String, onCopy: () -> Unit) {
-    val compact = LocalCompactMode.current
-    Column(
-        modifier = Modifier.clickable { onCopy() },
-        verticalArrangement = Arrangement.spacedBy(if (compact) 1.dp else 2.dp)
-    ) {
-        Text(
-            label,
-            style = MaterialTheme.typography.labelSmall,
-            color = MaterialTheme.colorScheme.onSurface.copy(0.4f),
-            fontSize = if (compact) 8.sp else 9.sp,
-            letterSpacing = 0.8.sp,
-            fontWeight = FontWeight.Bold
-        )
-        Text(
-            value,
-            style = MaterialTheme.typography.bodySmall,
-            fontWeight = FontWeight.SemiBold,
-            color = MaterialTheme.colorScheme.primary
-        )
-    }
-}
-
-@Composable
 fun ClickableIdentifier(label: String, value: String, cm: ClipboardManager) {
     val context = LocalContext.current
     Text(
@@ -1435,7 +1409,7 @@ fun StructureViewer(state: ChemUiState, vm: ChemViewModel) {
                     ) {
                         Text(stringResource(R.string.ui_2d_structure_2),
                             modifier = Modifier.padding(vertical = if (compact) 7.dp else 8.dp),
-                            color = if (twoDActive) Color.White else MaterialTheme.colorScheme.onSurface.copy(0.55f),
+                            color = if (twoDActive) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface.copy(0.55f),
                             style = MaterialTheme.typography.labelMedium,
                             fontWeight = FontWeight.SemiBold,
                             textAlign = TextAlign.Center
@@ -1455,7 +1429,7 @@ fun StructureViewer(state: ChemUiState, vm: ChemViewModel) {
                     ) {
                         Text(stringResource(R.string.ui_3d_model),
                             modifier = Modifier.padding(vertical = if (compact) 7.dp else 8.dp),
-                            color = if (threeDActive) Color.White else MaterialTheme.colorScheme.onSurface.copy(0.55f),
+                            color = if (threeDActive) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface.copy(0.55f),
                             style = MaterialTheme.typography.labelMedium,
                             fontWeight = FontWeight.SemiBold,
                             textAlign = TextAlign.Center
@@ -1537,7 +1511,7 @@ fun StructureViewer(state: ChemUiState, vm: ChemViewModel) {
                                     Icon(
                                         Icons.Default.Download,
                                         contentDescription = stringResource(R.string.ui_download_2d_structure),
-                                        tint = Color.White,
+                                        tint = MaterialTheme.colorScheme.onPrimary,
                                         modifier = Modifier.size(if (compact) 17.dp else 19.dp)
                                     )
                                 }
@@ -1709,39 +1683,6 @@ fun TwoDZoomDialog(
                     )
                 }
             }
-        }
-    }
-}
-
-@Composable
-private fun StructureStatusBadge(status: StructureStatus, modifier: Modifier = Modifier) {
-    val compact = LocalCompactMode.current
-    Surface(
-        modifier = modifier,
-        shape = RoundedCornerShape(999.dp),
-        color = MaterialTheme.colorScheme.surface.copy(0.92f),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(if (status.estimated) 0.36f else 0.24f))
-    ) {
-        Row(
-            modifier = Modifier.padding(
-                horizontal = if (compact) 8.dp else 10.dp,
-                vertical = if (compact) 5.dp else 6.dp
-            ),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(6.dp)
-        ) {
-            Icon(
-                if (status.estimated) Icons.Default.AutoFixHigh else Icons.Default.ViewInAr,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(if (compact) 13.dp else 14.dp)
-            )
-            Text(
-                stringResource(status.labelRes),
-                style = MaterialTheme.typography.labelSmall,
-                color = MaterialTheme.colorScheme.primary,
-                fontWeight = FontWeight.SemiBold
-            )
         }
     }
 }
@@ -2335,7 +2276,12 @@ fun ElementalSection(data: List<ElementData>) {
         }
         CardSectionHeader(stringResource(R.string.ui_elemental_analysis)) { showInfo = true }
         data.forEach { el ->
-            val elementColor = cpkElementColor(el.element) ?: MaterialTheme.colorScheme.primary
+            val rawElementColor = cpkElementColor(el.element) ?: MaterialTheme.colorScheme.primary
+            // CPK hydrogen is near-white and carbon/lead sit at the extremes of the
+            // scale, so label + bar need a contrast-corrected tone on light and dark
+            // surfaces (the bar only needs 3:1, the 11sp label 4.5:1).
+            val barColor = chemLegibleAccent(rawElementColor, minRatio = 3f)
+            val labelColor = chemLegibleAccent(rawElementColor, minRatio = 4.5f)
             Row(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 10.dp)
@@ -2343,14 +2289,14 @@ fun ElementalSection(data: List<ElementData>) {
                 Box(
                     modifier = Modifier
                         .size(if (compact) 24.dp else 28.dp)
-                        .background(elementColor.copy(0.16f), RoundedCornerShape(6.dp)),
+                        .background(labelColor.copy(0.16f), RoundedCornerShape(6.dp)),
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
                         el.element,
                         style = MaterialTheme.typography.labelSmall,
                         fontWeight = FontWeight.Bold,
-                        color = elementColor,
+                        color = labelColor,
                         fontSize = 11.sp
                     )
                 }
@@ -2369,20 +2315,20 @@ fun ElementalSection(data: List<ElementData>) {
                             .background(
                                 Brush.horizontalGradient(
                                     listOf(
-                                        elementColor.copy(0.7f),
-                                        elementColor
+                                        barColor.copy(0.72f),
+                                        barColor
                                     )
                                 )
                             )
                     )
                 }
-                val percentageLabel = if (el.percentage >= 99.95f) "100%" else "${"%.1f".format(el.percentage)}%"
+                val percentageLabel = if (el.percentage >= 99.95f) "100%" else "${formatDecimal(el.percentage.toDouble(), 1)}%"
                 Text(
                     percentageLabel,
                     style = MaterialTheme.typography.labelSmall,
                     fontFamily = FontFamily.Monospace,
                     modifier = Modifier.width(if (compact) 40.dp else 44.dp),
-                    color = elementColor.copy(0.9f),
+                    color = labelColor,
                     textAlign = TextAlign.End,
                     maxLines = 1,
                     softWrap = false
@@ -2672,7 +2618,7 @@ fun SourceBtn(label: String, active: Boolean, onClick: () -> Unit) {
         onClick = onClick,
         colors = ButtonDefaults.buttonColors(
             containerColor = if (active) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.surface,
-            contentColor = if (active) Color.White else MaterialTheme.colorScheme.onSurface
+            contentColor = if (active) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
         ),
         shape = RoundedCornerShape(10.dp),
         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 7.dp),
@@ -2780,59 +2726,10 @@ fun CardSectionHeader(label: String, onInfoClick: () -> Unit) {
     }
 }
 
-private val superscriptMap = mapOf(
-    '0' to '⁰', '1' to '¹', '2' to '²', '3' to '³', '4' to '⁴',
-    '5' to '⁵', '6' to '⁶', '7' to '⁷', '8' to '⁸', '9' to '⁹',
-    '+' to '⁺', '-' to '⁻'
-)
-
 private val formulaWrapGroupRegex = Regex("[A-Z][a-z]?\\d*")
-private val caretChargeRegex = Regex("""\^([0-9]*[+-]+|[+-]+[0-9]*)$""")
-private val signThenDigitsChargeRegex = Regex("""([+-][0-9]+)$""")
-private val digitsThenSignChargeRegex = Regex("""([0-9]+[+-]+)$""")
-private val signOnlyChargeRegex = Regex("""([+-]+)$""")
-private val singleElementRegex = Regex("""^[A-Z][a-z]?$""")
 
-private fun String.toFormulaDisplay(): String {
-    val text = trim()
-    if (text.isEmpty()) return this
-
-    fun superscriptCharge(charge: String): String {
-        val normalized = if (charge.length > 1 && (charge.first() == '+' || charge.first() == '-') && charge.drop(1).all { it.isDigit() }) {
-            charge.drop(1) + charge.first()
-        } else {
-            charge
-        }
-        return normalized.map { superscriptMap[it] ?: it }.joinToString("")
-    }
-
-    caretChargeRegex.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
-        val base = text.substring(0, match.range.first)
-        return base.toFormulaSubscript() + superscriptCharge(match.groupValues[1])
-    }
-
-    signThenDigitsChargeRegex.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
-        val base = text.substring(0, match.range.first)
-        return base.toFormulaSubscript() + superscriptCharge(match.value)
-    }
-
-    digitsThenSignChargeRegex.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
-        val baseBeforeCharge = text.substring(0, match.range.first)
-        val shouldTreatDigitsAsCharge = baseBeforeCharge.lastOrNull() == ')' ||
-            baseBeforeCharge.lastOrNull() == ']' ||
-            singleElementRegex.matches(baseBeforeCharge)
-        if (shouldTreatDigitsAsCharge) {
-            return baseBeforeCharge.toFormulaSubscript() + superscriptCharge(match.value)
-        }
-    }
-
-    signOnlyChargeRegex.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
-        val base = text.substring(0, match.range.first)
-        return base.toFormulaSubscript() + superscriptCharge(match.value)
-    }
-
-    return text.toFormulaSubscript()
-}
+/** Formula rendered for reading; charges become superscripts (see [ChemicalFormulaFormat]). */
+private fun String.toFormulaDisplay(): String = ChemicalFormulaFormat.display(this)
 
 fun toSubscriptFormula(formula: String): String {
     return formula.toFormulaDisplay()
@@ -2846,34 +2743,11 @@ fun toChemicalExpressionDisplay(expression: String): String {
         .replace("->", "⟶")
         .replace("→", "⟶")
 
-    return Regex("""\S+""").replace(normalized) { match ->
-        match.value.toChemicalExpressionTokenDisplay()
-    }
-}
-
-private fun String.toChemicalExpressionTokenDisplay(): String {
-    if (this == "+" || this == "⟶" || this == "⇌") return this
-
-    val stateMatch = Regex("""^(.*?)(\((?:aq|s|l|g)\))$""").matchEntire(this)
-    val withoutState = stateMatch?.groupValues?.get(1) ?: this
-    val state = stateMatch?.groupValues?.get(2).orEmpty()
-
-    val coefficientMatch = Regex("""^(\d+)([A-Z].*|e[+-])$""").matchEntire(withoutState)
-    val coefficient = coefficientMatch?.groupValues?.get(1).orEmpty()
-    val formula = coefficientMatch?.groupValues?.get(2) ?: withoutState
-
-    return coefficient + formula.toFormulaDisplay() + state
+    return ChemicalFormulaFormat.display(normalized)
 }
 
 fun toWrappedSubscriptFormula(formula: String): String {
-    val trimmed = formula.trim()
-    val hasChargeTail = listOf(
-        caretChargeRegex,
-        signThenDigitsChargeRegex,
-        digitsThenSignChargeRegex,
-        signOnlyChargeRegex
-    ).any { regex -> regex.find(trimmed)?.range?.last == trimmed.lastIndex }
-    if (hasChargeTail) return formula.toFormulaDisplay()
+    if (ChemicalFormulaFormat.hasTrailingCharge(formula.trim())) return formula.toFormulaDisplay()
 
     val builder = StringBuilder()
     var lastIndex = 0

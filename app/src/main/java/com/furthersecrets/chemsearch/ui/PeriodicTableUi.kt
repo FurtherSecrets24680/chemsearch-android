@@ -70,6 +70,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.furthersecrets.chemsearch.R
 import com.furthersecrets.chemsearch.data.ApiClient
+import com.furthersecrets.chemsearch.data.CHEMSEARCH_USER_AGENT
 import com.furthersecrets.chemsearch.data.ElementCategory
 import com.furthersecrets.chemsearch.data.PeriodicElement
 import com.furthersecrets.chemsearch.data.PeriodicTableElements
@@ -93,7 +94,9 @@ import java.util.Locale
 
 @Composable
 fun PeriodicTableLibraryScreen(
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Lets the host hide its own section header while an element page is open. */
+    onDetailPageChange: (Boolean) -> Unit = {}
 ) {
     var query by remember { mutableStateOf("") }
     var selectedElement by remember { mutableStateOf<PeriodicElement?>(null) }
@@ -112,6 +115,12 @@ fun PeriodicTableLibraryScreen(
                     it.atomicNumber.toString() == normalizedQuery
             }
         }
+    }
+
+    // The element page carries its own back row and title, so the host's
+    // section header would otherwise stack a second back affordance above it.
+    LaunchedEffect(fullDetailElement != null) {
+        onDetailPageChange(fullDetailElement != null)
     }
 
     fullDetailElement?.let { element ->
@@ -793,7 +802,7 @@ private fun ElementDetailDialog(
     onDismiss: () -> Unit,
     onOpenDetails: () -> Unit
 ) {
-    val color = periodicCategoryColor(element.category)
+    val color = chemAdaptiveAccent(periodicCategoryColor(element.category))
     AlertDialog(
         onDismissRequest = onDismiss,
         title = {
@@ -876,7 +885,7 @@ private fun ElementFullDetailPage(
     onBack: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val color = periodicCategoryColor(element.category)
+    val color = chemAdaptiveAccent(periodicCategoryColor(element.category))
     val fallbackDescription = remember(element.atomicNumber) { element.referenceDescriptionState() }
     var descriptionState by remember(element.atomicNumber) {
         mutableStateOf(fallbackDescription)
@@ -1119,7 +1128,7 @@ private fun ElementRemoteImage(
             AsyncImage(
                 model = ImageRequest.Builder(context)
                     .data(url)
-                    .setHeader("User-Agent", "ChemSearch/1.0 (Android; github.com/FurtherSecrets24680)")
+                    .setHeader("User-Agent", CHEMSEARCH_USER_AGENT)
                     .crossfade(true)
                     .build(),
                 contentDescription = contentDescription,
@@ -1841,7 +1850,7 @@ private fun PeriodicLegend(
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         categories.forEach { category ->
-            val color = periodicCategoryColor(category)
+            val color = chemAdaptiveAccent(periodicCategoryColor(category))
             val selected = selectedCategory == category
             val anySelected = selectedCategory != null
             Surface(
@@ -1882,10 +1891,4 @@ fun periodicCategoryColor(category: ElementCategory): Color = when (category) {
     ElementCategory.UNKNOWN -> MaterialTheme.colorScheme.primary
 }
 
-private fun Color.darkenForLightMode(): Color =
-    Color(
-        red = (red * 0.78f).coerceIn(0f, 1f),
-        green = (green * 0.68f).coerceIn(0f, 1f),
-        blue = (blue * 0.68f).coerceIn(0f, 1f),
-        alpha = alpha
-    )
+private fun Color.darkenForLightMode(): Color = deepenedForLightBackground()

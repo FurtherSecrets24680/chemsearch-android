@@ -7,6 +7,9 @@ import com.google.gson.Gson
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import java.io.File
+import java.util.Locale
+
+private val CACHE_FILE_NAME = Regex("""\d+\.json""")
 
 /**
  * Owns the on-disk compound cache: per-CID JSON snapshots, directory selection,
@@ -29,11 +32,21 @@ class CompoundCacheRepository(
 
     fun cachedDirPath(): String = prefs.getString("cache_dir", null) ?: ""
 
+    /**
+     * Only files this repository wrote ("<cid>.json") count as cache content.
+     * The cache directory is user-selectable, so blindly walking it would
+     * report unrelated files as cache size and — worse — delete them.
+     */
+    private fun isCacheFile(file: File): Boolean =
+        file.isFile && CACHE_FILE_NAME.matches(file.name)
+
+    private fun cacheFiles(): List<File> = cacheDir.listFiles()?.filter(::isCacheFile).orEmpty()
+
     fun computeSizeBlocking(): Long =
-        runCatching { cacheDir.walkTopDown().filter { it.isFile }.sumOf { it.length() } }.getOrDefault(0L)
+        runCatching { cacheFiles().sumOf { it.length() } }.getOrDefault(0L)
 
     fun clearAll() {
-        cacheDir.walkTopDown().filter { it.isFile }.forEach { it.delete() }
+        cacheFiles().forEach { it.delete() }
     }
 
     fun canUseDirectory(path: String): Boolean {
@@ -61,6 +74,9 @@ class CompoundCacheRepository(
         if (!file.exists()) return@withContext null
         try {
             val json = file.readText()
+            // Mark the entry as recently used so retention prunes by last use,
+            // not by the time it was first cached.
+            file.setLastModified(System.currentTimeMillis())
             gson.fromJson(json, ChemUiState::class.java)?.withConventionalFormula()
         } catch (e: Exception) {
             DebugLog.e("ChemSearch", "Cache read failed for CID $cid: ${e.message}")
@@ -69,20 +85,19 @@ class CompoundCacheRepository(
     }
 
     suspend fun findByName(query: String): ChemUiState? = withContext(Dispatchers.IO) {
-        val q = query.trim().lowercase()
+        val q = query.trim().lowercase(Locale.ROOT)
         try {
-            cacheDir.listFiles()
-                ?.filter { it.isFile && it.extension == "json" }
-                ?.asSequence()
-                ?.mapNotNull { file ->
+            cacheFiles()
+                .asSequence()
+                .mapNotNull { file ->
                     runCatching {
                         gson.fromJson(file.readText(), ChemUiState::class.java)?.withConventionalFormula()
                     }.getOrNull()
                 }
-                ?.firstOrNull { state ->
-                    state.name.lowercase() == q ||
-                        state.synonyms.any { it.lowercase() == q } ||
-                        state.casNumber?.lowercase() == q ||
+                .firstOrNull { state ->
+                    state.name.lowercase(Locale.ROOT) == q ||
+                        state.synonyms.any { it.lowercase(Locale.ROOT) == q } ||
+                        state.casNumber?.lowercase(Locale.ROOT) == q ||
                         state.cid?.toString() == q
                 }
         } catch (e: Exception) {
@@ -107,9 +122,7 @@ class CompoundCacheRepository(
     }
 
     fun enforcePolicyBlocking(sizeLimit: CacheSizeLimit, retention: CacheRetention) {
-        val files = cacheDir.listFiles()
-            ?.filter { it.isFile && it.extension == "json" }
-            .orEmpty()
+        val files = cacheFiles()
         if (files.isEmpty()) return
 
         val retentionCutoff = retention.maxAgeMillis?.let { System.currentTimeMillis() - it }

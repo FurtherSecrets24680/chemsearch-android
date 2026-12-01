@@ -181,7 +181,6 @@ private val metalElements = setOf(
 )
 
 private val halogenElements = setOf("F", "Cl", "Br", "I", "At", "Ts")
-private val hydrogenFirstBinaryElements = halogenElements + setOf("S", "Se", "Te")
 private val centralHydrideElements = setOf("B", "N", "P", "As", "Sb", "Si")
 
 private fun metalFirstFormulaOrder(counts: Map<String, Int>): List<String> {
@@ -388,20 +387,64 @@ private fun normalizeFormulaText(formula: String): String {
     }.joinToString("")
 }
 
-private fun stripCharge(formula: String): String {
-    val caretCharge = Regex("\\^\\d*[+-]+$").find(formula)
-    if (caretCharge != null) return formula.substring(0, caretCharge.range.first)
+/**
+ * The charge tail of a formula, in the notations the balancer accepts.
+ *
+ * `Fe3+` and `O2-` are read only when the head really is one element (so `SO42-`
+ * is not silently truncated to `SO`); the caret forms `SO4^2-`, `[Fe(CN)6]^3-`
+ * and `Fe^+3` are unambiguous and always accepted, which is what makes
+ * multi-digit ion charges expressible.
+ */
+private data class ChargeTail(val range: IntRange, val magnitude: String, val signs: String)
 
-    val signOnly = Regex("[+-]+$").find(formula) ?: return formula
-    val beforeSigns = formula.substring(0, signOnly.range.first)
-    val chargeWithDigits = Regex("\\d+[+-]+$").find(formula)
+private val caretDigitsFirst = Regex("""\^([0-9]*)([+-]+)$""")
+private val caretSignFirst = Regex("""\^([+-]+)([0-9]*)$""")
+private val bareSignFirst = Regex("""([+-]+)([0-9]+)$""")
+private val bareDigitsFirst = Regex("""([0-9]*)([+-]+)$""")
+private val signOnlyTail = Regex("""[+-]+$""")
+private val singleElementHead = Regex("""[0-9]*[A-Z][a-z]?$""")
 
-    if (chargeWithDigits != null) {
-        val beforeDigits = formula.substring(0, chargeWithDigits.range.first)
-        val singleElementIon = Regex("[A-Z][a-z]?$").matches(beforeDigits)
-        val bracketIon = beforeDigits.endsWith("]") && beforeDigits.startsWith("[")
-        if (singleElementIon || bracketIon) return beforeDigits
+private fun chargeTail(formula: String): ChargeTail? {
+    val text = formula.trim()
+    if (text.isEmpty()) return null
+
+    // 1. Caret notation is explicit: SO4^2-, [Fe(CN)6]^3-, Fe^+2.
+    caretDigitsFirst.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
+        return ChargeTail(match.range, match.groupValues[1], match.groupValues[2])
+    }
+    caretSignFirst.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
+        return ChargeTail(match.range, match.groupValues[2], match.groupValues[1])
     }
 
-    return beforeSigns
+    // 2. Sign before the magnitude: Fe+3.
+    bareSignFirst.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
+        return ChargeTail(match.range, match.groupValues[2], match.groupValues[1])
+    }
+
+    // 3. Digits before the sign are a charge only when the head is one element or
+    //    a bracketed complex; in NH4+ and NO3- they belong to the last element.
+    bareDigitsFirst.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
+        val head = text.substring(0, match.range.first)
+        val digits = match.groupValues[1]
+        val chargeableHead = head.endsWith(")") || head.endsWith("]") || singleElementHead.matches(head)
+        if (digits.isNotEmpty() && chargeableHead) {
+            return ChargeTail(match.range, digits, match.groupValues[2])
+        }
+    }
+
+    // 4. A bare trailing sign: OH-, Cl-, NH4+.
+    signOnlyTail.find(text)?.takeIf { it.range.last == text.lastIndex }?.let { match ->
+        return ChargeTail(match.range, "", match.value)
+    }
+    return null
 }
+
+/** Charge stated by the formula itself, or null when it carries none. */
+fun formulaCharge(formula: String): Int? {
+    val tail = chargeTail(formula) ?: return null
+    val magnitude = tail.magnitude.toIntOrNull() ?: 1
+    return if (tail.signs.lastOrNull() == '-') -magnitude else magnitude
+}
+
+private fun stripCharge(formula: String): String =
+    chargeTail(formula)?.let { formula.trim().substring(0, it.range.first) } ?: formula

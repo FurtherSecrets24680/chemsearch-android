@@ -15,8 +15,6 @@ import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -36,12 +34,12 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.zIndex
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import androidx.navigation.NavBackStackEntry
@@ -60,7 +58,9 @@ import com.furthersecrets.chemsearch.data.OfflineTestMode
 import com.furthersecrets.chemsearch.data.ChemUiState
 import com.furthersecrets.chemsearch.data.DescSource
 import com.furthersecrets.chemsearch.data.ChemicalDatabase
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 enum class AppTab(val route: String) {
     SEARCH("search"),
@@ -349,6 +349,7 @@ private fun AnimatedContentTransitionScope<NavBackStackEntry>.mainTabExitTransit
 private fun CompoundOfTheDayBanner(
     compound: com.furthersecrets.chemsearch.widget.CompoundOfTheDay?,
     onOpen: () -> Unit,
+    onDismiss: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     if (compound == null) return
@@ -360,63 +361,93 @@ private fun CompoundOfTheDayBanner(
         border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(0.2f)),
         modifier = modifier.fillMaxWidth()
     ) {
-        Row(
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = if (compact) 13.dp else 16.dp, vertical = if (compact) 11.dp else 14.dp),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 12.dp)
+                // Room for the corner dismiss control: keeps the chevron centred while
+                // the X stays anchored in the top-right even on the shortest card.
+                .heightIn(min = if (compact) 74.dp else 86.dp)
         ) {
-            ChemIcon(
-                ChemAppIcons.Star,
-                contentDescription = null,
-                tint = MaterialTheme.colorScheme.primary,
-                modifier = Modifier.size(if (compact) 22.dp else 26.dp)
-            )
-            Column(
-                modifier = Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(2.dp)
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(
+                        start = if (compact) 13.dp else 16.dp,
+                        end = if (compact) 40.dp else 44.dp,
+                        top = if (compact) 11.dp else 14.dp,
+                        bottom = if (compact) 11.dp else 14.dp
+                    ),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 12.dp)
             ) {
-                Text(
-                    stringResource(R.string.ui_compound_of_the_day),
-                    style = MaterialTheme.typography.labelSmall,
-                    color = MaterialTheme.colorScheme.primary,
-                    fontWeight = FontWeight.Bold,
-                    letterSpacing = 1.sp
+                ChemIcon(
+                    ChemAppIcons.Star,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.size(if (compact) 22.dp else 26.dp)
                 )
-                Text(
-                    compound.name,
-                    style = MaterialTheme.typography.titleMedium,
-                    fontWeight = FontWeight.ExtraBold,
-                    color = MaterialTheme.colorScheme.onSurface,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
-                )
-                if (compound.formula.isNotBlank()) {
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
                     Text(
-                        toSubscriptFormula(compound.formula),
-                        style = MaterialTheme.typography.bodySmall,
-                        fontFamily = FontFamily.Monospace,
-                        color = MaterialTheme.colorScheme.onSurface.copy(0.6f),
+                        stringResource(R.string.ui_compound_of_the_day),
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary,
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 1.sp
+                    )
+                    Text(
+                        compound.name,
+                        style = MaterialTheme.typography.titleMedium,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = MaterialTheme.colorScheme.onSurface,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
+                    if (compound.formula.isNotBlank()) {
+                        Text(
+                            toSubscriptFormula(compound.formula),
+                            style = MaterialTheme.typography.bodySmall,
+                            fontFamily = FontFamily.Monospace,
+                            color = MaterialTheme.colorScheme.onSurface.copy(0.6f),
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                    if (compound.uses.isNotBlank()) {
+                        Text(
+                            compound.uses,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurface.copy(0.55f),
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
                 }
-                if (compound.uses.isNotBlank()) {
-                    Text(
-                        compound.uses,
-                        style = MaterialTheme.typography.bodySmall,
-                        color = MaterialTheme.colorScheme.onSurface.copy(0.55f),
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
+            }
+            IconButton(
+                onClick = onDismiss,
+                modifier = Modifier
+                    .align(Alignment.TopEnd)
+                    .padding(top = if (compact) 4.dp else 6.dp, end = if (compact) 4.dp else 6.dp)
+                    .size(if (compact) 26.dp else 30.dp)
+            ) {
+                Icon(
+                    Icons.Default.Close,
+                    contentDescription = stringResource(R.string.ui_dismiss_compound_of_the_day),
+                    tint = MaterialTheme.colorScheme.primary.copy(0.7f),
+                    modifier = Modifier.size(if (compact) 14.dp else 16.dp)
+                )
             }
             Icon(
                 Icons.Default.ChevronRight,
                 contentDescription = null,
                 tint = MaterialTheme.colorScheme.primary.copy(0.6f),
-                modifier = Modifier.size(20.dp)
+                modifier = Modifier
+                    .align(Alignment.CenterEnd)
+                    .padding(end = if (compact) 6.dp else 8.dp)
+                    .size(if (compact) 18.dp else 20.dp)
             )
         }
     }
@@ -497,6 +528,9 @@ private fun HomeSearchQuickActions(
 ) {
     val compact = LocalCompactMode.current
     val metrics = homeQuickActionLayoutMetrics(compact)
+    val isomerAccent = chemAdaptiveAccent(Color(0xFF56B6C2))
+    val tableAccent = chemAdaptiveAccent(Color(0xFF61AFEF))
+    val databaseAccent = chemAdaptiveAccent(Color(0xFF98C379))
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -517,14 +551,14 @@ private fun HomeSearchQuickActions(
             HomeSearchQuickActionButton(
                 title = stringResource(R.string.ui_isomer_search),
                 description = stringResource(R.string.ui_find_compounds_same_formula),
-                accent = Color(0xFF56B6C2),
+                accent = isomerAccent,
                 onClick = onIsomerSearch,
                 modifier = Modifier.weight(1f)
             ) {
                 Icon(
                     Icons.Default.Atom,
                     contentDescription = null,
-                    tint = Color(0xFF56B6C2),
+                    tint = isomerAccent,
                     modifier = Modifier.size(if (metrics.iconBoxSizeDp <= 32) 18.dp else 20.dp)
                 )
             }
@@ -533,28 +567,28 @@ private fun HomeSearchQuickActions(
             HomeSearchQuickActionButton(
                 title = stringResource(R.string.ui_periodic_table),
                 description = stringResource(R.string.ui_periodic_table_quick_action_subtitle),
-                accent = Color(0xFF61AFEF),
+                accent = tableAccent,
                 onClick = onPeriodicTable,
                 modifier = Modifier.weight(1f)
             ) {
                 ChemIcon(
                     ChemAppIcons.Table,
                     contentDescription = null,
-                    tint = Color(0xFF61AFEF),
+                    tint = tableAccent,
                     modifier = Modifier.size(if (metrics.iconBoxSizeDp <= 32) 18.dp else 20.dp)
                 )
             }
             HomeSearchQuickActionButton(
                 title = stringResource(R.string.ui_chemical_database),
                 description = stringResource(R.string.ui_chemical_database_quick_action_subtitle),
-                accent = Color(0xFF98C379),
+                accent = databaseAccent,
                 onClick = onChemicalDatabase,
                 modifier = Modifier.weight(1f)
             ) {
                 ChemIcon(
                     ChemAppIcons.Database,
                     contentDescription = null,
-                    tint = Color(0xFF98C379),
+                    tint = databaseAccent,
                     modifier = Modifier.size(if (metrics.iconBoxSizeDp <= 32) 18.dp else 20.dp)
                 )
             }
@@ -650,6 +684,7 @@ fun MainScreen(
     val temperatureUnit by vm.temperatureUnit.collectAsStateWithLifecycle()
     val highContrastOutlines by vm.highContrastOutlines.collectAsStateWithLifecycle()
     val cardsEnabled by vm.cardsEnabled.collectAsStateWithLifecycle()
+    val compoundOfDayHidden by vm.compoundOfDayHidden.collectAsStateWithLifecycle()
     val aiKeyStatus by vm.aiKeyStatus.collectAsStateWithLifecycle()
     val aiModelCatalogs by vm.aiModelCatalogs.collectAsStateWithLifecycle()
     val cacheSizeBytes by vm.cacheSizeBytes.collectAsStateWithLifecycle()
@@ -659,6 +694,7 @@ fun MainScreen(
     val showWelcome by vm.showWelcome.collectAsStateWithLifecycle()
     val context = LocalContext.current
     val focusManager = LocalFocusManager.current
+    val keyboardController = LocalSoftwareKeyboardController.current
     val snackbar = remember { SnackbarHostState() }
     val snackbarScope = rememberCoroutineScope()
     val favorites by vm.favorites.collectAsStateWithLifecycle()
@@ -678,18 +714,24 @@ fun MainScreen(
     var editingAiKeyProvider by remember { mutableStateOf<AiProvider?>(null) }
     var showAiProviderDialog by remember { mutableStateOf(false) }
     var showSuggestions by remember { mutableStateOf(false) }
-    var showSettings by remember { mutableStateOf(false) }
-    var showFavorites by remember { mutableStateOf(false) }
     var showAdvancedSearch by remember { mutableStateOf(false) }
     var offlineBannerDismissed by rememberSaveable { mutableStateOf(false) }
 
+    // Severity of the snackbar currently on screen. Error snackbars take the kind
+    // from the failed request; informational ones (undo prompts) stay neutral.
+    var snackbarSeverity by remember { mutableStateOf<com.furthersecrets.chemsearch.data.SearchErrorKind?>(null) }
+
     fun showUndoSnackbar(message: String, onUndo: () -> Unit) {
         val undoLabel = context.getString(R.string.ui_undo)
+        snackbarSeverity = null
         snackbarScope.launch {
             val result = snackbar.showSnackbar(
                 message = message,
                 actionLabel = undoLabel,
-                withDismissAction = true
+                withDismissAction = true,
+                // An action label defaults to Indefinite, which left the undo bar
+                // pinned over every screen until it was dismissed by hand.
+                duration = SnackbarDuration.Long
             )
             if (result == SnackbarResult.ActionPerformed) onUndo()
         }
@@ -813,7 +855,12 @@ fun MainScreen(
     }
 
     LaunchedEffect(state.error) {
-        state.error?.let { snackbar.showSnackbar(it); vm.clearError() }
+        val message = state.error
+        if (message != null) {
+            snackbarSeverity = state.errorKind ?: com.furthersecrets.chemsearch.data.SearchErrorKind.OTHER
+            snackbar.showSnackbar(message)
+            vm.clearError()
+        }
     }
 
     LaunchedEffect(state.suggestions) {
@@ -822,66 +869,6 @@ fun MainScreen(
         } else if (state.hasResult || state.isLoading) {
             showSuggestions = false
         }
-    }
-
-    if (showSettings) {
-        SettingsSheet(
-            isDark = isDark,
-            colorScheme = colorScheme,
-            appLanguage = appLanguage,
-            autoSuggest = autoSuggest,
-            compactMode = compactMode,
-            oledDarkTheme = oledDarkTheme,
-            defaultDescSource = defaultDescSource,
-            defaultStructureView = defaultStructureView,
-            formulaDisplayStyle = formulaDisplayStyle,
-            reduceMotion = reduceMotion,
-            highContrastOutlines = highContrastOutlines,
-            cardsEnabled = cardsEnabled,
-            temperatureUnit = temperatureUnit,
-            aiProvider = state.aiProvider,
-            aiKeyStatus = aiKeyStatus,
-            aiModelCatalogs = aiModelCatalogs,
-            updateNotificationsEnabled = updateNotificationsEnabled,
-            updateStatus = updateStatus,
-            onToggleTheme = { vm.toggleTheme() },
-            onSetColorScheme = { vm.setColorScheme(it) },
-            onSetAppLanguage = ::setAppLanguage,
-            onToggleAutoSuggest = { vm.toggleAutoSuggest() },
-            onToggleCompactMode = { vm.setCompactMode(!compactMode) },
-            onToggleOledDarkTheme = { vm.setOledDarkTheme(!oledDarkTheme) },
-            onSetDefaultDesc = { vm.setDefaultDescSource(it) },
-            onSetDefaultStructureView = { vm.setDefaultStructureView(it) },
-            onSetFormulaDisplayStyle = { vm.setFormulaDisplayStyle(it) },
-            onToggleReduceMotion = { vm.setReduceMotion(!reduceMotion) },
-            onToggleHighContrastOutlines = { vm.setHighContrastOutlines(!highContrastOutlines) },
-            onToggleCardsEnabled = { vm.setCardsEnabled(!cardsEnabled) },
-            onSetTemperatureUnit = { vm.setTemperatureUnit(it) },
-            onSetAiProvider = { vm.setAiProvider(it) },
-            onSetAiModel = { provider, model -> vm.setAiModel(provider, model) },
-            onRefreshAiModels = { provider -> vm.refreshAiModels(provider) },
-            onEditAiKey = { provider -> editingAiKeyProvider = provider; showSettings = false },
-            onClearAiKey = { provider -> vm.clearAiKey(provider) },
-            onClearHistory = { clearHistoryWithUndo() },
-            onToggleUpdateNotifications = { enabled -> vm.setUpdateNotificationsEnabled(enabled) },
-            onCheckForUpdates = { vm.checkForUpdates(manual = true) },
-            onDownloadUpdate = { vm.downloadUpdateApk() },
-            onOpenAbout = {
-                showSettings = false
-                navController.navigate(AboutRoute)
-            },
-            onDismiss = { showSettings = false }
-        )
-    }
-
-    if (showFavorites) {
-        FavoritesSheet(
-            favorites = favorites,
-            onSelect = { name -> vm.search(name); showFavorites = false },
-            onDelete = { cid -> deleteFavoriteWithUndo(cid) },
-            onMoveFavorite = { from, to -> vm.moveFavorite(from, to) },
-            onDismiss = { showFavorites = false }
-        )
     }
 
     if (showAdvancedSearch) {
@@ -967,7 +954,6 @@ fun MainScreen(
     val pageTopPadding = if (compactMode) 8.dp else 20.dp
     val pageBottomPadding = if (compactMode) 4.dp else 8.dp
     val pageSpacing = if (compactMode) 6.dp else 12.dp
-    val suggestionTopPadding = if (compactMode) 124.dp else 148.dp
 
     CompositionLocalProvider(
         LocalCompactMode provides compactMode,
@@ -976,22 +962,31 @@ fun MainScreen(
     ) {
     Scaffold(
         snackbarHost = {
-            SnackbarHost(snackbar) { data ->
-                // Color-code feedback by severity: calm teal for "nothing found",
-                // amber for retryable request problems, red for hard failures.
-                val kind = state.errorKind
-                val (container, content) = when (kind) {
+            SnackbarHost(
+                hostState = snackbar,
+                // The keyboard can cover the snackbar while the search field is focused;
+                // lifting it by the IME inset keeps undo prompts reachable.
+                modifier = Modifier.imePadding()
+            ) { data ->
+                // Color-code feedback by severity: calm accent for "nothing found",
+                // theme-aware amber for retryable request problems, red for hard
+                // failures. The action label (Undo) must be rendered here because
+                // the content lambda replaces Material's default snackbar content.
+                val warning = chemWarningColors()
+                val (container, content) = when (snackbarSeverity) {
                     com.furthersecrets.chemsearch.data.SearchErrorKind.NOT_FOUND ->
                         MaterialTheme.colorScheme.secondaryContainer to MaterialTheme.colorScheme.onSecondaryContainer
                     com.furthersecrets.chemsearch.data.SearchErrorKind.THROTTLED,
                     com.furthersecrets.chemsearch.data.SearchErrorKind.TIMEOUT,
                     com.furthersecrets.chemsearch.data.SearchErrorKind.BAD_REQUEST ->
-                        Color(0xFFFFF3D6) to Color(0xFF5B4A12)
+                        warning.container to warning.content
                     com.furthersecrets.chemsearch.data.SearchErrorKind.NETWORK,
                     com.furthersecrets.chemsearch.data.SearchErrorKind.SERVER,
-                    com.furthersecrets.chemsearch.data.SearchErrorKind.OTHER,
-                    null ->
+                    com.furthersecrets.chemsearch.data.SearchErrorKind.OTHER ->
                         MaterialTheme.colorScheme.errorContainer to MaterialTheme.colorScheme.onErrorContainer
+                    // Neutral surface for informational snackbars (undo prompts).
+                    null ->
+                        MaterialTheme.colorScheme.inverseSurface to MaterialTheme.colorScheme.inverseOnSurface
                 }
                 Snackbar(
                     containerColor = container,
@@ -1000,14 +995,39 @@ fun MainScreen(
                     dismissActionContentColor = content,
                     shape = RoundedCornerShape(14.dp)
                 ) {
-                    Row(verticalAlignment = Alignment.CenterVertically) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
                         Text(
                             data.visuals.message,
                             color = content,
+                            style = MaterialTheme.typography.bodyMedium,
                             modifier = Modifier.weight(1f)
                         )
-                        IconButton(onClick = { data.dismiss() }) {
-                            Icon(Icons.Default.Close, contentDescription = null, tint = content)
+                        data.visuals.actionLabel?.let { actionLabel ->
+                            TextButton(
+                                onClick = { data.performAction() },
+                                colors = ButtonDefaults.textButtonColors(contentColor = content),
+                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 4.dp)
+                            ) {
+                                Text(
+                                    actionLabel.uppercase(),
+                                    style = MaterialTheme.typography.labelMedium,
+                                    fontWeight = FontWeight.Bold,
+                                    maxLines = 1
+                                )
+                            }
+                        }
+                        if (data.visuals.withDismissAction) {
+                            IconButton(onClick = { data.dismiss() }) {
+                                Icon(
+                                    Icons.Default.Close,
+                                    contentDescription = stringResource(R.string.ui_close),
+                                    tint = content,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                            }
                         }
                     }
                 }
@@ -1029,12 +1049,14 @@ fun MainScreen(
                                 navigateToTab(item.tab)
                             },
                             icon = {
+                                // The label below already names the destination, so the
+                                // icon stays decorative to avoid double TalkBack output.
                                 AnimatedStateIcon(
                                     selected = isSelected,
                                     selectedIcon = item.selectedIcon,
                                     unselectedIcon = item.unselectedIcon,
-                                    selectedDescription = stringResource(item.labelRes),
-                                    unselectedDescription = stringResource(item.labelRes),
+                                    selectedDescription = null,
+                                    unselectedDescription = null,
                                     tint = if (isSelected) MaterialTheme.colorScheme.primary
                                     else MaterialTheme.colorScheme.onSurface.copy(0.5f),
                                     modifier = Modifier.size(22.dp)
@@ -1081,6 +1103,21 @@ fun MainScreen(
                         state.spectralRecords.isNotEmpty() ||
                         state.isLoadingPubChemContext
                     var showExtraCompoundInfo by rememberSaveable(state.cid, state.hasResult) { mutableStateOf(false) }
+                    val homeEmptyState = !state.hasResult && !state.isLoading && query.isBlank()
+                    val showDailyCompound = homeEmptyState && !compoundOfDayHidden
+                    // The bundled database is parsed off the main thread; the banner
+                    // simply appears once the pick is ready.
+                    val dailyCompound by produceState<com.furthersecrets.chemsearch.widget.CompoundOfTheDay?>(
+                        initialValue = null,
+                        showDailyCompound
+                    ) {
+                        value = if (!showDailyCompound) null else withContext(Dispatchers.IO) {
+                            com.furthersecrets.chemsearch.widget.CompoundOfTheDayPicker.pick(
+                                ChemicalDatabase.load(context),
+                                com.furthersecrets.chemsearch.widget.CompoundOfTheDayPicker.dayIndex()
+                            )
+                        }
+                    }
                     Box(modifier = Modifier.fillMaxSize()) {
                         LazyColumn(
                             modifier = Modifier
@@ -1091,7 +1128,13 @@ fun MainScreen(
                                         focusManager.clearFocus(force = true)
                                     }
                                 },
-                            contentPadding = PaddingValues(start = pageHorizontalPadding, end = pageHorizontalPadding, top = pageTopPadding, bottom = pageBottomPadding),
+                            contentPadding = PaddingValues(
+                                start = pageHorizontalPadding,
+                                end = pageHorizontalPadding,
+                                top = pageTopPadding,
+                                // Keep the random-compound FAB from covering the last row.
+                                bottom = pageBottomPadding + if (shouldShowRandomCompoundButton(state, query)) 76.dp else 0.dp
+                            ),
                             verticalArrangement = Arrangement.spacedBy(pageSpacing)
                         ) {
                             item {
@@ -1102,38 +1145,39 @@ fun MainScreen(
                             }
                             if (OfflineTestMode.enabled && !offlineBannerDismissed) {
                                 item {
+                                    val warning = chemWarningColors()
                                     Surface(
-                                        modifier = Modifier.fillMaxWidth().padding(horizontal = pageHorizontalPadding),
+                                        modifier = Modifier.fillMaxWidth(),
                                         shape = RoundedCornerShape(14.dp),
-                                        color = Color(0xFFF59E0B).copy(alpha = 0.12f),
-                                        border = BorderStroke(1.dp, Color(0xFFF59E0B).copy(alpha = 0.4f))
+                                        color = warning.container,
+                                        border = BorderStroke(1.dp, warning.content.copy(0.34f))
                                     ) {
                                         Row(
-                                            modifier = Modifier.padding(start = 12.dp, end = 4.dp, top = 4.dp, bottom = 4.dp),
+                                            modifier = Modifier.padding(start = 12.dp, end = 4.dp, top = 2.dp, bottom = 2.dp),
                                             verticalAlignment = Alignment.CenterVertically,
                                             horizontalArrangement = Arrangement.spacedBy(9.dp)
                                         ) {
                                             Icon(
                                                 Icons.Default.WifiSlash,
                                                 contentDescription = null,
-                                                tint = Color(0xFFF59E0B),
+                                                tint = warning.content,
                                                 modifier = Modifier.size(16.dp)
                                             )
                                             Text(
                                                 stringResource(R.string.ui_offline_test_mode_active_banner),
                                                 style = MaterialTheme.typography.labelSmall,
                                                 fontWeight = FontWeight.SemiBold,
-                                                color = Color(0xFFF59E0B),
+                                                color = warning.content,
                                                 modifier = Modifier.weight(1f)
                                             )
                                             IconButton(
                                                 onClick = { offlineBannerDismissed = true },
-                                                modifier = Modifier.size(24.dp)
+                                                modifier = Modifier.size(30.dp)
                                             ) {
                                                 Icon(
                                                     Icons.Default.Close,
                                                     contentDescription = stringResource(R.string.ui_close),
-                                                    tint = Color(0xFFF59E0B),
+                                                    tint = warning.content,
                                                     modifier = Modifier.size(14.dp)
                                                 )
                                             }
@@ -1142,23 +1186,48 @@ fun MainScreen(
                                 }
                             }
                             item {
-                                SearchBar(
-                                    query = query,
-                                    onQueryChange = {
-                                        vm.onQueryChange(it)
-                                        if (it.isNotEmpty() && autoSuggest) showSuggestions = true
-                                    },
-                                    onSearch = { showSuggestions = false; focusManager.clearFocus(); vm.search() },
-                                    onClear = {
-                                        vm.clearSearchResult()
-                                        showSuggestions = false
-                                    },
-                                    onAdvancedSearch = {
-                                        showSuggestions = false
-                                        focusManager.clearFocus()
-                                        showAdvancedSearch = true
+                                Column {
+                                    SearchBar(
+                                        query = query,
+                                        onQueryChange = {
+                                            vm.onQueryChange(it)
+                                            if (it.isNotEmpty() && autoSuggest) showSuggestions = true
+                                        },
+                                        onSearch = {
+                                            showSuggestions = false
+                                            focusManager.clearFocus()
+                                            vm.search()
+                                        },
+                                        onClear = {
+                                            vm.clearSearchResult()
+                                            showSuggestions = false
+                                        },
+                                        onAdvancedSearch = {
+                                            showSuggestions = false
+                                            focusManager.clearFocus()
+                                            showAdvancedSearch = true
+                                        }
+                                    )
+                                    // Suggestions sit directly under the search field instead of
+                                    // floating at a hardcoded offset, so banners, language changes
+                                    // and compact mode can never push them out of alignment.
+                                    AnimatedVisibility(
+                                        visible = showSuggestions && state.suggestions.isNotEmpty(),
+                                        enter = if (reduceMotion) fadeIn(tween(80)) else fadeIn(tween(ChemMotionFast)),
+                                        exit = if (reduceMotion) fadeOut(tween(80)) else fadeOut(tween(ChemMotionFast))
+                                    ) {
+                                        Box(modifier = Modifier.padding(top = pageSpacing)) {
+                                            SuggestionsDropdown(
+                                                suggestions = state.suggestions,
+                                                onSelect = {
+                                                    showSuggestions = false
+                                                    focusManager.clearFocus()
+                                                    vm.search(it)
+                                                }
+                                            )
+                                        }
                                     }
-                                )
+                                }
                             }
                             if (!state.hasResult && !state.isLoading && state.searchCorrectionSuggestions.isNotEmpty()) {
                                 item {
@@ -1174,17 +1243,28 @@ fun MainScreen(
                                 }
                             }
 
-                            if (!state.hasResult && !state.isLoading && query.isBlank()) {
-                                item {
-                                    val dailyCompound = remember {
-                                        com.furthersecrets.chemsearch.widget.CompoundOfTheDayPicker
-                                            .pick(ChemicalDatabase.load(context), com.furthersecrets.chemsearch.widget.CompoundOfTheDayPicker.dayIndex())
+                            if (homeEmptyState && !compoundOfDayHidden) {
+                                dailyCompound?.let { todaysCompound ->
+                                    item(key = "compound-of-the-day") {
+                                        CompoundOfTheDayBanner(
+                                            compound = todaysCompound,
+                                            onOpen = { vm.search(todaysCompound.name) },
+                                            onDismiss = {
+                                                // The search field often still holds focus here; closing the
+                                                // keyboard keeps the undo snackbar at the bottom of the screen.
+                                                focusManager.clearFocus(force = true)
+                                                keyboardController?.hide()
+                                                vm.setCompoundOfDayHidden(true)
+                                                showUndoSnackbar(
+                                                    context.getString(R.string.ui_compound_of_the_day_hidden)
+                                                ) { vm.setCompoundOfDayHidden(false) }
+                                            }
+                                        )
                                     }
-                                    CompoundOfTheDayBanner(
-                                        compound = dailyCompound,
-                                        onOpen = { dailyCompound?.let { vm.search(it.name) } }
-                                    )
                                 }
+                            }
+
+                            if (homeEmptyState) {
                                 item {
                                     HomeStarterSuggestions(
                                         suggestions = homeStarterSuggestions,
@@ -1487,6 +1567,7 @@ fun MainScreen(
                                 reduceMotion = reduceMotion,
                                 highContrastOutlines = highContrastOutlines,
                                 cardsEnabled = cardsEnabled,
+                                compoundOfDayHidden = compoundOfDayHidden,
                                 temperatureUnit = temperatureUnit,
                                 aiProvider = state.aiProvider,
                                 aiKeyStatus = aiKeyStatus,
@@ -1508,6 +1589,7 @@ fun MainScreen(
                                 onToggleReduceMotion = { vm.setReduceMotion(!reduceMotion) },
                                 onToggleHighContrastOutlines = { vm.setHighContrastOutlines(!highContrastOutlines) },
                                 onToggleCardsEnabled = { vm.setCardsEnabled(!cardsEnabled) },
+                                onSetCompoundOfDayHidden = { vm.setCompoundOfDayHidden(it) },
                                 onSetTemperatureUnit = { vm.setTemperatureUnit(it) },
                                 onSetAiProvider = { vm.setAiProvider(it) },
                                 onSetAiModel = { provider, model -> vm.setAiModel(provider, model) },
@@ -1586,29 +1668,6 @@ fun MainScreen(
                 }
             }
 
-            AnimatedVisibility(
-                visible = showSuggestions && state.suggestions.isNotEmpty(),
-                modifier = Modifier
-                    .padding(top = suggestionTopPadding, start = pageHorizontalPadding, end = pageHorizontalPadding)
-                    .zIndex(10f),
-                enter = if (reduceMotion) fadeIn(tween(80)) else slideInVertically(
-                    animationSpec = tween(ChemMotionMedium, easing = ChemMotionEasing),
-                    initialOffsetY = { -it / 6 }
-                ) + fadeIn(tween(ChemMotionFast)),
-                exit = if (reduceMotion) fadeOut(tween(80)) else slideOutVertically(
-                    animationSpec = tween(ChemMotionFast, easing = ChemMotionEasing),
-                    targetOffsetY = { -it / 8 }
-                ) + fadeOut(tween(ChemMotionFast))
-            ) {
-                SuggestionsDropdown(
-                    suggestions = state.suggestions,
-                    onSelect = {
-                        showSuggestions = false
-                        focusManager.clearFocus()
-                        vm.search(it)
-                    }
-                )
-            }
         }
     }
     }

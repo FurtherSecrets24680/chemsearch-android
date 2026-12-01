@@ -40,7 +40,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        parseLaunchIntent(intent)
+        // The launch intent survives configuration changes. Parsing it again on
+        // every recreation re-ran deep links (e.g. a widget search) after a
+        // rotation, so only handle it for a genuinely fresh launch.
+        if (savedInstanceState == null) parseLaunchIntent(intent)
         WindowCompat.setDecorFitsSystemWindows(window, false)
         setContent {
             val isDark by vm.isDarkTheme.collectAsStateWithLifecycle()

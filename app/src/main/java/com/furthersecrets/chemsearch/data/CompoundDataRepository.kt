@@ -160,7 +160,7 @@ class CompoundDataRepository(
         runCatching {
             val request = Request.Builder()
                 .url("https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/$cid/PNG?image_size=large")
-                .header("User-Agent", "ChemSearch/1.0 (Android; github.com/FurtherSecrets24680)")
+                .header("User-Agent", CHEMSEARCH_USER_AGENT)
                 .build()
             ApiClient.rawHttp.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) return@runCatching null

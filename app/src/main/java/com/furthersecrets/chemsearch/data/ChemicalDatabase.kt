@@ -128,11 +128,6 @@ data class ChemicalDatabaseSummary(
     val reactions: Int = 0
 )
 
-data class ChemicalDatabaseSummaryRow(
-    val label: String,
-    val count: Int
-)
-
 fun summarizeChemicalDatabase(entries: List<ChemicalDbEntry>): ChemicalDatabaseSummary {
     val counts = entries.groupingBy { it.category }.eachCount()
     return ChemicalDatabaseSummary(
@@ -142,16 +137,6 @@ fun summarizeChemicalDatabase(entries: List<ChemicalDbEntry>): ChemicalDatabaseS
         reactions = counts[ChemicalDbCategory.REACTIONS] ?: 0
     )
 }
-
-fun chemicalDatabaseSummaryRows(summary: ChemicalDatabaseSummary): List<ChemicalDatabaseSummaryRow> =
-    listOf(
-        ChemicalDatabaseSummaryRow("Substances:", summary.substances),
-        ChemicalDatabaseSummaryRow("Ions:", summary.ions),
-        ChemicalDatabaseSummaryRow("Functional groups:", summary.functionalGroups),
-        ChemicalDatabaseSummaryRow("Reactions:", summary.reactions)
-    )
-
-fun chemicalDatabaseTotalEntriesLabel(total: Int): String = "Total entries: $total"
 
 object ChemicalDatabase {
     private const val SUBSTANCES_ASSET = "chemical_database/substances.json"

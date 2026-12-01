@@ -79,6 +79,7 @@ import com.furthersecrets.chemsearch.data.calculateOxidationStates
 import com.furthersecrets.chemsearch.data.fetchGeneratedSdfFromIdentifiers
 import com.furthersecrets.chemsearch.data.calculatePhPoh
 import com.furthersecrets.chemsearch.data.calculateMolarMass as calculateDomainMolarMass
+import com.furthersecrets.chemsearch.data.formulaCharge
 import com.furthersecrets.chemsearch.data.formatPhPohNumber
 import com.furthersecrets.chemsearch.data.formatConventionalFormula
 import com.furthersecrets.chemsearch.data.isUsableSdf
@@ -651,10 +652,10 @@ private fun ToolGridCard(
 @Composable
 internal fun toolCategoryAccent(category: ToolCategory): Color? = when (category) {
     ToolCategory.ALL -> null
-    ToolCategory.VISUALIZE -> Color(0xFF61AFEF)
-    ToolCategory.CALCULATORS -> Color(0xFF56B6C2)
-    ToolCategory.REACTIONS -> Color(0xFFE5C07B)
-    ToolCategory.STOICHIOMETRY -> Color(0xFF98C379)
+    ToolCategory.VISUALIZE -> chemAdaptiveAccent(Color(0xFF61AFEF))
+    ToolCategory.CALCULATORS -> chemAdaptiveAccent(Color(0xFF56B6C2))
+    ToolCategory.REACTIONS -> chemAdaptiveAccent(Color(0xFFE5C07B))
+    ToolCategory.STOICHIOMETRY -> chemAdaptiveAccent(Color(0xFF98C379))
 }
 
 @Composable
@@ -941,6 +942,12 @@ private data class CalcResult(
 
 private fun parseFormulaForCalc(formula: String): Map<String, Int> =
     parseFormulaElementCounts(formula)
+
+/** "+3", "-2", "0" — charge totals read better with an explicit sign. */
+private fun signedCharge(value: Int): String = when {
+    value > 0 -> "+$value"
+    else -> "$value"
+}
 
 private fun calculateMolarMass(formula: String): CalcResult {
     val result = calculateDomainMolarMass(formula)
@@ -1568,7 +1575,7 @@ fun SmilesVisualizer(isDark: Boolean) {
                                         Text(
                                             label,
                                             modifier = Modifier.padding(vertical = 8.dp),
-                                            color = if (activeTab == idx) Color.White else MaterialTheme.colorScheme.onSurface.copy(0.55f),
+                                            color = if (activeTab == idx) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface.copy(0.55f),
                                             style = MaterialTheme.typography.labelMedium,
                                             fontWeight = FontWeight.SemiBold,
                                             textAlign = TextAlign.Center
@@ -1716,7 +1723,8 @@ fun ReactionBalancer() {
         "Fe + O2 ⟶ Fe2O3",
         "C3H8 + O2 ⟶ CO2 + H2O",
         "Al + HCl ⟶ AlCl3 + H2",
-        "KMnO4 + HCl ⟶ KCl + MnCl2 + H2O + Cl2"
+        "KMnO4 + HCl ⟶ KCl + MnCl2 + H2O + Cl2",
+        "Fe3+ + 3OH- ⟶ Fe(OH)3"
     )
 
     var showInfo by remember { mutableStateOf(false) }
@@ -1949,6 +1957,44 @@ fun ReactionBalancer() {
                                     if (balanced) Icons.Default.CheckCircle else Icons.Default.Cancel,
                                     null,
                                     tint = if (balanced) Color(0xFF22C55E) else MaterialTheme.colorScheme.error,
+                                    modifier = Modifier.width(24.dp).size(16.dp)
+                                )
+                            }
+                        }
+
+                        // Ionic equations balance on charge as well as atoms; ions are
+                        // only meaningful when both sides carry the same total charge.
+                        val reactantCharge = res.reactants.sumOf { (f, c) -> (formulaCharge(f) ?: 0) * c }
+                        val productCharge = res.products.sumOf { (f, c) -> (formulaCharge(f) ?: 0) * c }
+                        val anyChargedTerm = (res.reactants + res.products).any { (f, _) -> formulaCharge(f) != null }
+                        if (anyChargedTerm) {
+                            val chargeBalanced = reactantCharge == productCharge
+                            Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                                Text(
+                                    stringResource(R.string.ui_charge),
+                                    modifier = Modifier.weight(1f),
+                                    style = MaterialTheme.typography.labelSmall,
+                                    fontWeight = FontWeight.Bold,
+                                    color = if (chargeBalanced) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.error
+                                )
+                                Text(
+                                    signedCharge(reactantCharge),
+                                    modifier = Modifier.weight(1f),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    fontFamily = FontFamily.Monospace,
+                                    textAlign = TextAlign.Center
+                                )
+                                Text(
+                                    signedCharge(productCharge),
+                                    modifier = Modifier.weight(1f),
+                                    style = MaterialTheme.typography.bodySmall,
+                                    fontFamily = FontFamily.Monospace,
+                                    textAlign = TextAlign.Center
+                                )
+                                Icon(
+                                    if (chargeBalanced) Icons.Default.CheckCircle else Icons.Default.Warning,
+                                    contentDescription = if (chargeBalanced) null else stringResource(R.string.ui_charge),
+                                    tint = if (chargeBalanced) Color(0xFF22C55E) else MaterialTheme.colorScheme.error,
                                     modifier = Modifier.width(24.dp).size(16.dp)
                                 )
                             }

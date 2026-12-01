@@ -187,6 +187,15 @@ object CompoundWidgetViews {
             putExtra(com.furthersecrets.chemsearch.ChemLaunchContract.EXTRA_QUERY, query ?: "")
         }
 
+    /**
+     * Request codes must be unique per widget. PendingIntent equality ignores
+     * extras, so two widgets sharing a request code (and therefore an Intent
+     * filter) would overwrite each other and tapping one widget would search
+     * for the other widget's compound.
+     */
+    const val DAILY_WIDGET_REQUEST_CODE = 101
+    const val RANDOM_WIDGET_REQUEST_CODE = 102
+
     fun searchPendingIntent(context: Context, query: String?, requestCode: Int): PendingIntent =
         PendingIntent.getActivity(
             context,
@@ -225,7 +234,14 @@ class CompoundWidgetProvider : AppWidgetProvider() {
             views, compound,
             R.id.widget_name, R.id.widget_formula, R.id.widget_uses
         )
-        views.setOnClickPendingIntent(R.id.widget_root, CompoundWidgetViews.searchPendingIntent(context, compound?.name, 0))
+        views.setOnClickPendingIntent(
+            R.id.widget_root,
+            CompoundWidgetViews.searchPendingIntent(
+                context,
+                compound?.name,
+                CompoundWidgetViews.DAILY_WIDGET_REQUEST_CODE
+            )
+        )
         appWidgetManager.updateAppWidget(appWidgetIds, views)
     }
 
@@ -279,7 +295,14 @@ class CompoundWidgetRefreshWorker(
             views, compound,
             R.id.widget_name, R.id.widget_formula, R.id.widget_uses
         )
-        views.setOnClickPendingIntent(R.id.widget_root, CompoundWidgetViews.searchPendingIntent(context, compound?.name, 0))
+        views.setOnClickPendingIntent(
+            R.id.widget_root,
+            CompoundWidgetViews.searchPendingIntent(
+                context,
+                compound?.name,
+                CompoundWidgetViews.DAILY_WIDGET_REQUEST_CODE
+            )
+        )
         manager.updateAppWidget(ids, views)
         return Result.success()
     }
@@ -330,7 +353,14 @@ class RandomCompoundWidgetProvider : AppWidgetProvider() {
             R.id.widget_random_name, R.id.widget_random_formula, R.id.widget_random_uses
         )
         views.setTextViewText(R.id.widget_random_hint, context.getString(R.string.ui_widget_random_tap_refresh))
-        views.setOnClickPendingIntent(R.id.widget_random_root, CompoundWidgetViews.searchPendingIntent(context, compound?.name, 0))
+        views.setOnClickPendingIntent(
+            R.id.widget_random_root,
+            CompoundWidgetViews.searchPendingIntent(
+                context,
+                compound?.name,
+                CompoundWidgetViews.RANDOM_WIDGET_REQUEST_CODE
+            )
+        )
 
         val refreshIntent = Intent(context, RandomCompoundWidgetProvider::class.java).apply {
             action = ACTION_RANDOMIZE

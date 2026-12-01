@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Lukk</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">Innstillinger</string>
     <string name="ui_clipboard_logs" translatable="true">Logger</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Nettverk diagnostikk</string>
-    <string name="ui_clipboard_memory" translatable="true">Minne</string>
     <string name="ui_clipboard_endpoints" translatable="true">Endepunkter</string>
     <string name="ui_complete_ionic_equation" translatable="true">Fullfør ionisk likning</string>
     <string name="ui_molecular_equation" translatable="true">Molekylær likning</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Alle %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d oppføringer</string>
-    <string name="ui_error_no_release_tag" translatable="true">Ingen utgivelses-tag funnet.</string>
     <string name="ui_error_update_check_failed" translatable="true">Oppdatering sjekk mislyktes.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">Ingen APK nedlastingslenke funnet.</string>
     <string name="ui_error_update_download_failed" translatable="true">Nedlasting av oppdatering mislyktes.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">Tømme nylige søk?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Dette fjerner listen over nylige søk på denne enheten.</string>
     <string name="ui_clear_all" translatable="true">Fjern alle</string>
-    <string name="ui_synonym" translatable="true">Synonym</string>
     <string name="ui_regenerate" translatable="true">Generer på nytt</string>
     <string name="ui_no_ghs_classification_available" translatable="true">Ingen GHS-klassifisering tilgjengelig.</string>
     <string name="ui_pictograms" translatable="true">PIKTOGRAMMER</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Mappesti</string>
     <string name="ui_leave_blank_for_default" translatable="true">La feltet stå tomt for standard</string>
     <string name="ui_export_library" translatable="true">Eksporter bibliotek</string>
-    <string name="ui_chemsearch_molfile" translatable="true">ChemSearch-molfile</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Slå sikkerhetskopien sammen med ditt nåværende bibliotek, eller erstatt nåværende favoritter og nedlastinger med sikkerhetskopifilen.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Angi en egendefinert sti, eller la feltet stå tomt for å bruke appens standardbuffer-mappe.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">Standard: appens interne buffer. Egendefinerte stier må være skrivbare.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Innstillinger</string>
-    <string name="ui_settings_2" translatable="true">Innstillinger</string>
     <string name="ui_theme_mode" translatable="true">Temamodus</string>
     <string name="ui_color_scheme" translatable="true">Fargeskjema</string>
     <string name="ui_language">Språk</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">Appen startes på nytt for å bruke språket.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Vises automatisk når du søker etter en forbindelse</string>
     <string name="ui_chemsearch_app_icon" translatable="true">ChemSearch-appikon</string>
     <string name="ui_move_up" translatable="true">Flytt opp</string>
     <string name="ui_move_down" translatable="true">Flytt ned</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">JURIDISK &amp; SIKKERHET</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Åpne lagrede forbindelser, offline-kopier, periodesystemet eller den kjemiske databasen.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Sorteringsmodus: Bruk pilene til å flytte favorittene.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Trykk på pilene for å flytte favoritter.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Trykk på et kort for å åpne det. Favoritter lagres bare på denne enheten.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Sorteringsmodus: Bruk pilene til å flytte oppføringer.</string>
     <string name="ui_no_matches_found" translatable="true">Ingen treff funnet.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Maskerte innstillinger kopiert</string>
     <string name="ui_copied_d_lines" translatable="true">%1$d linjer kopiert</string>
     <string name="ui_diagnostics_copied" translatable="true">Diagnostikk kopiert</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Minneøyeblikksbilde kopiert</string>
     <string name="ui_all_preferences_wiped" translatable="true">Alle innstillinger slettet. Start appen på nytt.</string>
     <string name="ui_grant_notification_permission" translatable="true">Gi varslingstillatelse først</string>
     <string name="ui_test_notification_sent" translatable="true">Testvarsel sendt</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">FEILSØKINGSINNSTILLINGER</string>
     <string name="ui_sharedpreferences_dump" translatable="true">SharedPreferences-dump</string>
     <string name="ui_no_keys_stored" translatable="true">Ingen nøkler lagret.</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">Sanelogs</string>
-    <string name="ui_logs" translatable="true">logger</string>
     <string name="ui_network_diagnostics" translatable="true">Nettverksdiagnostikk</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Minneinformasjon</string>
     <string name="ui_jvm_heap" translatable="true">JVM-heap</string>
     <string name="ui_system_ram" translatable="true">System-RAM</string>
     <string name="ui_low_memory" translatable="true">Lite minne</string>
-    <string name="ui_memory" translatable="true">Minne</string>
     <string name="ui_wipe_all_preferences" translatable="true">Slette alle innstillinger?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Dette fjerner eldre innstillinger, krypterte nøkkeloppføringer, historikk, favoritter og feilsøkingsflagg. DataStore-innstillinger, Room-nedlastinger og bufferfiler slettes ikke. Du må låse opp feilsøkingsinnstillingene på nytt.</string>
     <string name="ui_wipe_now" translatable="true">Slett nå</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Krasj nå</string>
     <string name="ui_verbose_logging" translatable="true">Detaljert logging</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">Endepunkter</string>
     <string name="ui_hide_debug_settings" translatable="true">Skjul feilsøkingsinnstillingene</string>
     <string name="ui_debug_settings_title" translatable="true">Innstillinger for feilsøking</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Aktiverer debug/info-logger (taged \'ChemSearch\') i Logcat og i-app buffer. Feil fanges alltid. Deaktiver for å redusere støy.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Begrensning reagens</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">MOLFORHOLD (i forhold til det begrensende reagensen)</string>
     <string name="ui_theoretical_yield" translatable="true">TEORETISK UTBYTTE</string>
-    <string name="ui_excess_reactants" translatable="true">REAKTANTER I OVERSKUDD</string>
     <string name="ui_target_product" translatable="true">Målprodukt:</string>
     <string name="ui_actual_yield_optional" translatable="true">Faktisk utbytte (valgfritt)</string>
     <string name="ui_e_g_1_25" translatable="true">f.eks. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">Hvordan låser jeg opp feilsøkingsinnstillingene?</string>
     <string name="ui_faq_debug_a" translatable="true">Trykk på byggenummeret på Om skjermen fem ganger. Feilsøkingsinnstillingene er for diagnostisering, endepunktskontroller, logger og utviklingstest.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Ofte stilte spørsmål</string>
-    <string name="ui_settings_favorites" translatable="true">Favoritter</string>
     <string name="ui_formula_display" translatable="true">Formel skjerm</string>
     <string name="ui_import_settings" translatable="true">Importer innstillinger</string>
     <string name="ui_live_log_viewer" translatable="true">Live log-seer</string>
     <string name="ui_ai_provider_and_keys" translatable="true">AI-leverandør og nøkler</string>
-    <string name="ui_dark_mode" translatable="true">Mørk Modus</string>
     <string name="ui_search_history" translatable="true">Søk i historikk</string>
     <string name="ui_autosuggestions" translatable="true">Autosuggesier</string>
     <string name="ui_compact_mode" translatable="true">Kompakt modus</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Vis mer innhold per skjerm</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Bruk flatoroverganger og endre størrelse</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Varsle når en ny versjon er tilgjengelig</string>
-    <string name="ui_subtitle_try_different" translatable="true">Prøv et annet navn, formel eller CID.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Raske svar om KjemSøk</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Stasjoner, ioner, grupper, reaksjoner</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Trykk på nedlastingsikonet under stjernen på en hvilken som helst forbindelse</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Trykk på stjerneikonet på noen av komponentene</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Topp ubehandlet unntak for testing</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM-heap + system-RAM</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">AMOLED modus</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">True-svart bakgrunn for hvert fargevalg</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Skru på mørk modus for å bruke AMOLED modus</string>
-    <string name="ui_currently_dark" translatable="true">Foreløpig mørkt</string>
-    <string name="ui_currently_light" translatable="true">Lys nå</string>
     <string name="ui_structure_view_2d" translatable="true">2D</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">Sist brukt</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Smaragd</string>
     <string name="ui_color_rose" translatable="true">Rosa</string>
     <string name="ui_color_amber" translatable="true">Rav</string>
-    <string name="ui_section_data" translatable="true">Data</string>
     <string name="ui_section_updates" translatable="true">Oppdateringer</string>
     <string name="ui_reference" translatable="true">Referanse</string>
     <string name="ui_open" translatable="true">Åpne</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Masse per enhetsvolum nær standardforhold når det oppgis.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Temperatur der elementet endres fra fast til væske.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Temperatur der elementet endres fra væske til gass.</string>
-    <string name="ui_trend_variable" translatable="true">Varierer</string>
     <string name="ui_trend_electronegativity" translatable="true">Elektronegativitet</string>
     <string name="ui_trend_atomic_radius" translatable="true">Atomisk radius</string>
     <string name="ui_trend_ionization_energy" translatable="true">Ionisering energi</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d oppført verdier · Rekkevidde %2$s</string>
     <string name="ui_na" translatable="true">i/v</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Nøyaktig</string>
-    <string name="ui_structure_search_similar" translatable="true">Liknende</string>
-    <string name="ui_structure_search_contains" translatable="true">Inneholder</string>
-    <string name="ui_structure_search_part_of" translatable="true">Del av</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Finn samme struktur</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Finn lukke 2D-treff</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Finn forbindelser som inneholder denne tegningen</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Finn konstruksjoner i denne tegningen</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Syklopropane</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Syklobutan</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Syklopentan</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Cyclohexan</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Cycloheptan</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Syklooktan</string>
-    <string name="ui_ring_benzene" translatable="true">Benzen</string>
-    <string name="ui_ring_pyridine" translatable="true">Pyridin</string>
-    <string name="ui_ring_furan" translatable="true">Furan</string>
-    <string name="ui_ring_thiophene" translatable="true">Tiofen</string>
-    <string name="ui_ring_pyrrole" translatable="true">Pyrrol</string>
-    <string name="ui_ring_imidazole" translatable="true">Imidazol</string>
-    <string name="ui_ring_oxazole" translatable="true">oksazol</string>
-    <string name="ui_ring_thiazole" translatable="true">Tiazol</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Etylkjede</string>
-    <string name="ui_chain_propyl" translatable="true">Propylkjede</string>
-    <string name="ui_chain_butyl" translatable="true">Butylkjede</string>
-    <string name="ui_chain_hexyl" translatable="true">Heksylkjede</string>
-    <string name="ui_chain_carbonyl" translatable="true">Karbonyl</string>
-    <string name="ui_chain_nitrile" translatable="true">Nitril</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Hydroksyl</string>
-    <string name="ui_chain_amino" translatable="true">Amino</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Legg til minst ett obligasjonslån så PubChem kan sammenligne en struktur.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Koble til alle Fragmenter før søking.</string>
-    <string name="ui_structure_warning_large" translatable="true">Svært store tegninger kan være trege eller avvises av PubChem.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Aromatiske obligasjoner eksporteres til V2000 aromatiske obligasjoner type 4.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Angi en formel</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">Kunne ikke analysere formelen i nærheten av%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">Kunne ikke analysere formel</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">Elementantallet må være større enn null</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Ugyldig ledende multiplikator</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">Multiplikator må etterfølges av en formel</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Ugyldig formeltegn \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Ulukket gruppe</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Umatchet avslutningsgruppe</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">PubChem 3D-konformer</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Generert reserveløsning</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Android Frakoblet først</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">Klassifisering av Pubchem GHS</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">ladning %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Generert estimat fra %1$s ved hjelp av NCI/CADD resolver.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">IUPAC navn</string>
     <string name="ui_info_iupac_name_body" translatable="true">Det systematiske navnet som den internasjonale forbunden og offentlig offentlig offentlig regelverk. Beskriver strukturen ved hjelp av en standard navngivningskonvensjon.</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Bare SMILER som gjenkjennes av PubChem, kan visualiseres. Novel eller hypotetiske molekyler som ikke er i PubChem, returnerer ikke noe resultat.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Slik angir du likninger</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Skriv reaktanter til venstre og produktene til høyre, separert med \'dri \'. Separate forbindelser med \'+\'. Eksempel: H2 + O2 ARS H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Skriv reaktanter til venstre og produkter til høyre, atskilt med \'⟶\'. Skill forbindelser med \'+\'. Eksempel: H2 + O2 ⟶ H2O. En ladning skrives etter formelen: Fe3+, OH- eller SO4^2-, når ladningen har mer enn ett siffer.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Koeffisienter</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">Ikke skriv inn koeffisienter. Appen bestemmer dem. H2 + O2 εH2O, ikke 2H2 + O2 dri 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Slik fungerer det</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">Balanseren bygger en matriks av elementtellinger og løser systemet ved hjelp av Gaussisk eliminasjon med nøyaktig rasjonell aritmetisk for å finne heltallskoeffisienter.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Støttede formler</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Standard molekylære formler med parentes støttes, f.eks. Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Standard molekylformler med parenteser støttes, f.eks. Ca(OH)2, Al2(SO4)3. Atomtall vises som senket skrift og ladninger som hevet skrift, så Fe3+ + 3OH- ⟶ Fe(OH)3 balanseres også på ladning.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Likninger som ikke kan balanseres med helvetesild (f.eks. noen redoksreaksjoner som krever en halvreaksjonsmetode) vil ikke finne korrekt.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Bekreftelse</string>
     <string name="ui_balancer_info_verification_body" translatable="true">Elementet teller tabellen under resultatet viser at atomer er konservert. Du kan verifisere balansen manuelt.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Tegn eller importer en struktur før den renses.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Lim inn en SMILES, InChI eller molfile først.</string>
     <string name="ui_error_no_models_returned" translatable="true">Ingen modeller returnert. Standardmodeller beholdes.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">Kjemisk forbindelse ikke funnet. Prøv et annet navn eller en annen stavemåte.</string>
-    <string name="ui_error_not_found" translatable="true">Ikke funnet</string>
     <string name="ui_error_could_not_load_compound" translatable="true">Kunne ikke laste forbindelsen (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">Kunne ikke rense denne strukturen.</string>
     <string name="ui_error_no_structure_matches" translatable="true">Ingen strukturtreff funnet.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Kovalent bundne enheter</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Hydrogenbindingsakseptorer</string>
     <string name="ui_filter_includes_s" translatable="true">Inkluderer %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Ingen filtre</string>
     <string name="ui_prop_exact_mass" translatable="true">Nøyaktig masse</string>
     <string name="ui_saved_search_count_one" translatable="true">1 lagret søk</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Monoisotopisk masse</string>
-    <string name="ui_db_summary_ions" translatable="true">Ioner</string>
-    <string name="ui_group_period_d" translatable="true">Gruppe %1$d, periode %2$d</string>
     <string name="ui_prop_count_total" translatable="true">%1$d totalt</string>
     <string name="ui_filter_has_ghs" translatable="true">Har GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Reaksjoner</string>
     <string name="ui_prop_hbond_donors" translatable="true">Hydrogenbindingsdonorer</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D-donorfunksjoner</string>
     <string name="ui_filter_mw_le_s" translatable="true">MW &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">%1$d definerte</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Effektive 3D-rotorer</string>
-    <string name="ui_db_summary_substances" translatable="true">Stoffer</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Antall tunge atomer</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">Antall 3D-konformere</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Funksjonelle grupper</string>
     <string name="ui_filter_has_3d" translatable="true">Har 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Ladning %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">Konformer-RMSD</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Reaktant %1$d</string>
     <string name="ui_add_reactant">Legg til reaktant</string>
     <string name="ui_predict_reaction">Forutsi produkter</string>
-    <string name="ui_error_enter_two_reactants">Skriv inn to reaktanter.</string>
     <string name="ui_error_enter_reactant" translatable="true">Skriv inn minst én reaktant.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Nedbrytningsregel</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">oksygengass</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Sammendrag kopiert</string>
     <string name="ui_consumption_label">%1$s%% forbrukt</string>
     <string name="ui_atom_economy_label">Atomøkonomi: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">Åpne ChemSearch…</string>
     <string name="ui_widget_random_refresh" translatable="true">Ny tilfeldig forbindelse</string>
     <string name="ui_widget_todays_pick" translatable="true">Dagens utvalg</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Trykk oppdater for en annen</string>
-    <string name="ui_widget_refresh" translatable="true">Oppdater</string>
     <string name="ui_section_what_to_search" translatable="true">Hva som skal søkes</string>
     <string name="ui_section_narrow_by" translatable="true">Begrens med</string>
     <string name="ui_section_properties" translatable="true">Egenskaper</string>
     <string name="ui_section_results" translatable="true">Resultater</string>
     <string name="ui_name_contains" translatable="true">Navnet inneholder</string>
     <string name="ui_name_contains_hint" translatable="true">f.eks. syre eller benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d aktive</string>
     <string name="ui_filter_name_contains_s" translatable="true">navn: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">Vis %1$d</string>
     <string name="ui_widget_daily_desc" translatable="true">Dagens stoff - et nytt stoff hver dag</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Kopiert</string>
     <string name="ui_copy_row_values" translatable="true">Kopier alle verdiene i denne raden</string>
     <string name="ui_structure_search_summary" translatable="true">%1$s-modus · %2$d %% likhet · %3$d resultater</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">Legg til %1$s-modus</string>
     <string name="ui_structure_search_import_hint" translatable="true">Lim inn SMILES som CCO eller CC(=O)O, InChI eller en V2000 MOL-fil</string>
     <string name="ui_faq_widget_daily_q" translatable="true">Hva er forskjellen på de to widgetene?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">Dagens forbindelse-widget henter valget sitt fra kalenderdatoen, så den viser samme forbindelse hele dagen og skifter ved midnatt. Tilfeldig forbindelse-widgeten velger på forespørsel — trykk oppdateringsknappen for en ny når som helst.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Den samler 1532 stoffer, 211 ioner, 122 funksjonelle grupper og 326 reaksjoner, alle tilgjengelige frakoblet. De 118 grunnstoffene i periodesystemet ligger i periodesystemet, så de to referansene dupliserer aldri hverandre.</string>
     <string name="ui_faq_languages_q" translatable="true">Hvilke språk støtter ChemSearch?</string>
     <string name="ui_faq_languages_a" translatable="true">Grensesnittet er fullstendig oversatt til 15 språk: bengali, dansk, tysk, gresk, spansk, finsk, fransk, italiensk, japansk, nederlandsk, norsk, polsk, portugisisk, russisk og svensk. Endre når som helst under Innstillinger > Språk.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Nye funksjoner</string>
     <string name="ui_section_whats_new" translatable="true">Hva er nytt</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Spektre for forbindelser lagt til og den kjemiske referansedatabasen utvidet betydelig</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Spektraldata: Forbindelser viser nå publiserte NMR-, IR-, masse-, UV- og Ramanspektre fra PubChem.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Utvidet kjemisk referansedatabase</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Substanser: Utvidet fra 575 til 1532 oppføringer, med syrer, salter, oksider, malmer, polymerer, biomolekyler, legemidler, fargestoffer og mer. Søk etter navn, alias eller formel, helt offline.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Ioner: Utvidet fra 108 til 211 oppføringer, inkludert vanlige kationer og anioner.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Funksjonelle grupper: Utvidet fra 71 til 122 oppføringer for rask referanse i organisk kjemi.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Reaksjoner: Utvidet fra 149 til 326 oppføringer, noe som gir den offline reaksjonsprediktoren bredere dekning.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Endringer</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Kortmodus: nå av som standard for et flatere, tettere oppsett. Slå det på igjen i Innstillinger.</string>
     <string name="ui_error_search_not_found_s" translatable="true">Ingen treff funnet for “%1$s” i PubChem. Prøv et annet navn, et CAS-nummer, eller sjekk stavemåten.</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem begrenser forespørsler akkurat nå. Vent noen sekunder og prøv igjen.</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem brukte for lang tid på å svare. Prøv igjen — svært komplekse søk kan gå ut på tid.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Nytt i v%1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Topp 5 grunnstoffer</string>
     <string name="ui_compound_of_the_day" translatable="true">DAGENS FORBINDELSE</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Dagens forbindelse</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Vis dagens fremhevede kort på søkeskjermen</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Skjul dagens forbindelse</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Kortet «Dagens forbindelse» er skjult</string>
     <string name="ui_temperature_unit" translatable="true">Temperaturenhet</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Brukes for smelte- og kokepunkter i grunnstoffdetaljer og trender</string>
     <string name="ui_copy_formula" translatable="true">Kopier formel</string>
@@ -1787,14 +1699,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Resultatene er deterministiske: samme søk gir alltid samme testforbindelse, slik at UI-tilstander kan gjenskapes. Ingenting forlater enheten mens denne modusen er på.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">OFFLINE</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">Frakoblet testmodus er aktiv: alle resultater på denne skjermen er simulerte dummydata</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Alle resultater er simulerte</string>
     <string name="ui_spectral_information" translatable="true">Spektralinformasjon</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">Laster PubChems spektre...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Kilde: PubChems spektralsamlinger</string>
     <string name="ui_info_spectral_what_body" translatable="true">Eksperimentelle spektre publisert i PubChem, gruppert etter teknikk (NMR, MS, IR, UV, Raman). Verdiene kommer fra den opprinnelige kilden, så instrumenter, løsemidler og enheter varierer mellom oppføringene.</string>
     <string name="ui_info_spectral_why_body" translatable="true">Ikke alle stoffer har publiserte spektre. Når PubChem ikke har noen, forblir denne delen skjult; stoffets PubChem-side viser fortsatt alt som er tilgjengelig.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d grunnstoff</item>
+        <item quantity="other">%1$d grunnstoffer</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d linje fanget</item>
+        <item quantity="other">%1$d linjer fanget</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d treff</item>
+        <item quantity="other">%1$d treff</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">%1$d treff funnet</item>
+        <item quantity="other">%1$d treff funnet</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d samsvarende oppføring</item>
+        <item quantity="other">%1$d samsvarende oppføringer</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d krasjrapport</item>
         <item quantity="other">%1$d krasjrapporter</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Lesbarhets-, pålitelighets- og datasikkerhetsrettelser i hele appen</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Forbedringer og rettelser</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">Når du sletter et nylig søk, en favoritt eller en offlinekopi, tilbyr meldingslinjen «Angre», og oppføringen kommer tilbake.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">Balanseringen behandler Fe3+ og OH- som ioner, så ligninger som Fe3+ + 3OH- → Fe(OH)3 balanseres, og ladninger vises som hevet skrift i stedet for atomtall.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Elementfarger er kontrastkorrigert, så hydrogen, karbon og metaller forblir synlige i lyst og mørkt tema.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Søkeforslag åpnes rett under søkefeltet i stedet for å sveve over siden.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">Tømming av cachen sletter bare forbindelsene ChemSearch lagret, også med egen cachemappe.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Hver widget på startskjermen åpner sin egen forbindelse, og å rotere skjermen gjentar ikke lenger et widget- eller snarveisøk.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Trege svar rapporteres som gjentakbare tidsavbrudd, med riktig alvor ved mislykkede lagringer og oppslag.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">Gruppene for 7 og 30 dager i historikken inkluderer nå grensedagen.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Endring av favoritter nullstiller ikke lenger filter og sortering.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Sider for grunnstoff og databaseoppføring viser ikke lenger to tilbake-piler.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Gjenoppretting av sikkerhetskopi kan ikke lenger gi en halvferdig innstillingstilstand.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">Den offline kjemidatabasen lastes i bakgrunnen, og desimaltall beholder ett skilletegn på alle språk.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">Knappen for tilfeldig forbindelse dekker ikke lenger siste rad, og TalkBack leser hver fane én gang.</string>
 </resources>

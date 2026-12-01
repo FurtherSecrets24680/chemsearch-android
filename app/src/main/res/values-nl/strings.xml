@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Sluiten</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">named@@0</string>
     <string name="ui_clipboard_logs" translatable="true">Logboeken</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Netwerk diagnostiek</string>
-    <string name="ui_clipboard_memory" translatable="true">Geheugen</string>
     <string name="ui_clipboard_endpoints" translatable="true">Eindpunten</string>
     <string name="ui_complete_ionic_equation" translatable="true">Volledige ionische vergelijking</string>
     <string name="ui_molecular_equation" translatable="true">Moleculaire vergelijking</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Alle %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d invoergegevens</string>
-    <string name="ui_error_no_release_tag" translatable="true">Geen release tag gevonden.</string>
     <string name="ui_error_update_check_failed" translatable="true">Update controle mislukt.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">Geen APK download link gevonden.</string>
     <string name="ui_error_update_download_failed" translatable="true">Downloaden van update mislukt.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">Recente zoekopdrachten wissen?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Hiermee wordt je lijst met recente zoekopdrachten op dit apparaat verwijderd.</string>
     <string name="ui_clear_all" translatable="true">Alles wissen</string>
-    <string name="ui_synonym" translatable="true">Synoniem</string>
     <string name="ui_regenerate" translatable="true">Opnieuw genereren</string>
     <string name="ui_no_ghs_classification_available" translatable="true">Geen GHS-classificatie beschikbaar.</string>
     <string name="ui_pictograms" translatable="true">PICTOGRAMMEN</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Mappad</string>
     <string name="ui_leave_blank_for_default" translatable="true">Leeg laten voor standaard</string>
     <string name="ui_export_library" translatable="true">Bibliotheek exporteren</string>
-    <string name="ui_chemsearch_molfile" translatable="true">ChemSearch molbestand</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Voeg de back-up samen met je huidige Bibliotheek of vervang de huidige favorieten en downloads door het back-upbestand.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Voer een aangepast pad in of laat het leeg om de standaardcachemap van de app te gebruiken.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">Standaard: interne cache van de app. Aangepaste paden moeten beschrijfbaar zijn.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Instellingen</string>
-    <string name="ui_settings_2" translatable="true">Instellingen</string>
     <string name="ui_theme_mode" translatable="true">Themamodus</string>
     <string name="ui_color_scheme" translatable="true">Kleurenschema</string>
     <string name="ui_language">Taal</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">De app wordt opnieuw gestart om de taal toe te passen.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Automatisch getoond wanneer je een verbinding zoekt</string>
     <string name="ui_chemsearch_app_icon" translatable="true">ChemSearch app-icoon</string>
     <string name="ui_move_up" translatable="true">Naar boven</string>
     <string name="ui_move_down" translatable="true">Naar beneden</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">JURIDISCH EN VEILIGHEID</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Open opgeslagen verbindingen, offline kopieën, het periodiek systeem of de chemische database.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Herschikmodus: gebruik de pijlen om favoriete items te verplaatsen.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Tik op de pijlen om favorieten te verplaatsen.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Tik op een kaart om te openen. Favorieten worden alleen op dit apparaat opgeslagen.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Herschikmodus: gebruik de pijlen om items te verplaatsen.</string>
     <string name="ui_no_matches_found" translatable="true">Geen overeenkomsten gevonden.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Gemaskeerde voorkeuren gekopieerd</string>
     <string name="ui_copied_d_lines" translatable="true">%1$d regels gekopieerd</string>
     <string name="ui_diagnostics_copied" translatable="true">Diagnostiek gekopieerd</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Geheugensnapshot gekopieerd</string>
     <string name="ui_all_preferences_wiped" translatable="true">Alle voorkeuren gewist. Start de app opnieuw.</string>
     <string name="ui_grant_notification_permission" translatable="true">Geef eerst toestemming voor meldingen</string>
     <string name="ui_test_notification_sent" translatable="true">Testmelding verzonden</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">DEBUG-INSTELLINGEN</string>
     <string name="ui_sharedpreferences_dump" translatable="true">SharedPreferences-dump</string>
     <string name="ui_no_keys_stored" translatable="true">Geen sleutels opgeslagen.</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">Live-logboeken</string>
-    <string name="ui_logs" translatable="true">logs</string>
     <string name="ui_network_diagnostics" translatable="true">Netwerkdiagnostiek</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Geheugeninformatie</string>
     <string name="ui_jvm_heap" translatable="true">JVM-heap</string>
     <string name="ui_system_ram" translatable="true">Systeem-RAM</string>
     <string name="ui_low_memory" translatable="true">Weinig geheugen</string>
-    <string name="ui_memory" translatable="true">geheugen</string>
     <string name="ui_wipe_all_preferences" translatable="true">Alle voorkeuren wissen?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Hiermee worden oude voorkeuren, versleutelde sleutelrecords, geschiedenis, favorieten en debugvlaggen gewist. DataStore-instellingen, Room-downloads en cachebestanden worden niet verwijderd. Je moet de debug-instellingen opnieuw ontgrendelen.</string>
     <string name="ui_wipe_now" translatable="true">Nu wissen</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Nu crashen</string>
     <string name="ui_verbose_logging" translatable="true">Uitgebreide logboekregistratie</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">endpoints</string>
     <string name="ui_hide_debug_settings" translatable="true">Debug-instellingen verbergen</string>
     <string name="ui_debug_settings_title" translatable="true">Debug Instellingen</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Maakt debug/info logs (getagd \'ChemSearch\') in Logcat en de in-app buffer. Fouten worden altijd vastgelegd. Uitschakelen om geluid te verminderen.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Reagent beperken</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">MOLVERHOUDINGEN (ten opzichte van het beperkend reagens)</string>
     <string name="ui_theoretical_yield" translatable="true">THEORETISCHE OPBRENGST</string>
-    <string name="ui_excess_reactants" translatable="true">OVERMAAT REACTANTEN</string>
     <string name="ui_target_product" translatable="true">Doelproduct:</string>
     <string name="ui_actual_yield_optional" translatable="true">Werkelijke opbrengst (optioneel)</string>
     <string name="ui_e_g_1_25" translatable="true">bijv. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">Hoe ontgrendel ik debug instellingen?</string>
     <string name="ui_faq_debug_a" translatable="true">Tik op het build-nummer op het ongeveer scherm. Foutopsporingsinstellingen zijn voor diagnose, eindpuntcontroles, logboeken en ontwikkeltesten.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Veel gestelde vragen</string>
-    <string name="ui_settings_favorites" translatable="true">Favorieten</string>
     <string name="ui_formula_display" translatable="true">Formule weergave</string>
     <string name="ui_import_settings" translatable="true">Instellingen importeren</string>
     <string name="ui_live_log_viewer" translatable="true">Live logviewer</string>
     <string name="ui_ai_provider_and_keys" translatable="true">AI-provider en sleutels</string>
-    <string name="ui_dark_mode" translatable="true">Donkere modus</string>
     <string name="ui_search_history" translatable="true">Geschiedenis doorzoeken</string>
     <string name="ui_autosuggestions" translatable="true">AutoSuggesties</string>
     <string name="ui_compact_mode" translatable="true">Compacte modus</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Toon meer inhoud per scherm</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Gebruik kalmer overgangen en grootte</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Waarschuw wanneer er een nieuwe versie beschikbaar is</string>
-    <string name="ui_subtitle_try_different" translatable="true">Probeer een andere naam, formule of CID.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Snelle antwoorden over ChemSearch</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Substanden, ionen, groepen, reacties</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Tik op het downloadpictogram onder de ster op een compound</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Tik op het sterpictogram op een compound</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Onafgehandelde uitzondering voor testen</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM heap + systeem RAM</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">AMOLED Modus</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">Ware zwarte achtergrond voor elk kleurenschema</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Schakel donkere modus in om de AMOLED modus te gebruiken</string>
-    <string name="ui_currently_dark" translatable="true">Momenteel donker</string>
-    <string name="ui_currently_light" translatable="true">Momenteel licht</string>
     <string name="ui_structure_view_2d" translatable="true">2D</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">Laatst gebruikt</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Smaragd</string>
     <string name="ui_color_rose" translatable="true">Roos</string>
     <string name="ui_color_amber" translatable="true">Barnsteen</string>
-    <string name="ui_section_data" translatable="true">Gegevens</string>
     <string name="ui_section_updates" translatable="true">Updates</string>
     <string name="ui_reference" translatable="true">Referentie</string>
     <string name="ui_open" translatable="true">Openen</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Groepsgewijs per eenheid in de buurt van standaard voorwaarden in de lijst.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Temperatuur waar het element verandert van vast naar vloeistof.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Temperatuur waar het element verandert van vloeibaar naar gas.</string>
-    <string name="ui_trend_variable" translatable="true">Varia</string>
     <string name="ui_trend_electronegativity" translatable="true">Elektronegativiteit</string>
     <string name="ui_trend_atomic_radius" translatable="true">Atoomstraal</string>
     <string name="ui_trend_ionization_energy" translatable="true">Ionisatie energie</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d vermelde waarden · Bereik %2$s</string>
     <string name="ui_na" translatable="true">n/a</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Exacte</string>
-    <string name="ui_structure_search_similar" translatable="true">Vergelijkbaar</string>
-    <string name="ui_structure_search_contains" translatable="true">Bevat</string>
-    <string name="ui_structure_search_part_of" translatable="true">Onderdeel van</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Zoek dezelfde structuur</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Vind 2D wedstrijden</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Vind samenstellingen die deze tekening bevatten</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Vind constructies in deze tekening</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Cyclopropan</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Cyclobutaan</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Cyclopentaan</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Cyclohexaan</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Cyclohetaan</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Cyclooctaan</string>
-    <string name="ui_ring_benzene" translatable="true">Benzeen</string>
-    <string name="ui_ring_pyridine" translatable="true">Pyridine</string>
-    <string name="ui_ring_furan" translatable="true">Furaan</string>
-    <string name="ui_ring_thiophene" translatable="true">Thiofieen</string>
-    <string name="ui_ring_pyrrole" translatable="true">Pyrrool</string>
-    <string name="ui_ring_imidazole" translatable="true">Imidazool</string>
-    <string name="ui_ring_oxazole" translatable="true">Oxazol</string>
-    <string name="ui_ring_thiazole" translatable="true">Thiazool</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Ethyl keten</string>
-    <string name="ui_chain_propyl" translatable="true">Propyl keten</string>
-    <string name="ui_chain_butyl" translatable="true">Butyl keten</string>
-    <string name="ui_chain_hexyl" translatable="true">Hexyl keten</string>
-    <string name="ui_chain_carbonyl" translatable="true">Carbonyl</string>
-    <string name="ui_chain_nitrile" translatable="true">Nitrile</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Hydroxyl</string>
-    <string name="ui_chain_amino" translatable="true">Amino</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Voeg ten minste één bond toe zodat PubChem een structuur kan vergelijken.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Verbind alle fragmenten voordat u zoekt.</string>
-    <string name="ui_structure_warning_large" translatable="true">Zeer grote tekeningen kunnen traag zijn of door PubChem worden afgewezen.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Aromatische obligaties worden geëxporteerd als V2000 aromatische obligatietype 4.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Voer een formule in</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">Kon formule niet parsen bij \'%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">Kon formule niet parsen</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">Element aantal moet groter zijn dan nul</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Ongeldige toonaangevende hefboom</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">Hefboom moet worden gevolgd door een formule</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Ongeldig formule teken \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Ongesloten groep</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Niet-geëvenaarde sluitende groep</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">PubChem 3D-conformator</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Gegenereerde fallback</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Android Offline eerst</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">PubChem GHS classificatie</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">lading %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Geschatte %1$s met behulp van de NCI/CADD resolver gegenereerd.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">IUPAC naam</string>
     <string name="ui_info_iupac_name_body" translatable="true">De systematische naam die is toegewezen door de Internationale Vereniging van Pure en Toegepaste Chemistry. Uniek beschrijft de structuur met een standaard naamsconventie.</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Alleen SMILES tekenreeksen herkend door PubChem kunnen worden visualiseerd. Nieuwe of hypothetische moleculen die niet in PubChem aanwezig zijn, zullen geen resultaat opleveren.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Hoe u vergelijkingen invoert</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Typ de reactants aan de linkerkant en de producten aan de rechterzijde, gescheiden door \'ats. Scheid de verbindingen met \'+\'. Voorbeeld: H2 + O2 the H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Typ reactanten links en producten rechts, gescheiden door \'⟶\'. Scheid verbindingen met \'+\'. Voorbeeld: H2 + O2 ⟶ H2O. Een lading staat achter de formule: Fe3+, OH-, of SO4^2- bij een lading met meer dan één cijfer.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Coëfficiënten</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">Voer geen coëfficiënten in. De app bepaalt ze. H2 + O2 - O2 - H2O, niet 2H2 + O2 - 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Hoe het werkt</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">De balancer bouwt een matrix van element telt en lost het systeem op door gebruik te maken van Gaussiaanse eliminatie met exact rationele rekenkunde om integercoëfficiënten te vinden.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Ondersteunde formules</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Standaard moleculaire formules met haakjes worden ondersteund, bijvoorbeeld Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Standaard molecuulformules met haakjes worden ondersteund, bijv. Ca(OH)2, Al2(SO4)3. Aantallen atomen staan in subscript en ladingen in superscript, dus Fe3+ + 3OH- ⟶ Fe(OH)3 klopt ook op lading.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Vergelijkingen die niet kunnen worden gebalanceerd door integer stochiometrie (bijvoorbeeld sommige redox reacties die een halve reactiemethode vereisen) kunnen mogelijk niet correct worden opgelost.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Verificatie</string>
     <string name="ui_balancer_info_verification_body" translatable="true">De teller van elementen onder het resultaat laat zien dat atomen bewaard blijven. Je kunt het evenwicht handmatig verifiëren.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Teken of importeer eerst een structuur voordat je deze opschoont.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Plak eerst een SMILES, InChI of molfile.</string>
     <string name="ui_error_no_models_returned" translatable="true">Geen modellen geretourneerd. Standaardwaarden worden behouden.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">Chemische stof niet gevonden. Probeer een andere naam of spelling.</string>
-    <string name="ui_error_not_found" translatable="true">Niet gevonden</string>
     <string name="ui_error_could_not_load_compound" translatable="true">De verbinding kon niet worden geladen (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">Deze structuur kon niet worden opgeschoond.</string>
     <string name="ui_error_no_structure_matches" translatable="true">Geen overeenkomende structuren gevonden.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Covalent gebonden eenheden</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Waterstofbrugacceptoren</string>
     <string name="ui_filter_includes_s" translatable="true">Bevat %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Geen filters</string>
     <string name="ui_prop_exact_mass" translatable="true">Exacte massa</string>
     <string name="ui_saved_search_count_one" translatable="true">1 opgeslagen zoekopdracht</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Mono-isotopische massa</string>
-    <string name="ui_db_summary_ions" translatable="true">Ionen</string>
-    <string name="ui_group_period_d" translatable="true">Groep %1$d, periode %2$d</string>
     <string name="ui_prop_count_total" translatable="true">%1$d in totaal</string>
     <string name="ui_filter_has_ghs" translatable="true">Heeft GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Reacties</string>
     <string name="ui_prop_hbond_donors" translatable="true">Waterstofbrugdonoren</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D-donorkenmerken</string>
     <string name="ui_filter_mw_le_s" translatable="true">MW &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">%1$d gedefinieerd</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Effectieve 3D-rotoren</string>
-    <string name="ui_db_summary_substances" translatable="true">Stoffen</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Aantal zware atomen</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">Aantal 3D-conformeren</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Functionele groepen</string>
     <string name="ui_filter_has_3d" translatable="true">Heeft 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Lading %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">Conformer-RMSD</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Reactant %1$d</string>
     <string name="ui_add_reactant">Reactant toevoegen</string>
     <string name="ui_predict_reaction">Producten voorspellen</string>
-    <string name="ui_error_enter_two_reactants">Voer twee reactanten in.</string>
     <string name="ui_error_enter_reactant" translatable="true">Voer ten minste één reactant in.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Ontledingsregel</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">zuurstofgas</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Samenvatting gekopieerd</string>
     <string name="ui_consumption_label">%1$s%% verbruikt</string>
     <string name="ui_atom_economy_label">Atomeconomie: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">ChemSearch openen…</string>
     <string name="ui_widget_random_refresh" translatable="true">Nieuwe willekeurige verbinding</string>
     <string name="ui_widget_todays_pick" translatable="true">Keuze van vandaag</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Tik op Vernieuwen voor een andere</string>
-    <string name="ui_widget_refresh" translatable="true">Vernieuwen</string>
     <string name="ui_section_what_to_search" translatable="true">Wat te zoeken</string>
     <string name="ui_section_narrow_by" translatable="true">Verfijnen op</string>
     <string name="ui_section_properties" translatable="true">Eigenschappen</string>
     <string name="ui_section_results" translatable="true">Resultaten</string>
     <string name="ui_name_contains" translatable="true">Naam bevat</string>
     <string name="ui_name_contains_hint" translatable="true">bijv. acid of benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d actief</string>
     <string name="ui_filter_name_contains_s" translatable="true">naam: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">%1$d tonen</string>
     <string name="ui_widget_daily_desc" translatable="true">Stof van de dag - elke dag een nieuwe stof</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Gekopieerd</string>
     <string name="ui_copy_row_values" translatable="true">Kopieer alle waarden in deze rij</string>
     <string name="ui_structure_search_summary" translatable="true">%1$s-modus · %2$d%% gelijkenis · %3$d resultaten</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">%1$s-modus toevoegen</string>
     <string name="ui_structure_search_import_hint" translatable="true">Plak SMILES zoals CCO of CC(=O)O, InChI of een V2000 MOL-bestand</string>
     <string name="ui_faq_widget_daily_q" translatable="true">Wat is het verschil tussen de twee widgets?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">De Verbinding van de dag-widget leidt zijn keuze af uit de kalenderdatum en toont daardoor de hele dag dezelfde verbinding die om middernacht wisselt. De Willekeurige verbinding-widget kiest op verzoek — druk op zijn vernieuwknop voor altijd een nieuwe.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Hij bevat 1532 stoffen, 211 ionen, 122 functionele groepen en 326 reacties, allemaal offline beschikbaar. De 118 periodiek-systeem-elementen staan in het periodiek systeem, dus de twee referenties dupliceren elkaar nooit.</string>
     <string name="ui_faq_languages_q" translatable="true">Welke talen ondersteunt ChemSearch?</string>
     <string name="ui_faq_languages_a" translatable="true">De interface is volledig vertaald in 15 talen: Bengaals, Deens, Duits, Grieks, Spaans, Fins, Frans, Italiaans, Japans, Nederlands, Noors, Pools, Portugees, Russisch en Zweeds. Wijzig het op elk moment via Instellingen > Taal.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Nieuwe functies</string>
     <string name="ui_section_whats_new" translatable="true">Wat is er nieuw</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Spectra van verbindingen toegevoegd en de chemische referentiedatabase aanzienlijk uitgebreid</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Spectrale gegevens: Verbindingen tonen nu gepubliceerde NMR-, IR-, massa-, UV- en Ramanspectra van PubChem.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Uitgebreide chemische referentiedatabase</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Stoffen: uitgebreid van 575 naar 1532 items, waaronder zuren, zouten, oxiden, ertsen, polymeren, biomoleculen, geneesmiddelen, kleurstoffen en meer. Zoek op naam, alias of formule, volledig offline.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Ionen: uitgebreid van 108 naar 211 items, waaronder veelvoorkomende kationen en anionen.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Functionele groepen: uitgebreid van 71 naar 122 items voor snelle naslag in de organische chemie.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Reacties: uitgebreid van 149 naar 326 items, waardoor de offline reactievoorspeller een bredere dekking krijgt.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Wijzigingen</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Kaartenmodus: nu standaard uit voor een vlakkere, compactere lay-out. Weer aan te zetten in Instellingen.</string>
     <string name="ui_error_search_not_found_s" translatable="true">Geen overeenkomst gevonden voor “%1$s” in PubChem. Probeer een andere naam, een CAS-nummer, of controleer de spelling.</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem beperkt op dit moment verzoeken. Wacht een paar seconden en probeer het opnieuw.</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem deed er te lang over om te reageren. Probeer het opnieuw — zeer complexe zoekopdrachten kunnen de tijdslimiet overschrijden.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Nieuw in v%1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Top 5 elementen</string>
     <string name="ui_compound_of_the_day" translatable="true">VERBINDING VAN DE DAG</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Verbinding van de dag</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Toon de dagelijkse uitgelichte kaart op het zoekscherm</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Verbinding van de dag verbergen</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Kaart ‘Verbinding van de dag’ verborgen</string>
     <string name="ui_temperature_unit" translatable="true">Temperatuureenheid</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Gebruikt voor smelt- en kookpunten in elementdetails en trends</string>
     <string name="ui_copy_formula" translatable="true">Formule kopiëren</string>
@@ -1787,14 +1699,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Resultaten zijn deterministisch: dezelfde zoekopdracht levert altijd dezelfde teststof op, zodat UI-statussen reproduceerbaar zijn. Er verlaat niets het apparaat zolang deze modus aan staat.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">OFFLINE</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">Offline-testmodus is actief: alle resultaten op dit scherm zijn gesimuleerde dummygegevens</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Alle resultaten zijn gesimuleerd</string>
     <string name="ui_spectral_information" translatable="true">Spectrale informatie</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">PubChem-spectra laden...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Bron: PubChem-spectraalbibliotheken</string>
     <string name="ui_info_spectral_what_body" translatable="true">Experimentele spectra gepubliceerd in PubChem, gegroepeerd per techniek (NMR, MS, IR, UV, Raman). De waarden komen uit de originele bron, dus instrumenten, oplosmiddelen en eenheden verschillen per record.</string>
     <string name="ui_info_spectral_why_body" translatable="true">Niet elke stof heeft gepubliceerde spectra. Als PubChem er geen heeft, blijft dit gedeelte verborgen; de PubChem-pagina van de stof vermeldt nog steeds alles wat beschikbaar is.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d element</item>
+        <item quantity="other">%1$d elementen</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d regel vastgelegd</item>
+        <item quantity="other">%1$d regels vastgelegd</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d overeenkomst</item>
+        <item quantity="other">%1$d overeenkomsten</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">%1$d overeenkomst gevonden</item>
+        <item quantity="other">%1$d overeenkomsten gevonden</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d overeenkomende vermelding</item>
+        <item quantity="other">%1$d overeenkomende vermeldingen</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d crashrapport</item>
         <item quantity="other">%1$d crashrapporten</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Leesbaarheids-, betrouwbaarheids- en gegevensveiligheidscorrecties in de hele app</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Verbeteringen en oplossingen</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">Bij het verwijderen van een recente zoekopdracht, favoriet of offline kopie biedt de meldingsbalk ‘Ongedaan maken’, en het item komt terug.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">De balans behandelt Fe3+ en OH- als ionen, zodat vergelijkingen zoals Fe3+ + 3OH- → Fe(OH)3 kloppen, en ladingen worden als superscript getoond in plaats van als atoomaantal.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Elementkleuren zijn contrastgecorrigeerd, zodat waterstof, koolstof en metalen zichtbaar blijven in licht en donker thema.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Zoeksuggesties openen direct onder het zoekveld in plaats van over de pagina te zweven.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">De cache wissen verwijdert alleen de verbindingen die ChemSearch opsloeg, ook bij een eigen cachemap.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Elke startschermwidget opent zijn eigen verbinding, en bij het draaien van het scherm wordt geen widget- of snelkoppelingszoekopdracht herhaald.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Trage reacties gelden als herhaalbare time-outs, met de juiste ernst bij mislukte opslagen en zoekopdrachten.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">De groepen van 7 en 30 dagen in de geschiedenis bevatten nu hun grensdatum.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Favorieten wijzigen reset filter en sortering niet meer.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Element- en databasepagina’s tonen geen twee terugpijlen meer.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Een back-up terugzetten kan geen half toegepaste instellingen meer terugbrengen.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">De offline database laadt op de achtergrond en decimalen houden één scheidingsteken in elke taal.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">De knop voor een willekeurige verbinding bedekt de laatste rij niet meer, en TalkBack leest elk tabblad één keer voor.</string>
 </resources>

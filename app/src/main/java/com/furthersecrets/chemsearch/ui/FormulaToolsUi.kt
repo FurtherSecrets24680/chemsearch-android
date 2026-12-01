@@ -489,7 +489,7 @@ private fun textFieldAtEnd(text: String): TextFieldValue =
     TextFieldValue(text, TextRange(text.length))
 
 private fun toolNumber(value: Double, decimals: Int = 4): String =
-    "%.${decimals}f".format(value)
+    com.furthersecrets.chemsearch.data.formatDecimal(value, decimals)
 
 @Composable
 fun ReactionPredictorTool() {

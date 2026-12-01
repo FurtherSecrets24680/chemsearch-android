@@ -116,6 +116,7 @@ class ChemViewModel(application: Application) : AndroidViewModel(application) {
     val reduceMotion: StateFlow<Boolean> = settingsManager.reduceMotion
     val highContrastOutlines: StateFlow<Boolean> = settingsManager.highContrastOutlines
     val cardsEnabled: StateFlow<Boolean> = settingsManager.cardsEnabled
+    val compoundOfDayHidden: StateFlow<Boolean> = settingsManager.compoundOfDayHidden
     val temperatureUnit: StateFlow<TemperatureUnit> = settingsManager.temperatureUnit
     val appLanguage: StateFlow<AppLanguage> = settingsManager.appLanguage
     val cacheDirPath: StateFlow<String> = settingsManager.cacheDirPath
@@ -296,7 +297,8 @@ class ChemViewModel(application: Application) : AndroidViewModel(application) {
                         error = localizedString(
                             R.string.ui_error_offline_download_failed,
                             e.message ?: localizedString(R.string.ui_unknown_error)
-                        )
+                        ),
+                        errorKind = SearchErrorKind.OTHER
                     )
                 }
             } finally {
@@ -414,6 +416,8 @@ class ChemViewModel(application: Application) : AndroidViewModel(application) {
     fun setHighContrastOutlines(enabled: Boolean) = settingsManager.setHighContrastOutlines(enabled)
 
     fun setCardsEnabled(enabled: Boolean) = settingsManager.setCardsEnabled(enabled)
+
+    fun setCompoundOfDayHidden(hidden: Boolean) = settingsManager.setCompoundOfDayHidden(hidden)
 
     fun setAppLanguage(language: AppLanguage) = settingsManager.setAppLanguage(language)
 
@@ -2061,7 +2065,13 @@ class ChemViewModel(application: Application) : AndroidViewModel(application) {
                     else -> localizedString(R.string.ui_error_could_not_load_compound, cid)
                 }
                 DebugLog.e("ChemSearch", "searchByCid failed for $cid: ${e.message}")
-                _uiState.update { it.copy(isLoading = false, error = msg) }
+                _uiState.update {
+                    it.copy(
+                        isLoading = false,
+                        error = msg,
+                        errorKind = if (e is java.io.IOException) SearchErrorKind.NETWORK else SearchErrorKind.OTHER
+                    )
+                }
             }
         }
     }

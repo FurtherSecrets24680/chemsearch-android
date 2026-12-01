@@ -6,7 +6,85 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.luminance
 import com.furthersecrets.chemsearch.data.AppColorScheme
+
+/** Container/content pair for a feedback surface (snackbars, inline banners). */
+data class ChemFeedbackColors(val container: Color, val content: Color)
+
+/**
+ * The category palette (tools, elements, quick actions) is tuned for dark
+ * surfaces. On a light page the same pastels drop to ~2:1 against white, so
+ * light mode uses a deepened variant of the same hue for icons, labels and
+ * borders. Background tints keep using the original color.
+ */
+internal fun Color.deepenedForLightBackground(): Color =
+    Color(
+        red = (red * 0.78f).coerceIn(0f, 1f),
+        green = (green * 0.68f).coerceIn(0f, 1f),
+        blue = (blue * 0.68f).coerceIn(0f, 1f),
+        alpha = alpha
+    )
+
+/** Accent color that stays legible on the current theme's page background. */
+@Composable
+fun chemAdaptiveAccent(color: Color): Color =
+    if (MaterialTheme.colorScheme.background.luminance() < 0.5f) color
+    else color.deepenedForLightBackground()
+
+/** WCAG 2.1 relative contrast ratio between two opaque colors (1f..21f). */
+fun contrastRatio(first: Color, second: Color): Float {
+    val a = first.luminance()
+    val b = second.luminance()
+    val lighter = maxOf(a, b)
+    val darker = minOf(a, b)
+    return (lighter + 0.05f) / (darker + 0.05f)
+}
+
+/**
+ * Keeps a data color (CPK element colors, category accents) readable on the
+ * current surface instead of blending into it.
+ *
+ * CPK values are pulled straight from the chemistry convention: hydrogen is
+ * near-white and lead is near-black, so one of the two themes always loses the
+ * label or the bar. This nudges the color toward black (light surfaces) or
+ * white (dark surfaces) just far enough to clear [minRatio], preserving the
+ * hue family the element is known for.
+ */
+@Composable
+fun chemLegibleAccent(
+    color: Color,
+    minRatio: Float = 3f,
+    surface: Color = MaterialTheme.colorScheme.surface
+): Color {
+    if (contrastRatio(color, surface) >= minRatio) return color
+    val target = if (surface.luminance() > 0.5f) Color.Black else Color.White
+    var step = 0.08f
+    while (step <= 0.88f) {
+        val candidate = lerp(color, target, step)
+        if (contrastRatio(candidate, surface) >= minRatio) return candidate
+        step += 0.04f
+    }
+    return lerp(color, target, 0.9f)
+}
+
+/**
+ * Amber "retryable problem" feedback that stays readable in both themes.
+ * Hardcoding one pair made the banner glare in dark mode.
+ */
+@Composable
+fun chemWarningColors(): ChemFeedbackColors =
+    if (MaterialTheme.colorScheme.background.luminance() < 0.5f) {
+        ChemFeedbackColors(
+            container = Color(0xFF3A2C0E),
+            content = Color(0xFFFBD38D)
+        )
+    } else {
+        ChemFeedbackColors(
+            container = Color(0xFFFFF3D6),
+            content = Color(0xFF5B4A12)
+        )
+    }
 
 private fun darkColors(accent: AppColorScheme) = when (accent) {
     AppColorScheme.BLUE -> darkColorScheme(

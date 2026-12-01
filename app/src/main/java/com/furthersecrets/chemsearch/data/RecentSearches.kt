@@ -63,9 +63,6 @@ fun recentSearchesForDisplay(
     return sorted.filter { it.pinned } + sorted.filterNot { it.pinned }
 }
 
-fun recentSearchCountLabel(count: Int): String =
-    if (count == 1) "1 saved search" else "$count saved searches"
-
 fun cleanSearchCorrectionSuggestions(
     query: String,
     suggestions: List<String>,
@@ -115,12 +112,6 @@ fun parseCompareCompoundInputs(raw: String): List<String> =
         .filter { it.isNotBlank() }
         .distinctBy { it.lowercase() }
 
-fun formatCompoundComparisonValue(compoundName: String, value: String): String {
-    val cleanName = compoundName.trim().ifBlank { "Compound" }
-    val cleanValue = value.trim().ifBlank { "—" }
-    return "$cleanName: $cleanValue"
-}
-
 fun previewComparisonDescription(text: String, maxChars: Int = 180): String {
     return previewComparisonCellText(text, maxChars)
 }
@@ -132,8 +123,13 @@ fun previewComparisonCellText(text: String, maxChars: Int = 180): String {
     return clean.take(maxChars - 1).trimEnd() + "…"
 }
 
+/**
+ * `days`-long window ending yesterday, inclusive of the boundary day.
+ * `isAfter(nowDate.minusDays(days))` dropped exactly 7 (or 30) days ago, so a
+ * search made a week ago landed in the next bucket.
+ */
 private fun LocalDate.isWithinPreviousDays(nowDate: LocalDate, days: Long): Boolean =
-    this.isAfter(nowDate.minusDays(days)) && this.isBefore(nowDate.minusDays(1))
+    !isBefore(nowDate.minusDays(days)) && isBefore(nowDate.minusDays(1))
 
 private fun correctionCandidates(suggestion: String): List<String> {
     val clean = suggestion.trim().replace(Regex("\\s+"), " ")

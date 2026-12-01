@@ -619,253 +619,6 @@ private fun AiProviderSettings(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun SettingsSheet(
-    isDark: Boolean,
-    colorScheme: AppColorScheme,
-    appLanguage: AppLanguage = AppLanguage.SYSTEM,
-    autoSuggest: Boolean,
-    compactMode: Boolean,
-    oledDarkTheme: Boolean,
-    defaultDescSource: DescSource,
-    defaultStructureView: DefaultStructureView = DefaultStructureView.TWO_D,
-    formulaDisplayStyle: FormulaDisplayStyle = FormulaDisplayStyle.CONVENTIONAL,
-    reduceMotion: Boolean = false,
-    highContrastOutlines: Boolean = false,
-    cardsEnabled: Boolean = false,
-    temperatureUnit: TemperatureUnit = TemperatureUnit.KELVIN,
-    aiProvider: AiProvider,
-    aiKeyStatus: Map<AiProvider, Boolean>,
-    aiModelCatalogs: Map<AiProvider, AiModelCatalog>,
-    updateNotificationsEnabled: Boolean,
-    updateStatus: UpdateStatus,
-    onToggleTheme: () -> Unit,
-    onSetColorScheme: (AppColorScheme) -> Unit,
-    onSetAppLanguage: (AppLanguage) -> Unit = {},
-    onToggleAutoSuggest: () -> Unit,
-    onToggleCompactMode: () -> Unit,
-    onToggleOledDarkTheme: () -> Unit,
-    onSetDefaultDesc: (DescSource) -> Unit,
-    onSetDefaultStructureView: (DefaultStructureView) -> Unit = {},
-    onSetFormulaDisplayStyle: (FormulaDisplayStyle) -> Unit = {},
-    onToggleReduceMotion: () -> Unit = {},
-    onToggleHighContrastOutlines: () -> Unit = {},
-    onToggleCardsEnabled: () -> Unit = {},
-    onSetTemperatureUnit: (TemperatureUnit) -> Unit = {},
-    onSetAiProvider: (AiProvider) -> Unit,
-    onSetAiModel: (AiProvider, String) -> Unit,
-    onRefreshAiModels: (AiProvider) -> Unit,
-    onEditAiKey: (AiProvider) -> Unit,
-    onClearAiKey: (AiProvider) -> Unit,
-    onClearHistory: () -> Unit,
-    onToggleUpdateNotifications: (Boolean) -> Unit,
-    onCheckForUpdates: () -> Unit,
-    onDownloadUpdate: () -> Unit,
-    onOpenAbout: () -> Unit = {},
-    onDismiss: () -> Unit
-) {
-    val context = LocalContext.current
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    ModalBottomSheet(
-        onDismissRequest = onDismiss,
-        sheetState = sheetState,
-        containerColor = MaterialTheme.colorScheme.surface,
-        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
-    ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState())
-                .padding(start = 20.dp, end = 20.dp, bottom = 48.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp)
-        ) {
-            Text(stringResource(R.string.ui_settings_2),
-                style = MaterialTheme.typography.titleLarge,
-                fontWeight = FontWeight.Bold,
-                modifier = Modifier.padding(bottom = 16.dp)
-            )
-
-            SettingsSectionHeader(stringResource(R.string.ui_appearance_label))
-            SettingsToggleRow(
-                icon = if (isDark) Icons.Default.LightMode else Icons.Default.DarkMode,
-                title = stringResource(R.string.ui_dark_mode),
-                subtitle = if (isDark) stringResource(R.string.ui_currently_dark) else stringResource(R.string.ui_currently_light),
-                checked = isDark,
-                onToggle = onToggleTheme
-            )
-            SettingsToggleRow(
-                icon = Icons.Default.Brightness2,
-                title = stringResource(amoledModeTitle()),
-                subtitle = stringResource(amoledModeSubtitle(isDark)),
-                checked = oledDarkTheme,
-                enabled = isOledModeControlEnabled(isDark),
-                onToggle = onToggleOledDarkTheme
-            )
-            Text(stringResource(R.string.ui_color_scheme),
-                style = MaterialTheme.typography.labelMedium,
-                fontWeight = FontWeight.SemiBold,
-                color = MaterialTheme.colorScheme.onSurface.copy(0.72f),
-                modifier = Modifier.padding(top = 6.dp)
-            )
-            ColorSchemePicker(
-                colorScheme = colorScheme,
-                onSetColorScheme = onSetColorScheme
-            )
-            SettingsDropdownSelector(
-                title = stringResource(R.string.ui_language),
-                subtitle = stringResource(R.string.ui_language_subtitle),
-                selected = appLanguage,
-                options = AppLanguage.entries,
-                labelFor = { language ->
-                    // Languages always display in their own language, independent of the app locale.
-                    if (language.nativeName.isBlank()) context.getString(language.displayNameRes)
-                    else language.nativeName
-                },
-                onSelect = onSetAppLanguage
-            )
-
-            Spacer(Modifier.height(4.dp))
-            SettingsSectionHeader(stringResource(R.string.ui_search))
-            SettingsToggleRow(
-                icon = Icons.Default.Search,
-                title = stringResource(R.string.ui_autosuggestions),
-                subtitle = stringResource(R.string.ui_subtitle_show_dropdown),
-                checked = autoSuggest,
-                onToggle = onToggleAutoSuggest
-            )
-            SettingsToggleRow(
-                icon = Icons.Default.GridView,
-                title = stringResource(R.string.ui_compact_mode),
-                subtitle = stringResource(R.string.ui_subtitle_show_more_content),
-                checked = compactMode,
-                onToggle = onToggleCompactMode
-            )
-            SettingsToggleRow(
-                icon = Icons.Default.VisibilityOff,
-                title = stringResource(R.string.ui_reduce_motion),
-                subtitle = stringResource(R.string.ui_subtitle_use_calmer_transitions),
-                checked = reduceMotion,
-                onToggle = onToggleReduceMotion
-            )
-            SettingsToggleRow(
-                icon = Icons.Default.Visibility,
-                title = stringResource(R.string.ui_high_contrast_outlines),
-                subtitle = stringResource(R.string.ui_subtitle_make_cards_easier),
-                checked = highContrastOutlines,
-                onToggle = onToggleHighContrastOutlines
-            )
-            SettingsToggleRow(
-                icon = Icons.Default.Cards,
-                title = stringResource(R.string.ui_cards),
-                subtitle = stringResource(R.string.ui_subtitle_cards),
-                checked = cardsEnabled,
-                onToggle = onToggleCardsEnabled
-            )
-            SettingsDropdownSelector(
-                title = stringResource(R.string.ui_default_structure_view),
-                subtitle = stringResource(R.string.ui_subtitle_choose_structure_tab),
-                selected = defaultStructureView,
-                options = DefaultStructureView.entries,
-                labelFor = { context.getString(defaultStructureViewLabel(it)) },
-                onSelect = onSetDefaultStructureView
-            )
-            SettingsDropdownSelector(
-                title = stringResource(R.string.ui_formula_display),
-                subtitle = stringResource(R.string.ui_subtitle_conventional_hill),
-                selected = formulaDisplayStyle,
-                options = FormulaDisplayStyle.entries,
-                labelFor = { context.getString(formulaDisplayStyleLabel(it)) },
-                onSelect = onSetFormulaDisplayStyle
-            )
-            SettingsDropdownSelector(
-                title = stringResource(R.string.ui_temperature_unit),
-                subtitle = stringResource(R.string.ui_subtitle_temperature_unit),
-                selected = temperatureUnit,
-                options = TemperatureUnit.entries,
-                labelFor = { it.suffix },
-                onSelect = onSetTemperatureUnit
-            )
-
-            Spacer(Modifier.height(4.dp))
-            SettingsSectionHeader(stringResource(R.string.ui_default_description_source))
-            Text(stringResource(R.string.ui_automatically_shown_when_you_search_a_compound),
-                style = MaterialTheme.typography.bodySmall,
-                color = MaterialTheme.colorScheme.onSurface.copy(0.5f),
-                modifier = Modifier.padding(bottom = 8.dp)
-            )
-            SettingsDropdownSelector(
-                title = stringResource(R.string.ui_source),
-                subtitle = stringResource(R.string.ui_subtitle_choose_description),
-                selected = defaultDescSource,
-                options = DescSource.entries,
-                labelFor = { context.getString(descSourceLabel(it)) },
-                onSelect = onSetDefaultDesc
-            )
-
-            Spacer(Modifier.height(4.dp))
-            SettingsSectionHeader(stringResource(R.string.ui_ai_provider_and_keys))
-            AiProviderSettings(
-                aiProvider = aiProvider,
-                aiKeyStatus = aiKeyStatus,
-                aiModelCatalogs = aiModelCatalogs,
-                onSetAiProvider = onSetAiProvider,
-                onSetAiModel = onSetAiModel,
-                onRefreshAiModels = onRefreshAiModels,
-                onEditAiKey = onEditAiKey,
-                onClearAiKey = onClearAiKey
-            )
-
-            Spacer(Modifier.height(4.dp))
-            SettingsSectionHeader(stringResource(R.string.ui_section_data))
-            SettingsActionRow(
-                icon = Icons.Default.History,
-                title = stringResource(R.string.ui_search_history),
-                subtitle = stringResource(R.string.ui_subtitle_clear_recent_searches),
-                actionLabel = stringResource(R.string.ui_clear),
-                actionColor = MaterialTheme.colorScheme.error,
-                onClick = onClearHistory
-            )
-
-            if (BuildConfig.GITHUB_UPDATES_ENABLED) {
-                UpdatesSection(
-                    updateNotificationsEnabled = updateNotificationsEnabled,
-                    updateStatus = updateStatus,
-                    onToggleUpdateNotifications = onToggleUpdateNotifications,
-                    onCheckForUpdates = onCheckForUpdates,
-                    onDownloadUpdate = onDownloadUpdate
-                )
-            }
-
-            Spacer(Modifier.height(4.dp))
-            SettingsSectionHeader(stringResource(R.string.ui_faq))
-            var showFaqDialogSheet by remember { mutableStateOf(false) }
-            if (showFaqDialogSheet) {
-                InfoDialog(titleRes = R.string.ui_faq, entries = faqEntriesForCurrentBuild(), onDismiss = { showFaqDialogSheet = false })
-            }
-            SettingsActionRow(
-                icon = Icons.AutoMirrored.Filled.HelpOutline,
-                title = stringResource(R.string.ui_frequently_asked_questions),
-                subtitle = stringResource(R.string.ui_subtitle_quick_answers),
-                actionLabel = stringResource(R.string.ui_open),
-                actionColor = MaterialTheme.colorScheme.primary,
-                onClick = { showFaqDialogSheet = true }
-            )
-
-            Spacer(Modifier.height(4.dp))
-            SettingsActionRow(
-                icon = Icons.Default.Info,
-                title = stringResource(R.string.ui_about_chemsearch),
-                subtitle = stringResource(R.string.ui_subtitle_about_links),
-                actionLabel = stringResource(R.string.ui_open),
-                actionColor = MaterialTheme.colorScheme.primary,
-                onClick = onOpenAbout
-            )
-        }
-
-    }
-}
-
 @Composable
 fun SettingsSectionHeader(text: String) {
     Row(
@@ -1168,20 +921,20 @@ private fun AboutCard(
 
 @Composable
 private fun AboutWhatsNewSection() {
-    val features = listOf(
-        R.string.ui_whats_new_bullet_reaction_decomposition,
-        R.string.ui_whats_new_bullet_crash_history
-    )
-    val crashHistoryFeatures = listOf(
-        R.string.ui_whats_new_bullet_crash_reports,
-        R.string.ui_whats_new_bullet_crash_management
-    )
     val changes = listOf(
-        R.string.ui_whats_new_bullet_predictor_refresh,
-        R.string.ui_whats_new_bullet_database_navigation,
-        R.string.ui_whats_new_bullet_compound_details,
-        R.string.ui_whats_new_bullet_periodic_table,
-        R.string.ui_whats_new_bullet_safety_layout
+        R.string.ui_whats_new_bullet_undo,
+        R.string.ui_whats_new_bullet_ionic_equations,
+        R.string.ui_whats_new_bullet_elemental_colors,
+        R.string.ui_whats_new_bullet_suggestions,
+        R.string.ui_whats_new_bullet_cache_safety,
+        R.string.ui_whats_new_bullet_widgets,
+        R.string.ui_whats_new_bullet_timeout_handling,
+        R.string.ui_whats_new_bullet_recent_days,
+        R.string.ui_whats_new_bullet_library_filter,
+        R.string.ui_whats_new_bullet_reference_back,
+        R.string.ui_whats_new_bullet_backup,
+        R.string.ui_whats_new_bullet_startup,
+        R.string.ui_whats_new_bullet_layout
     )
     var expanded by remember { mutableStateOf(false) }
     Surface(
@@ -1230,14 +983,9 @@ private fun AboutWhatsNewSection() {
             AnimatedVisibility(visible = expanded) {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     AboutWhatsNewGroup(
-                        headerRes = R.string.ui_whats_new_section_features,
-                        bullets = features,
-                        introRes = R.string.ui_whats_new_intro_11605,
-                        nestedBullets = crashHistoryFeatures
-                    )
-                    AboutWhatsNewGroup(
                         headerRes = R.string.ui_whats_new_section_changes,
-                        bullets = changes
+                        bullets = changes,
+                        introRes = R.string.ui_whats_new_intro_11606
                     )
                 }
             }
@@ -2458,60 +2206,6 @@ private fun LibraryOptionCard(
 }
 
 @Composable
-private fun ChemicalDatabaseSummaryBreakdown(
-    summary: ChemicalDatabaseSummary,
-    modifier: Modifier = Modifier
-) {
-    val compact = LocalCompactMode.current
-    Surface(
-        modifier = modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(9.dp),
-        color = MaterialTheme.colorScheme.primary.copy(0.08f),
-        border = BorderStroke(1.dp, MaterialTheme.colorScheme.primary.copy(0.14f))
-    ) {
-        Column(
-            modifier = Modifier.padding(
-                horizontal = if (compact) 8.dp else 9.dp,
-                vertical = if (compact) 5.dp else 6.dp
-            ),
-            verticalArrangement = Arrangement.spacedBy(if (compact) 1.dp else 2.dp)
-        ) {
-            listOf(
-                ChemicalDatabaseSummaryRow(stringResource(R.string.ui_db_summary_substances), summary.substances),
-                ChemicalDatabaseSummaryRow(stringResource(R.string.ui_db_summary_ions), summary.ions),
-                ChemicalDatabaseSummaryRow(stringResource(R.string.ui_db_summary_functional_groups), summary.functionalGroups),
-                ChemicalDatabaseSummaryRow(stringResource(R.string.ui_db_summary_reactions), summary.reactions)
-            ).forEach { row ->
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Text(
-                        row.label,
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.primary,
-                        fontWeight = FontWeight.SemiBold,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        letterSpacing = 0.sp
-                    )
-                    Text(
-                        row.count.toString(),
-                        style = MaterialTheme.typography.labelSmall,
-                        color = MaterialTheme.colorScheme.onSurface,
-                        fontWeight = FontWeight.Bold,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        letterSpacing = 0.sp
-                    )
-                }
-            }
-        }
-    }
-}
-
-@Composable
 private fun LibraryOptionListCard(
     icon: ChemIconSpec,
     title: String,
@@ -2839,6 +2533,10 @@ internal fun LibraryInline(
     val databaseSummary = remember(databaseEntries) { summarizeChemicalDatabase(databaseEntries) }
     val selectedLibraryKeys = selectedLibraryItems.map { it.key }.toSet()
     var pendingLibraryImportJson by remember { mutableStateOf<String?>(null) }
+    // True while a reference sub-page (element page, database entry) is open
+    // inside the section; the section header is hidden so the sub-page's own
+    // back row is the only one on screen.
+    var subPageOpen by remember { mutableStateOf(false) }
 
     val exportLibraryLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.CreateDocument("application/json")
@@ -2944,11 +2642,19 @@ internal fun LibraryInline(
         }
     }
 
-    LaunchedEffect(selectedSection, favorites.size) {
-        if (selectedSection != LibraryTab.FAVORITES || favorites.size < 2) isReordering = false
+    // Reset per-section browsing state only when the section changes. Keying this
+    // on favorites.size as well wiped the user's filter and sort order every time a
+    // favorite was added or removed.
+    LaunchedEffect(selectedSection) {
+        isReordering = false
         filterQuery = ""
         sortMode = FavoritesSort.RECENT
+        subPageOpen = false
         focusManager.clearFocus()
+    }
+
+    LaunchedEffect(favorites.size) {
+        if (favorites.size < 2) isReordering = false
     }
 
     LaunchedEffect(favorites, downloads, databaseEntries) {
@@ -3194,16 +2900,18 @@ internal fun LibraryInline(
             LibraryTab.DATABASE -> stringResource(R.string.ui_subtitle_browse_database)
             LibraryTab.PERIODIC_TABLE -> stringResource(R.string.ui_subtitle_browse_periodic_table)
         }
-        Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            ChemIcon(
-                section.icon(),
-                null,
-                tint = MaterialTheme.colorScheme.primary.copy(0.7f),
-                modifier = Modifier.size(18.dp)
-            )
-            Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
-                Text(sectionTitle, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
-                Text(sectionSubtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface.copy(0.5f))
+        if (!subPageOpen) {
+            Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                ChemIcon(
+                    section.icon(),
+                    null,
+                    tint = MaterialTheme.colorScheme.primary.copy(0.7f),
+                    modifier = Modifier.size(18.dp)
+                )
+                Column(verticalArrangement = Arrangement.spacedBy(1.dp)) {
+                    Text(sectionTitle, style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+                    Text(sectionSubtitle, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface.copy(0.5f))
+                }
             }
         }
 
@@ -3219,14 +2927,16 @@ internal fun LibraryInline(
                 modifier = Modifier.weight(1f),
                 onSearchCompound = onSearchCompoundFromDatabase,
                 selectedLibraryKeys = selectedLibraryKeys,
-                onToggleLibrarySelection = ::toggleLibrarySelection
+                onToggleLibrarySelection = ::toggleLibrarySelection,
+                onEntryPageChange = { subPageOpen = it }
             )
             return@Column
         }
 
         if (section == LibraryTab.PERIODIC_TABLE) {
             PeriodicTableLibraryScreen(
-                modifier = Modifier.weight(1f)
+                modifier = Modifier.weight(1f),
+                onDetailPageChange = { subPageOpen = it }
             )
             return@Column
         }
@@ -3433,114 +3143,6 @@ internal fun LibraryInline(
     }
     }
 }
-
-@OptIn(ExperimentalMaterial3Api::class)
-@Composable
-fun FavoritesSheet(
-    favorites: List<FavoriteCompound>,
-    onSelect: (String) -> Unit,
-    onDelete: (Long) -> Unit,
-    onMoveFavorite: (Int, Int) -> Unit,
-    onDismiss: () -> Unit
-) {
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
-    var isReordering by remember { mutableStateOf(false) }
-    LaunchedEffect(favorites.size) {
-        if (favorites.size < 2 && isReordering) isReordering = false
-    }
-    ModalBottomSheet(
-        onDismissRequest = onDismiss,
-        sheetState = sheetState,
-        containerColor = MaterialTheme.colorScheme.surface,
-        shape = RoundedCornerShape(topStart = 24.dp, topEnd = 24.dp)
-    ) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .padding(start = 20.dp, end = 20.dp, bottom = 48.dp),
-            verticalArrangement = Arrangement.spacedBy(4.dp)
-        ) {
-            Row(
-                modifier = Modifier.fillMaxWidth().padding(bottom = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Text(stringResource(R.string.ui_favorites), style = MaterialTheme.typography.titleLarge, fontWeight = FontWeight.Bold)
-                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    Surface(
-                        shape = RoundedCornerShape(999.dp),
-                        color = MaterialTheme.colorScheme.primary.copy(0.12f)
-                    ) {
-                        Text(
-                            stringResource(R.string.ui_saved_d, favorites.size),
-                            modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.primary,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                    }
-                    if (favorites.size > 1) {
-                        TextButton(
-                            onClick = { isReordering = !isReordering },
-                            contentPadding = PaddingValues(horizontal = 8.dp)
-                        ) {
-                            Text(if (isReordering) stringResource(R.string.ui_done) else stringResource(R.string.ui_reorder))
-                        }
-                    }
-                }
-            }
-            if (isReordering) {
-                Text(stringResource(R.string.ui_tap_the_arrows_to_move_favorites),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurface.copy(0.55f),
-                    modifier = Modifier.padding(bottom = 6.dp)
-                )
-            }
-            if (favorites.isEmpty()) {
-                Box(
-                    modifier = Modifier.fillMaxWidth().padding(vertical = 48.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(72.dp)
-                                .background(MaterialTheme.colorScheme.primary.copy(0.08f), CircleShape),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(Icons.Default.StarBorder, null, tint = MaterialTheme.colorScheme.primary.copy(0.5f), modifier = Modifier.size(36.dp))
-                        }
-                        Column(horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            Text(stringResource(R.string.ui_no_favorites_yet), style = MaterialTheme.typography.bodyMedium, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface.copy(0.6f))
-                            Text(stringResource(R.string.ui_tap_the_star_icon_on_any_compound), style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurface.copy(0.38f))
-                        }
-                    }
-                }
-            } else {
-                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                    favorites.forEachIndexed { index, fav ->
-                        FavoriteCard(
-                            favorite = fav,
-                            onSelect = onSelect,
-                            onDelete = onDelete,
-                            enableSelect = !isReordering,
-                            showReorderControls = isReordering,
-                            canMoveUp = index > 0,
-                            canMoveDown = index < favorites.lastIndex,
-                            onMoveUp = { if (index > 0) onMoveFavorite(index, index - 1) },
-                            onMoveDown = { if (index < favorites.lastIndex) onMoveFavorite(index, index + 1) }
-                        )
-                    }
-                }
-            }
-        }
-
-    }
-}
-
 
 @Composable
 fun FavoritesInline(
@@ -3822,6 +3424,7 @@ fun SettingsInline(
     reduceMotion: Boolean = false,
     highContrastOutlines: Boolean = false,
     cardsEnabled: Boolean = false,
+    compoundOfDayHidden: Boolean = false,
     temperatureUnit: TemperatureUnit = TemperatureUnit.KELVIN,
     aiProvider: AiProvider,
     aiKeyStatus: Map<AiProvider, Boolean>,
@@ -3843,6 +3446,7 @@ fun SettingsInline(
     onToggleReduceMotion: () -> Unit = {},
     onToggleHighContrastOutlines: () -> Unit = {},
     onToggleCardsEnabled: () -> Unit = {},
+    onSetCompoundOfDayHidden: (Boolean) -> Unit = {},
     onSetTemperatureUnit: (TemperatureUnit) -> Unit = {},
     onSetAiProvider: (AiProvider) -> Unit,
     onSetAiModel: (AiProvider, String) -> Unit,
@@ -3954,8 +3558,8 @@ fun SettingsInline(
         when {
             cacheSizeBytes == 0L -> context.getString(R.string.ui_empty)
             cacheSizeBytes < 1024 -> "${cacheSizeBytes} B"
-            cacheSizeBytes < 1024 * 1024 -> "${"%.1f".format(cacheSizeBytes / 1024.0)} KB"
-            else -> "${"%.2f".format(cacheSizeBytes / (1024.0 * 1024.0))} MB"
+            cacheSizeBytes < 1024 * 1024 -> "${formatDecimal(cacheSizeBytes / 1024.0, 1)} KB"
+            else -> "${formatDecimal(cacheSizeBytes / (1024.0 * 1024.0), 2)} MB"
         }
     }
 
@@ -4085,6 +3689,14 @@ fun SettingsInline(
                 subtitle = stringResource(R.string.ui_subtitle_show_dropdown),
                 checked = autoSuggest,
                 onToggle = onToggleAutoSuggest
+            )
+            SettingsGroupDivider()
+            SettingsToggleRow(
+                icon = Icons.Default.Star,
+                title = stringResource(R.string.ui_compound_of_the_day_card),
+                subtitle = stringResource(R.string.ui_subtitle_compound_of_the_day_card),
+                checked = !compoundOfDayHidden,
+                onToggle = { onSetCompoundOfDayHidden(!compoundOfDayHidden) }
             )
             SettingsGroupDivider()
             SettingsToggleRow(

@@ -35,6 +35,25 @@ class ReactionBalancerTest {
         assertEquals(ReactionBalanceErrorCode.MISSING_ARROW, result.error?.code)
     }
 
+    @Test
+    fun balancesIonicEquationsWithoutTreatingChargeSignsAsSeparators() {
+        assertBalanced("Ag+ + Cl- -> AgCl", "Ag+ + Cl- ⟶ AgCl")
+        assertBalanced("Fe3+ + 3OH- -> Fe(OH)3", "Fe3+ + 3OH- ⟶ Fe(OH)3")
+        assertBalanced("Ca2+ + 2Cl- -> CaCl2", "Ca2+ + 2Cl- ⟶ CaCl2")
+    }
+
+    @Test
+    fun stillBalancesCompactEquationsWithoutSpacesAroundSeparators() {
+        assertBalanced("H2+O2->H2O", "2H2 + O2 ⟶ 2H2O")
+    }
+
+    private fun assertBalanced(equation: String, expected: String) {
+        val result = balanceChemicalReaction(equation)
+        assertNull("$equation should balance", result.error)
+        assertEquals(expected, result.displayEquation())
+        assertTrue(result.verificationRows.all { it.reactantCount == it.productCount })
+    }
+
     private fun loadFixtures(): List<ReactionFixture> {
         val json = requireNotNull(javaClass.classLoader?.getResource("chemistry-fixtures/reaction-balancing.json"))
             .readText()

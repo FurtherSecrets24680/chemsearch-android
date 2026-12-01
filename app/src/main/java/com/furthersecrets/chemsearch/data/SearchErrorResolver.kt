@@ -58,11 +58,13 @@ object SearchErrorResolver {
 
     fun fromThrowable(throwable: Throwable, query: String? = null): SearchErrorPresentation = when (throwable) {
         is HttpException -> fromHttp(throwable, query)
-        is UnknownHostException, is SocketTimeoutException -> SearchErrorPresentation(
-            messageRes = R.string.ui_error_search_network,
-            kind = SearchErrorKind.NETWORK
+        // SocketTimeoutException is an IOException, so it has to be matched first:
+        // a slow response is a retryable timeout, not "PubChem is unreachable".
+        is SocketTimeoutException -> SearchErrorPresentation(
+            messageRes = R.string.ui_error_search_timeout,
+            kind = SearchErrorKind.TIMEOUT
         )
-        is IOException -> SearchErrorPresentation(
+        is UnknownHostException, is IOException -> SearchErrorPresentation(
             messageRes = R.string.ui_error_search_network,
             kind = SearchErrorKind.NETWORK
         )

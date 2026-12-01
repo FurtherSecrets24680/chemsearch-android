@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Sulje</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">Asetukset</string>
     <string name="ui_clipboard_logs" translatable="true">Lokit</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Verkon diagnostiikka</string>
-    <string name="ui_clipboard_memory" translatable="true">Muisti</string>
     <string name="ui_clipboard_endpoints" translatable="true">Päätepisteet</string>
     <string name="ui_complete_ionic_equation" translatable="true">Täydellinen ioninen yhtälö</string>
     <string name="ui_molecular_equation" translatable="true">Molekyylien yhtälö</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Kaikki %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d kirjausta</string>
-    <string name="ui_error_no_release_tag" translatable="true">Yhtään julkaisumerkkiä ei löytynyt.</string>
     <string name="ui_error_update_check_failed" translatable="true">Päivityksen tarkistus epäonnistui.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">APK latauslinkkiä ei löytynyt.</string>
     <string name="ui_error_update_download_failed" translatable="true">Päivitys epäonnistui.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">Tyhjennetäänkö viimeisimmät haut?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Tämä poistaa viimeisimpien hakujen luettelon tältä laitteelta.</string>
     <string name="ui_clear_all" translatable="true">Tyhjennä kaikki</string>
-    <string name="ui_synonym" translatable="true">Synonyymi</string>
     <string name="ui_regenerate" translatable="true">Luo uudelleen</string>
     <string name="ui_no_ghs_classification_available" translatable="true">GHS-luokitusta ei ole saatavilla.</string>
     <string name="ui_pictograms" translatable="true">PIKTOGRAMMIT</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Hakemistopolku</string>
     <string name="ui_leave_blank_for_default" translatable="true">Jätä tyhjäksi oletusarvoa varten</string>
     <string name="ui_export_library" translatable="true">Vie kirjasto</string>
-    <string name="ui_chemsearch_molfile" translatable="true">ChemSearch-molfile</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Yhdistä varmuuskopio nykyiseen kirjastoosi tai korvaa nykyiset suosikit ja lataukset varmuuskopiotiedostolla.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Anna mukautettu polku tai jätä kenttä tyhjäksi käyttääksesi sovelluksen oletusvälimuistikansiota.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">Oletus: sovelluksen sisäinen välimuisti. Mukautettujen polkujen on oltava kirjoitettavia.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Asetukset</string>
-    <string name="ui_settings_2" translatable="true">Asetukset</string>
     <string name="ui_theme_mode" translatable="true">Teematila</string>
     <string name="ui_color_scheme" translatable="true">Väriskeema</string>
     <string name="ui_language">Kieli</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">Sovellus käynnistyy uudelleen, jotta kieli otetaan käyttöön.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Näytetään automaattisesti, kun haet yhdistettä</string>
     <string name="ui_chemsearch_app_icon" translatable="true">ChemSearch-sovelluskuvake</string>
     <string name="ui_move_up" translatable="true">Siirrä ylös</string>
     <string name="ui_move_down" translatable="true">Siirrä alas</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">LAKI &amp; TURVALLISUUS</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Avaa tallennetut yhdisteet, offline-kopiot, jaksollinen järjestelmä tai kemiallinen tietokanta.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Järjestystila: Käytä nuolia siirtääksesi suosikkeja.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Napauta nuolia siirtääksesi suosikkeja.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Napauta korttia avataksesi sen. Suosikit tallennetaan vain tälle laitteelle.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Järjestystila: Käytä nuolia siirtääksesi kohteita.</string>
     <string name="ui_no_matches_found" translatable="true">Vastaavia tuloksia ei löytynyt.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Maskatut asetukset kopioitu</string>
     <string name="ui_copied_d_lines" translatable="true">%1$d riviä kopioitu</string>
     <string name="ui_diagnostics_copied" translatable="true">Diagnostiikka kopioitu</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Muistin tilannekuva kopioitu</string>
     <string name="ui_all_preferences_wiped" translatable="true">Kaikki asetukset poistettu. Käynnistä sovellus uudelleen.</string>
     <string name="ui_grant_notification_permission" translatable="true">Myönnä ensin ilmoitusten käyttöoikeus</string>
     <string name="ui_test_notification_sent" translatable="true">Testi-ilmoitus lähetetty</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">VIRHEENKORJAUSASETUKSET</string>
     <string name="ui_sharedpreferences_dump" translatable="true">SharedPreferences-vedos</string>
     <string name="ui_no_keys_stored" translatable="true">Avaimia ei ole tallennettu.</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">Live-lokit</string>
-    <string name="ui_logs" translatable="true">lokit</string>
     <string name="ui_network_diagnostics" translatable="true">Verkkodiagnostiikka</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Muistitiedot</string>
     <string name="ui_jvm_heap" translatable="true">JVM-heap</string>
     <string name="ui_system_ram" translatable="true">Järjestelmän RAM</string>
     <string name="ui_low_memory" translatable="true">Vähän muistia</string>
-    <string name="ui_memory" translatable="true">Muisti</string>
     <string name="ui_wipe_all_preferences" translatable="true">Poistetaanko kaikki asetukset?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Tämä tyhjentää vanhat asetukset, salatut avaintiedot, historian, suosikit ja virheenkorjausliput. DataStore-asetuksia, Room-latauksia ja välimuistitiedostoja ei poisteta. Sinun on avattava virheenkorjausasetukset uudelleen.</string>
     <string name="ui_wipe_now" translatable="true">Poista nyt</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Kaatuminen nyt</string>
     <string name="ui_verbose_logging" translatable="true">Yksityiskohtainen lokitus</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">Päätepisteet</string>
     <string name="ui_hide_debug_settings" translatable="true">Piilota virheenkorjausasetukset</string>
     <string name="ui_debug_settings_title" translatable="true">Vianetsintä Asetukset</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Ottaa käyttöön debug/info lokit (tagged \'ChemSearch\') kirjautumisessa ja sovelluksen sisäisessä puskurissa. Virheet on aina tallennettu. Poista käytöstä melun vähentämiseksi.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Reagenssin rajoittaminen</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">MOOLISUHTEET (rajoittavaan reagenssiin nähden)</string>
     <string name="ui_theoretical_yield" translatable="true">TEOREETTINEN SAANTO</string>
-    <string name="ui_excess_reactants" translatable="true">YLIMÄÄRÄISET REAGOIVAT AINEET</string>
     <string name="ui_target_product" translatable="true">Kohdetuote:</string>
     <string name="ui_actual_yield_optional" translatable="true">Todellinen saanto (valinnainen)</string>
     <string name="ui_e_g_1_25" translatable="true">esim. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">Miten voin avata vianjäljitysasetukset?</string>
     <string name="ui_faq_debug_a" translatable="true">Napauta käännösnumeroa Tietoja näytöstä viisi kertaa. Virheenjäljitysasetukset ovat diagnostiikan, päätepisteiden tarkastuksia, lokeja ja kehitystestausta varten.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Usein kysytyt kysymykset</string>
-    <string name="ui_settings_favorites" translatable="true">Suosikit</string>
     <string name="ui_formula_display" translatable="true">Kaavan näyttö</string>
     <string name="ui_import_settings" translatable="true">Tuo asetukset</string>
     <string name="ui_live_log_viewer" translatable="true">Live-lokin katselin</string>
     <string name="ui_ai_provider_and_keys" translatable="true">AI-palveluntarjoajat ja avaimet</string>
-    <string name="ui_dark_mode" translatable="true">Tumma Tila</string>
     <string name="ui_search_history" translatable="true">Hae Historiasta</string>
     <string name="ui_autosuggestions" translatable="true">Automaattiset Ehdotukset</string>
     <string name="ui_compact_mode" translatable="true">Kompakti tila</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Näytä lisää sisältöä per näyttö</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Käytä rauhallisempia siirtymiä ja koon kokoa</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Ilmoita, kun uusi versio on saatavilla</string>
-    <string name="ui_subtitle_try_different" translatable="true">Kokeile toista nimeä, kaavaa tai CID:tä.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Nopeita vastauksia ChemSearch</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Aineet, ionit, ryhmät, reaktiot</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Napauta latauskuvaketta missä tahansa yhdisteessä olevan tähden alla</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Napauta tähtikuvaketta missä tahansa yhdisteessä</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Heittää käsittelemättömän poikkeuksen testausta varten</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM kasa + järjestelmä RAM</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">AMOLED-tila</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">Tosi musta tausta jokaiselle väriteemalle</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Ota tumma tila käyttöön käyttääksesi AMOLED-tilaa</string>
-    <string name="ui_currently_dark" translatable="true">Tällä hetkellä tumma</string>
-    <string name="ui_currently_light" translatable="true">Valo tällä hetkellä</string>
     <string name="ui_structure_view_2d" translatable="true">2D</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">Viimeksi käytetty</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Smaragdi</string>
     <string name="ui_color_rose" translatable="true">Ruusu</string>
     <string name="ui_color_amber" translatable="true">Meripihka</string>
-    <string name="ui_section_data" translatable="true">Tiedot</string>
     <string name="ui_section_updates" translatable="true">Päivitykset</string>
     <string name="ui_reference" translatable="true">Viite</string>
     <string name="ui_open" translatable="true">Avaa</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Massa/yksikkötilavuus lähellä vakio-olosuhteita, kun ne on lueteltu.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Lämpötila, jossa elementti muuttuu kiinteästä nesteeseen.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Lämpötila, jossa elementti muuttuu nesteestä kaasuun.</string>
-    <string name="ui_trend_variable" translatable="true">Vaihtelee</string>
     <string name="ui_trend_electronegativity" translatable="true">Elektroninen</string>
     <string name="ui_trend_atomic_radius" translatable="true">Atomien säde</string>
     <string name="ui_trend_ionization_energy" translatable="true">Ionisaation energia</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d luetellut arvot · Alue %2$s</string>
     <string name="ui_na" translatable="true">n/a</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Tarkka</string>
-    <string name="ui_structure_search_similar" translatable="true">Samankaltainen</string>
-    <string name="ui_structure_search_contains" translatable="true">Sisältää</string>
-    <string name="ui_structure_search_part_of" translatable="true">Osa kohteista</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Etsi sama rakenne</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Etsi sulje 2D-ottelut</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Etsi yhdisteitä, jotka sisältävät tämän piirustuksen</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Etsi rakenteet tämän piirustuksen sisältä</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Syklopropaani</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Syklobutaani</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Syklopentaani</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Sykloheksaani</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Sykloheptaani</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Sykloktaani</string>
-    <string name="ui_ring_benzene" translatable="true">Bentseeni</string>
-    <string name="ui_ring_pyridine" translatable="true">Pyridiini</string>
-    <string name="ui_ring_furan" translatable="true">Furaani</string>
-    <string name="ui_ring_thiophene" translatable="true">Tiofeeni</string>
-    <string name="ui_ring_pyrrole" translatable="true">Pyrroli</string>
-    <string name="ui_ring_imidazole" translatable="true">Imidatsoli</string>
-    <string name="ui_ring_oxazole" translatable="true">Oksatsoli</string>
-    <string name="ui_ring_thiazole" translatable="true">Tiatsoli</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Etyyli-ketju</string>
-    <string name="ui_chain_propyl" translatable="true">Propyylin ketju</string>
-    <string name="ui_chain_butyl" translatable="true">Butyylin ketju</string>
-    <string name="ui_chain_hexyl" translatable="true">Heksyyliketju</string>
-    <string name="ui_chain_carbonyl" translatable="true">Karbonyyli</string>
-    <string name="ui_chain_nitrile" translatable="true">Nitriili</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Hydroksyyli</string>
-    <string name="ui_chain_amino" translatable="true">Amino</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Lisää vähintään yksi sidos, jotta PubChem voi verrata rakennetta.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Yhdistä kaikki osat ennen hakua.</string>
-    <string name="ui_structure_warning_large" translatable="true">Hyvin suuret piirustukset voivat olla hitaita tai PubChemin voi hylätä.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Aromaattiset joukkovelkakirjat viedään V2000 aromaattisten joukkovelkakirjojen tyypin 4.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Syötä kaava</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">Kaavaa ei voitu tulkita lähellä \'%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">Kaavaa ei voitu tulkita</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">Elementtien määrän on oltava suurempi kuin nolla</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Virheellinen johtava kerroin</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">Kerrointa on seurattava kaavalla</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Virheellinen kaavan merkki \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Sulkematon ryhmä</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Vastaamaton sulkeva ryhmä</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">PubChem 3D konformer</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Luotu varmistus</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Android Offline-Tilassa Ensin</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">PubChem GHS Luokitus</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">lataa %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Luotu arvio %1$s :sta käyttäen NCI/CADD resolveria.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">IUPAC-nimi</string>
     <string name="ui_info_iupac_name_body" translatable="true">Kansainvälisen puhtaan ja sovelletun kemian liiton systemaattinen nimi. Yksilöllisesti kuvataan rakennetta käyttäen vakiomuotoista nimeämistä.</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Vain PubChemin tunnistamat SMILES-merkkijonot voidaan visualisoida. Uuset tai hypoteettiset molekyylit eivät tuota tulosta.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Kuinka syöttää yhtälöt</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Kirjoita reagoivat aineet vasemmalle ja tuotteet oikealle, erotettuna toisistaan \'•\'. Erilliset yhdisteet merkillä \'+\'. Esimerkki: H2 + O2 - H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Kirjoita lähtöaineet vasemmalle ja tuotteet oikealle erottimella \'⟶\'. Erota yhdisteet merkillä \'+\'. Esimerkki: H2 + O2 ⟶ H2O. Varaus kirjoitetaan kaavan jälkeen: Fe3+, OH- tai SO4^2-, kun varauksessa on useampi numero.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Kertoimet</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">Älä kirjoita kertoimia. Sovellus määrittää ne. H2 + O2 - H2O, ei 2H2 + O2 - 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Miten se toimii</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">Tasapainovoima rakentaa matriisi elementti laskee ja ratkaisee järjestelmän käyttäen Gaussin eliminaatio tarkalleen järkevä aritmeettinen löytää kokonaisluku kertoimia.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Tuetut kaavat</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Tuetaan sulkujen vakiomolekyylikaavoja, esim. Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Tavalliset suluilla merkityt molekyylikaavat ovat tuettuja, esim. Ca(OH)2, Al2(SO4)3. Atomimäärät näytetään alaindeksinä ja varaukset yläindeksinä, joten myös Fe3+ + 3OH- ⟶ Fe(OH)3 tasapainottuu varauksen osalta.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Yhtälöt, joita ei voida tasapainottaa kokonaislukujen stoikiometrialla (esim. jotkut puoliintumisreaktioita vaativat redoksireaktiot) eivät ehkä ratkaise oikein.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Vahvistus</string>
     <string name="ui_balancer_info_verification_body" translatable="true">Tuloksen alla oleva elementtien laskentataulukko osoittaa, että atomit on säilytetty. Voit tarkistaa tasapainottamisen manuaalisesti.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Piirrä tai tuo rakenne ennen sen puhdistamista.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Liitä ensin SMILES-, InChI- tai molfile-merkkijono.</string>
     <string name="ui_error_no_models_returned" translatable="true">Malleja ei palautettu. Oletusmallit säilytetään.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">Kemiallista yhdistettä ei löytynyt. Kokeile toista nimeä tai kirjoitusasua.</string>
-    <string name="ui_error_not_found" translatable="true">Ei löytynyt</string>
     <string name="ui_error_could_not_load_compound" translatable="true">Yhdistettä ei voitu ladata (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">Rakennetta ei voitu puhdistaa.</string>
     <string name="ui_error_no_structure_matches" translatable="true">Rakenneosumia ei löytynyt.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Kovalenttisesti sitoutuneet yksiköt</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Vetysidoksen vastaanottajat</string>
     <string name="ui_filter_includes_s" translatable="true">Sisältää %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Ei suodattimia</string>
     <string name="ui_prop_exact_mass" translatable="true">Tarkka massa</string>
     <string name="ui_saved_search_count_one" translatable="true">1 tallennettu haku</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Monoisotooppinen massa</string>
-    <string name="ui_db_summary_ions" translatable="true">Ionit</string>
-    <string name="ui_group_period_d" translatable="true">Ryhmä %1$d, jakso %2$d</string>
     <string name="ui_prop_count_total" translatable="true">%1$d yhteensä</string>
     <string name="ui_filter_has_ghs" translatable="true">On GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Reaktiot</string>
     <string name="ui_prop_hbond_donors" translatable="true">Vetysidoksen luovuttajat</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D-luovuttajaominaisuudet</string>
     <string name="ui_filter_mw_le_s" translatable="true">MW &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">%1$d määritettyä</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Teholliset 3D-rotaattorit</string>
-    <string name="ui_db_summary_substances" translatable="true">Aineet</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Raskaiden atomien määrä</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">3D-konformeerien määrä</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Funktionaliset ryhmät</string>
     <string name="ui_filter_has_3d" translatable="true">On 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Varaus %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">Konformeerin RMSD</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Reaktantti %1$d</string>
     <string name="ui_add_reactant">Lisää reaktantti</string>
     <string name="ui_predict_reaction">Ennusta tuotteet</string>
-    <string name="ui_error_enter_two_reactants">Syötä kaksi reaktanttia.</string>
     <string name="ui_error_enter_reactant" translatable="true">Anna vähintään yksi reagenssi.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Hajoamissääntö</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">happikaasu</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Yhteenveto kopioitu</string>
     <string name="ui_consumption_label">%1$s%% kulunut</string>
     <string name="ui_atom_economy_label">Atomitalous: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">Avaa ChemSearch…</string>
     <string name="ui_widget_random_refresh" translatable="true">Uusi satunnainen yhdiste</string>
     <string name="ui_widget_todays_pick" translatable="true">Päivän valinta</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Napauta päivittääksesi toisen</string>
-    <string name="ui_widget_refresh" translatable="true">Päivitä</string>
     <string name="ui_section_what_to_search" translatable="true">Mitä etsitään</string>
     <string name="ui_section_narrow_by" translatable="true">Rajaa</string>
     <string name="ui_section_properties" translatable="true">Ominaisuudet</string>
     <string name="ui_section_results" translatable="true">Tulokset</string>
     <string name="ui_name_contains" translatable="true">Nimi sisältää</string>
     <string name="ui_name_contains_hint" translatable="true">esim. happo tai benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d käytössä</string>
     <string name="ui_filter_name_contains_s" translatable="true">nimi: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">Näytä %1$d</string>
     <string name="ui_widget_daily_desc" translatable="true">Päivän yhdiste - uusi aine joka päivä</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Kopioitu</string>
     <string name="ui_copy_row_values" translatable="true">Kopioi kaikki tämän rivin arvot</string>
     <string name="ui_structure_search_summary" translatable="true">%1$s-tila · %2$d %% samankaltaisuutta · %3$d tulosta</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">Lisää %1$s-tila</string>
     <string name="ui_structure_search_import_hint" translatable="true">Liitä SMILES-muotoiset merkkijonot kuten CCO tai CC(=O)O, InChI tai V2000 MOL -tiedosto</string>
     <string name="ui_faq_widget_daily_q" translatable="true">Mitä eroa on kahdella widgetillä?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">Päivän yhdiste -widget johtaa valintansa kalenteripäivästä, joten se näyttää saman yhdisteen koko päivän ja vaihtuu keskiyöllä. Satunnainen yhdiste -widget valitsee tarpeen mukaan — paina sen päivityspainiketta saadaksesi uuden milloin tahansa.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Se sisältää 1532 ainetta, 211 ionia, 122 funktionaalista ryhmää ja 326 reaktiota, kaikki käytettävissä offline-tilassa. Jakson taulukon 118 alkuainetta asuvat jaksollisessa järjestelmässä, joten kaksi lähdettä ei koskaan kahdenna toisiaan.</string>
     <string name="ui_faq_languages_q" translatable="true">Mitä kieliä ChemSearch tukee?</string>
     <string name="ui_faq_languages_a" translatable="true">Käyttöliittymä on täysin käännetty 15 kielelle: bengali, tanska, saksa, kreikka, espanja, suomi, ranska, italia, japani, hollanti, norja, puola, portugali, venäjä ja ruotsi. Vaihda kieltä milloin tahansa kohdasta Asetukset > Kieli.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Uudet ominaisuudet</string>
     <string name="ui_section_whats_new" translatable="true">Uutta</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Yhdisteiden spektrit lisätty ja kemian viitetietokantaa laajennettu merkittävästi</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Spektritiedot: Yhdisteet näyttävät nyt julkaistuja NMR-, IR-, massa-, UV- ja Raman-spektrejä PubChemistä.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Laajennettu kemian viitetietokanta</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Aineet: Laajennettu 575:stä 1532 merkintään, kattaen hapot, suolat, oksidit, malmit, polymeerit, biomolekyylit, lääkkeet, väriaineet ja muuta. Hae nimen, aliaksen tai kaavan mukaan, täysin offline.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Ionit: Laajennettu 108:sta 211 merkintään, mukaan lukien yleiset kationit ja anionit.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Funktionaaliset ryhmät: Laajennettu 71:stä 122 merkintään orgaanisen kemian pikaista viitettä varten.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Reaktiot: Laajennettu 149:stä 326 merkintään, mikä antaa offline-reaktioennustimelle laajemman kattavuuden.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Muutokset</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Korttitila: nyt oletuksena pois päältä, jolloin asettelu on litteämpi ja tiiviimpi. Voit ottaa sen uudelleen käyttöön Asetuksissa.</string>
     <string name="ui_error_search_not_found_s" translatable="true">Haulla “%1$s” ei löytynyt osumia PubChemista. Kokeile toista nimeä, CAS-numeroa tai tarkista oikeinkirjoitus.</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem rajoittaa pyyntöjä juuri nyt. Odota muutama sekunti ja yritä uudelleen.</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem vastasi liian hitaasti. Yritä uudelleen — hyvin monimutkaiset kyselyt voivat ylittää aikarajan.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Uutta versiossa %1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Top 5 alkuainetta</string>
     <string name="ui_compound_of_the_day" translatable="true">PÄIVÄN YHDISTE</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Päivän yhdiste</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Näytä päivän nostokortti hakunäkymässä</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Piilota päivän yhdiste</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Päivän yhdiste -kortti piilotettu</string>
     <string name="ui_temperature_unit" translatable="true">Lämpötilayksikkö</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Käytetään sulamis- ja kiehumispisteille alkuainetiedoissa ja trendeissä</string>
     <string name="ui_copy_formula" translatable="true">Kopioi kaava</string>
@@ -1787,14 +1699,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Tulokset ovat deterministisiä: sama haku tuottaa aina saman testiyhdisteen, joten käyttöliittymän tilat ovat toistettavissa. Mitään ei lähetetä laitteesta tämän tilan ollessa käytössä.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">OFFLINE</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">Offline-testitila on käytössä: kaikki tämän näytön tulokset ovat simuloitua testidataa</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Kaikki tulokset on simuloitu</string>
     <string name="ui_spectral_information" translatable="true">Spektritiedot</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">Ladataan PubChemin spektrejä...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Lähde: PubChemin spektrikokoelmat</string>
     <string name="ui_info_spectral_what_body" translatable="true">PubChemissä julkaistuja kokeellisia spektrejä, ryhmiteltynä tekniikan mukaan (NMR, MS, IR, UV, Raman). Arvot tulevat alkuperäisestä lähteestä, joten laitteet, liuottimet ja yksiköt vaihtelevat merkintöjen välillä.</string>
     <string name="ui_info_spectral_why_body" translatable="true">Kaikilla aineilla ei ole julkaistuja spektrejä. Kun PubChemissä ei ole niitä, tämä osio pysyy piilossa; aineen PubChem-sivu luettelee silti kaiken saatavilla olevan.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d alkuaine</item>
+        <item quantity="other">%1$d alkuainetta</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d rivi tallennettu</item>
+        <item quantity="other">%1$d riviä tallennettu</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d osuma</item>
+        <item quantity="other">%1$d osumaa</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">%1$d osuma löytyi</item>
+        <item quantity="other">%1$d osumaa löytyi</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d vastaava merkintä</item>
+        <item quantity="other">%1$d vastaavaa merkintää</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d kaatumisraportti</item>
         <item quantity="other">%1$d kaatumisraporttia</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Luettavuus-, luotettavuus- ja tietoturvakorjauksia koko sovelluksessa</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Parannukset ja korjaukset</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">Kun poistat viimeisimmän haun, suosikin tai offline-kopion, ilmoituspalkki tarjoaa »Kumoa« ja merkintä palaa.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">Tasapainotin käsittelee ionit kuten Fe3+ ja OH- ioneina, joten yhtälöt kuten Fe3+ + 3OH- → Fe(OH)3 tasapainottuvat, ja varaukset näytetään yläindeksinä atomimäärän sijaan.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Alkuaineiden värit on kontrastikorjattu, joten vety, hiili ja metallit pysyvät näkyvinä vaaleassa ja tummassa teemassa.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Hakuehdotukset avautuvat suoraan hakukentän alle sen sijaan, että ne leijuisivat sivun päällä.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">Välimuistin tyhjennys poistaa vain ChemSearchin tallentamat yhdisteet, myös omassa välimuistikansiossa.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Jokainen aloitusnäytön widget avaa oman yhdistensä, eikä näytön kääntäminen enää toista widgetin tai pikakuvakkeen hakua.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Hitaat vastaukset näytetään uudelleen yritettävinä aikakatkaisuina, ja epäonnistuneet tallennukset ja haut näyttävät oikean vakavuuden.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true"> Historian 7 ja 30 päivän ryhmät sisältävät nyt rajapäivän.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Suosikkien muuttaminen ei enää nollaa suodatinta ja järjestystä.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Alkuaineen ja tietokantamerkinnän sivut eivät enää näytä kahta takaisin-nuolta.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Varmuuskopion palautus ei voi enää tuoda puoliksi käytettyä asetustilaa.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">Offline-tietokanta latautuu taustalla ja desimaalit säilyttävät yhden erottimen kaikilla kielillä.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">Satunnaisen yhdisteen painike ei enää peitä viimeistä riviä, ja TalkBack lukee jokaisen välilehden kerran.</string>
 </resources>

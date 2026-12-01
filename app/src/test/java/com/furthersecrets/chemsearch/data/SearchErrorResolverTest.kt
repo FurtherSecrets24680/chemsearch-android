@@ -1,5 +1,6 @@
 package com.furthersecrets.chemsearch.data
 
+import com.furthersecrets.chemsearch.R
 import okhttp3.MediaType.Companion.toMediaTypeOrNull
 import okhttp3.ResponseBody.Companion.toResponseBody
 import org.junit.Assert.assertEquals
@@ -100,7 +101,6 @@ class SearchErrorResolverTest {
     fun connectionErrorsClassifyAsNetwork() {
         val cases = listOf<Throwable>(
             UnknownHostException("Unable to resolve host"),
-            SocketTimeoutException("timed out"),
             IOException("connection reset")
         )
         cases.forEach { throwable ->
@@ -110,6 +110,16 @@ class SearchErrorResolverTest {
                 SearchErrorResolver.fromThrowable(throwable, query = "water").kind
             )
         }
+    }
+
+    @Test
+    fun socketTimeoutsClassifyAsRetryableTimeouts() {
+        val presentation = SearchErrorResolver.fromThrowable(
+            SocketTimeoutException("timed out"),
+            query = "water"
+        )
+        assertEquals(SearchErrorKind.TIMEOUT, presentation.kind)
+        assertEquals(R.string.ui_error_search_timeout, presentation.messageRes)
     }
 
     @Test

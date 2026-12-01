@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Κλείσιμο</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">Ρυθμίσεις</string>
     <string name="ui_clipboard_logs" translatable="true">Καταγραφή</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Διάγνωση δικτύου</string>
-    <string name="ui_clipboard_memory" translatable="true">Μνήμη</string>
     <string name="ui_clipboard_endpoints" translatable="true">Τελικά</string>
     <string name="ui_complete_ionic_equation" translatable="true">Πλήρης ιονική εξίσωση</string>
     <string name="ui_molecular_equation" translatable="true">Μοριακή εξίσωση</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Όλα: %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d καταχωρήσεις</string>
-    <string name="ui_error_no_release_tag" translatable="true">Δεν βρέθηκε ετικέτα έκδοσης.</string>
     <string name="ui_error_update_check_failed" translatable="true">Ο έλεγχος ενημερώσεων απέτυχε.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">Δε βρέθηκε σύνδεσμος λήψης APK.</string>
     <string name="ui_error_update_download_failed" translatable="true">Η λήψη της ενημέρωσης απέτυχε.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">Εκκαθάριση πρόσφατων αναζητήσεων?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Αυτό αφαιρεί τη λίστα πρόσφατων αναζητήσεών σας σε αυτήν τη συσκευή.</string>
     <string name="ui_clear_all" translatable="true">Εκκαθάριση όλων</string>
-    <string name="ui_synonym" translatable="true">Συνώνυμο</string>
     <string name="ui_regenerate" translatable="true">Αναδημιουργία</string>
     <string name="ui_no_ghs_classification_available" translatable="true">Δεν υπάρχει διαθέσιμη ταξινόμηση GHS.</string>
     <string name="ui_pictograms" translatable="true">ΕΙΚΟΝΟΓΡΑΜΜΑΤΑ</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Διαδρομή καταλόγου</string>
     <string name="ui_leave_blank_for_default" translatable="true">Αφήστε κενό για την προεπιλογή</string>
     <string name="ui_export_library" translatable="true">Εξαγωγή Βιβλιοθήκης</string>
-    <string name="ui_chemsearch_molfile" translatable="true">molfile ChemSearch</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Συγχωνεύστε το αντίγραφο ασφαλείας με την τρέχουσα Βιβλιοθήκη ή αντικαταστήστε τα τρέχοντα αγαπημένα και τις λήψεις με το αρχείο αντιγράφου ασφαλείας.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Εισαγάγετε μια προσαρμοσμένη διαδρομή ή αφήστε την κενή για να χρησιμοποιηθεί ο προεπιλεγμένος κατάλογος κρυφής μνήμης της εφαρμογής.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">Προεπιλογή: εσωτερική κρυφή μνήμη της εφαρμογής. Οι προσαρμοσμένες διαδρομές πρέπει να είναι εγγράψιμες.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Ρυθμίσεις</string>
-    <string name="ui_settings_2" translatable="true">Ρυθμίσεις</string>
     <string name="ui_theme_mode" translatable="true">Λειτουργία θέματος</string>
     <string name="ui_color_scheme" translatable="true">Συνδυασμός χρωμάτων</string>
     <string name="ui_language">Γλώσσα</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">Η εφαρμογή θα επανεκκινηθεί για να εφαρμοστεί η γλώσσα.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Εμφανίζεται αυτόματα όταν αναζητάτε μια ένωση</string>
     <string name="ui_chemsearch_app_icon" translatable="true">Εικονίδιο εφαρμογής ChemSearch</string>
     <string name="ui_move_up" translatable="true">Μετακίνηση πάνω</string>
     <string name="ui_move_down" translatable="true">Μετακίνηση κάτω</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">ΝΟΜΙΚΑ ΚΑΙ ΑΣΦΑΛΕΙΑ</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Ανοίξτε αποθηκευμένες ενώσεις, αντίγραφα εκτός σύνδεσης, τον περιοδικό πίνακα ή τη χημική βάση δεδομένων.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Λειτουργία αναδιάταξης: χρησιμοποιήστε τα βέλη για να μετακινήσετε τα αγαπημένα.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Πατήστε τα βέλη για να μετακινήσετε τα αγαπημένα.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Πατήστε μια κάρτα για άνοιγμα. Τα αγαπημένα αποθηκεύονται μόνο σε αυτήν τη συσκευή.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Λειτουργία αναδιάταξης: χρησιμοποιήστε τα βέλη για να μετακινήσετε αντικείμενα.</string>
     <string name="ui_no_matches_found" translatable="true">Δεν βρέθηκαν αποτελέσματα.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Αντιγράφηκαν οι αποκρυμμένες προτιμήσεις</string>
     <string name="ui_copied_d_lines" translatable="true">Αντιγράφηκαν %1$d γραμμές</string>
     <string name="ui_diagnostics_copied" translatable="true">Τα διαγνωστικά αντιγράφηκαν</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Το στιγμιότυπο μνήμης αντιγράφηκε</string>
     <string name="ui_all_preferences_wiped" translatable="true">Όλες οι προτιμήσεις διαγράφηκαν. Επανεκκινήστε την εφαρμογή.</string>
     <string name="ui_grant_notification_permission" translatable="true">Χορηγήστε πρώτα την άδεια ειδοποιήσεων</string>
     <string name="ui_test_notification_sent" translatable="true">Η δοκιμαστική ειδοποίηση στάλθηκε</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">ΡΥΘΜΙΣΕΙΣ ΕΝΤΟΠΙΣΜΟΥ ΣΦΑΛΜΑΤΩΝ</string>
     <string name="ui_sharedpreferences_dump" translatable="true">Αποτύπωμα SharedPreferences</string>
     <string name="ui_no_keys_stored" translatable="true">Δεν έχουν αποθηκευτεί κλειδιά.</string>
-    <string name="ui_prefs" translatable="true">prefs</string>
     <string name="ui_live_logs" translatable="true">Ζωντανά Αρχεία Καταγραφής</string>
-    <string name="ui_logs" translatable="true">logs</string>
     <string name="ui_network_diagnostics" translatable="true">Διαγνωστικά δικτύου</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Πληροφορίες μνήμης</string>
     <string name="ui_jvm_heap" translatable="true">Σωρός JVM</string>
     <string name="ui_system_ram" translatable="true">Μνήμη RAM συστήματος</string>
     <string name="ui_low_memory" translatable="true">Χαμηλή μνήμη</string>
-    <string name="ui_memory" translatable="true">μνήμη</string>
     <string name="ui_wipe_all_preferences" translatable="true">Διαγραφή όλων των προτιμήσεων?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Αυτό διαγράφει παλαιές προτιμήσεις, κρυπτογραφημένες εγγραφές κλειδιών, ιστορικό, αγαπημένα και σημαίες εντοπισμού σφαλμάτων. Οι ρυθμίσεις DataStore, οι λήψεις Room και τα αρχεία κρυφής μνήμης δεν διαγράφονται. Θα χρειαστεί να ξεκλειδώσετε ξανά τις ρυθμίσεις εντοπισμού σφαλμάτων.</string>
     <string name="ui_wipe_now" translatable="true">Διαγραφή τώρα</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Κατάρρευση τώρα</string>
     <string name="ui_verbose_logging" translatable="true">Αναλυτική καταγραφή</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">Σημεία σύνδεσης</string>
     <string name="ui_hide_debug_settings" translatable="true">Απόκρυψη ρυθμίσεων εντοπισμού σφαλμάτων</string>
     <string name="ui_debug_settings_title" translatable="true">Ρυθμίσεις Αποσφαλμάτωσης</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Ενεργοποιεί τα αρχεία καταγραφής αποσφαλμάτωσης/πληροφοριών (ετικέτα \'ChemSearch\') στο Logcat και το buffer εντός εφαρμογής. Τα σφάλματα λαμβάνονται πάντα. Απενεργοποιήστε για να μειώσετε το θόρυβο.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Περιορισμός αντιδραστηρίου</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">ΜΟΡΙΑΚΕΣ ΑΝΑΛΟΓΙΕΣ (σε σχέση με το περιοριστικό αντιδραστήριο)</string>
     <string name="ui_theoretical_yield" translatable="true">ΘΕΩΡΗΤΙΚΗ ΑΠΟΔΟΣΗ</string>
-    <string name="ui_excess_reactants" translatable="true">ΑΝΤΙΔΡΩΝΤΑ ΣΕ ΠΕΡΙΣΣΕΙΑ</string>
     <string name="ui_target_product" translatable="true">Προϊόν-στόχος:</string>
     <string name="ui_actual_yield_optional" translatable="true">Πραγματική απόδοση (προαιρετικό)</string>
     <string name="ui_e_g_1_25" translatable="true">π.χ. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">Πώς μπορώ να ξεκλειδώσετε τις ρυθμίσεις αποσφαλμάτωσης?</string>
     <string name="ui_faq_debug_a" translatable="true">Πατήστε τον αριθμό κατασκευής στην οθόνη Περίπου πέντε φορές. Οι ρυθμίσεις εντοπισμού σφαλμάτων είναι για διαγνωστικά, ελέγχους τελικών σημείων, αρχεία καταγραφής και δοκιμές ανάπτυξης.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Συχνές ερωτήσεις</string>
-    <string name="ui_settings_favorites" translatable="true">Αγαπημένα</string>
     <string name="ui_formula_display" translatable="true">Οθόνη τύπου</string>
     <string name="ui_import_settings" translatable="true">Εισαγωγή ρυθμίσεων</string>
     <string name="ui_live_log_viewer" translatable="true">Ζωντανός προβολέας καταγραφής</string>
     <string name="ui_ai_provider_and_keys" translatable="true">Πάροχος AI και κλειδιά</string>
-    <string name="ui_dark_mode" translatable="true">Σκοτεινή Λειτουργία</string>
     <string name="ui_search_history" translatable="true">Ιστορικό Αναζήτησης</string>
     <string name="ui_autosuggestions" translatable="true">Αυτόματες Προτιμήσεις</string>
     <string name="ui_compact_mode" translatable="true">Συμπαγής λειτουργία</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Εμφάνιση περισσότερου περιεχομένου ανά οθόνη</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Χρησιμοποιήστε πιο ήρεμες μεταβάσεις και αλλαγή μεγέθους</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Ειδοποίηση όταν μια νέα έκδοση είναι διαθέσιμη</string>
-    <string name="ui_subtitle_try_different" translatable="true">Δοκιμάστε ένα διαφορετικό όνομα, τύπο ή CID.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Γρήγορες απαντήσεις σχετικά με ChemSearch</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Ουσίες, ιόντα, ομάδες, αντιδράσεις</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Πατήστε το εικονίδιο λήψης κάτω από το αστέρι σε οποιαδήποτε ένωση</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Πατήστε το εικονίδιο με αστέρι σε οποιαδήποτε ένωση</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Λύσεις χωρίς χειρισμό εξαίρεση για δοκιμές</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM σωρός + σύστημα RAM</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">Λειτουργία AMOLED</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">Αληθές-μαύρο φόντο για κάθε συνδυασμό χρωμάτων</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Ενεργοποιήστε τη σκοτεινή λειτουργία για να χρησιμοποιήσετε τη λειτουργία AMOLED</string>
-    <string name="ui_currently_dark" translatable="true">Τρέχον σκοτεινό</string>
-    <string name="ui_currently_light" translatable="true">Τρέχον φως</string>
     <string name="ui_structure_view_2d" translatable="true">2Δ</string>
     <string name="ui_structure_view_3d" translatable="true">3Δ</string>
     <string name="ui_structure_view_last_used" translatable="true">Τελευταία χρήση</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Σμαράγδι</string>
     <string name="ui_color_rose" translatable="true">Τριαντάφυλλο</string>
     <string name="ui_color_amber" translatable="true">Κεχριμπάρι</string>
-    <string name="ui_section_data" translatable="true">Δεδομένα</string>
     <string name="ui_section_updates" translatable="true">Ενημερώσεις</string>
     <string name="ui_reference" translatable="true">Αναφορά</string>
     <string name="ui_open" translatable="true">Άνοιγμα</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Μάζα ανά μονάδα όγκου κοντά σε κανονικές συνθήκες όταν αναφέρεται.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Θερμοκρασία όπου το στοιχείο αλλάζει από στερεό σε υγρό.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Θερμοκρασία όπου το στοιχείο αλλάζει από υγρό σε αέριο.</string>
-    <string name="ui_trend_variable" translatable="true">Ποικίλλει</string>
     <string name="ui_trend_electronegativity" translatable="true">Ηλεκτραρνητικότητα</string>
     <string name="ui_trend_atomic_radius" translatable="true">Ατομική ακτίνα</string>
     <string name="ui_trend_ionization_energy" translatable="true">Ενέργεια ιονισμού</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d καταγεγραμμένες τιμές · Εύρος %2$s</string>
     <string name="ui_na" translatable="true">n/a</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Ακριβής</string>
-    <string name="ui_structure_search_similar" translatable="true">Παρόμοια</string>
-    <string name="ui_structure_search_contains" translatable="true">Περιέχει</string>
-    <string name="ui_structure_search_part_of" translatable="true">Μέρος του</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Βρείτε την ίδια δομή</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Βρείτε κοντινές αντιστοιχίες 2D</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Βρείτε ενώσεις που περιέχουν αυτό το σχέδιο</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Βρείτε δομές μέσα σε αυτό το σχέδιο</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Κυκλοπροπάνιο</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Κυκλοβουτάνιο</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Κυκλοπεντάνιο</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Κυκλοεξάνιο</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Κυκλοεπτάνιο</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Κυκλοοκτάνιο</string>
-    <string name="ui_ring_benzene" translatable="true">Βενζόλιο</string>
-    <string name="ui_ring_pyridine" translatable="true">Πυριδίνη</string>
-    <string name="ui_ring_furan" translatable="true">Φουράνιο</string>
-    <string name="ui_ring_thiophene" translatable="true">Θειοφαίνιο</string>
-    <string name="ui_ring_pyrrole" translatable="true">Πυρρόλιο</string>
-    <string name="ui_ring_imidazole" translatable="true">Ιμιδαζόλιο</string>
-    <string name="ui_ring_oxazole" translatable="true">Οξαζόλη</string>
-    <string name="ui_ring_thiazole" translatable="true">Θειαζόλη</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Αιθυλική αλυσίδα</string>
-    <string name="ui_chain_propyl" translatable="true">Αλυσίδα προπυλίου</string>
-    <string name="ui_chain_butyl" translatable="true">Αλυσίδες βουτυλίου</string>
-    <string name="ui_chain_hexyl" translatable="true">Αλυσίδα εξυλίου</string>
-    <string name="ui_chain_carbonyl" translatable="true">Καρβονύλιο</string>
-    <string name="ui_chain_nitrile" translatable="true">Νιτρίλιο</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Υδροξυλο</string>
-    <string name="ui_chain_amino" translatable="true">Αμινο</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Προσθέστε τουλάχιστον ένα δεσμό ώστε PubChem να μπορεί να συγκρίνει μια δομή.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Συνδέστε όλα τα θραύσματα πριν την αναζήτηση.</string>
-    <string name="ui_structure_warning_large" translatable="true">Πολύ μεγάλα σχέδια μπορεί να είναι αργή ή μπορεί να απορριφθεί από PubChem.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Οι αρωματικοί δεσμοί εξάγονται με τον τύπο 4 αρωματικών ομολόγων V2000.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Εισάγετε έναν τύπο</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">Δεν ήταν δυνατή η ανάλυση του τύπου κοντά στο \'%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">Αδυναμία ανάλυσης του τύπου</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">Η μέτρηση στοιχείων πρέπει να είναι μεγαλύτερη από το μηδέν</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Μη έγκυρος πολλαπλασιαστής</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">Ο πολλαπλασιαστής πρέπει να ακολουθείται από έναν τύπο</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Μη έγκυρος τύπος χαρακτήρα \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Μη κλειστή ομάδα</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Μη αντιστοιχισμένη ομάδα κλεισίματος</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">Διαμορφωτής PubChem 3D</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Δημιουργήθηκε εναλλακτική λύση</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Android Χωρίς Σύνδεση Πρώτα</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">Ταξινόμηση PubChem GHS</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">χρέωση %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Παραγόμενη εκτίμηση από %1$s χρησιμοποιώντας τον αναλυτή NCI/CADD.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">Ονομασία IUPAC</string>
     <string name="ui_info_iupac_name_body" translatable="true">Το συστηματικό όνομα που εκχωρείται από τη Διεθνή Ένωση Καθαρής και Εφαρμοσμένης Χημείας.</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Μόνο συμβολοσειρές SMILES που αναγνωρίζονται από το PubChem μπορούν να απεικονιστούν. Τα νέα ή υποθετικά μόρια όχι στο PubChem δεν θα επιστρέψουν κανένα αποτέλεσμα.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Πώς να εισάγετε εξισώσεις</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Πληκτρολογήστε τα αντιδρώντα αριστερά και τα προϊόντα στα δεξιά, διαχωρισμένα με \'ο\'. Ξεχωριστές ενώσεις με \'+\'. Παράδειγμα: H2 + O2 - H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Γράψτε τα αντιδρώντα αριστερά και τα προϊόντα δεξιά, χωρισμένα με \'⟶\'. Χωρίστε τις ενώσεις με \'+\'. Παράδειγμα: H2 + O2 ⟶ H2O. Το φορτίο γράφεται μετά τον τύπο του: Fe3+, OH- ή SO4^2-, όταν έχει περισσότερα από ένα ψηφία.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Συντελεστές</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">Μην εισάγετε συντελεστές. Η εφαρμογή τους καθορίζει. H2 + O2 - H2O, όχι 2H2 + O2 - 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Πώς λειτουργεί</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">Ο εξισορροπητής χτίζει έναν πίνακα μετρήσεων στοιχείων και λύνει το σύστημα χρησιμοποιώντας απαλοιφή Gauss με ακριβή ρητή αριθμητική για να βρει ακέραιους συντελεστές.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Υποστηριζόμενοι τύποι</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Υποστηρίζονται τυπικοί μοριακοί τύποι με παρένθεση, π.χ. Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Υποστηρίζονται τυπικοί μοριακοί τύποι με παρενθέσεις, π.χ. Ca(OH)2, Al2(SO4)3. Τα πλήθη ατόμων εμφανίζονται ως δείκτες και τα φορτία ως εκθέτες, οπότε το Fe3+ + 3OH- ⟶ Fe(OH)3 εξισορροπείται και ως προς το φορτίο.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Οι εξισώσεις που δεν μπορούν να εξισορροπηθούν με ακέραιη στοιχειομετρία (π.χ. ορισμένες αντιδράσεις οξειδοαναγωγής που απαιτούν μέθοδο ημίσειας αντίδρασης) μπορεί να μην επιλύονται σωστά.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Επαλήθευση</string>
     <string name="ui_balancer_info_verification_body" translatable="true">Ο πίνακας μέτρησης στοιχείων κάτω από το αποτέλεσμα δείχνει ότι τα άτομα διατηρούνται. Μπορείτε να επαληθεύσετε χειροκίνητα την εξισορρόπηση.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Σχεδιάστε ή εισαγάγετε μια δομή πριν την καθαρίσετε.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Επικολλήστε πρώτα ένα SMILES, InChI ή molfile.</string>
     <string name="ui_error_no_models_returned" translatable="true">Δεν επιστράφηκαν μοντέλα. Διατηρούνται τα προεπιλεγμένα.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">Η χημική ένωση δεν βρέθηκε. Δοκιμάστε διαφορετικό όνομα ή ορθογραφία.</string>
-    <string name="ui_error_not_found" translatable="true">Δεν βρέθηκε</string>
     <string name="ui_error_could_not_load_compound" translatable="true">Δεν ήταν δυνατή η φόρτωση της ένωσης (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">Δεν ήταν δυνατός ο καθαρισμός της δομής.</string>
     <string name="ui_error_no_structure_matches" translatable="true">Δεν βρέθηκαν αντιστοιχίες δομών.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Μονάδες ομοιοπολικών δεσμών</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Δέκτες δεσμών υδρογόνου</string>
     <string name="ui_filter_includes_s" translatable="true">Περιλαμβάνει %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Χωρίς φίλτρα</string>
     <string name="ui_prop_exact_mass" translatable="true">Ακριβής μάζα</string>
     <string name="ui_saved_search_count_one" translatable="true">1 αποθηκευμένη αναζήτηση</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Μονοισοτοπική μάζα</string>
-    <string name="ui_db_summary_ions" translatable="true">Ιόντα</string>
-    <string name="ui_group_period_d" translatable="true">Ομάδα %1$d, περίοδος %2$d</string>
     <string name="ui_prop_count_total" translatable="true">%1$d σύνολο</string>
     <string name="ui_filter_has_ghs" translatable="true">Έχει GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Αντιδράσεις</string>
     <string name="ui_prop_hbond_donors" translatable="true">Δότες δεσμών υδρογόνου</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D χαρακτηριστικά δότη</string>
     <string name="ui_filter_mw_le_s" translatable="true">MW &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">%1$d ορισμένα</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Ενεργοί 3D περιστροφείς</string>
-    <string name="ui_db_summary_substances" translatable="true">Ουσίες</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Αριθμός βαρέων ατόμων</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">Αριθμός 3D συμμορφωτών</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Λειτουργικές ομάδες</string>
     <string name="ui_filter_has_3d" translatable="true">Έχει 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Φορτίο %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">RMSD συμμορφωτή</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Αντιδραστήριο %1$d</string>
     <string name="ui_add_reactant">Προσθήκη αντιδραστηρίου</string>
     <string name="ui_predict_reaction">Πρόβλεψη προϊόντων</string>
-    <string name="ui_error_enter_two_reactants">Εισάγετε δύο αντιδραστήρια.</string>
     <string name="ui_error_enter_reactant" translatable="true">Εισαγάγετε τουλάχιστον ένα αντιδρόν.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Κανόνας αποσύνθεσης</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">αέριο οξυγόνο</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Η σύνοψη αντιγράφηκε</string>
     <string name="ui_consumption_label">%1$s%% κατανάλωση</string>
     <string name="ui_atom_economy_label">Ατομική οικονομικότητα: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">Άνοιγμα ChemSearch…</string>
     <string name="ui_widget_random_refresh" translatable="true">Νέα τυχαία ένωση</string>
     <string name="ui_widget_todays_pick" translatable="true">Σημερινή επιλογή</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Πατήστε ανανέωση για άλλο</string>
-    <string name="ui_widget_refresh" translatable="true">Ανανέωση</string>
     <string name="ui_section_what_to_search" translatable="true">Τι να αναζητήσετε</string>
     <string name="ui_section_narrow_by" translatable="true">Περιορισμός κατά</string>
     <string name="ui_section_properties" translatable="true">Ιδιότητες</string>
     <string name="ui_section_results" translatable="true">Αποτελέσματα</string>
     <string name="ui_name_contains" translatable="true">Το όνομα περιέχει</string>
     <string name="ui_name_contains_hint" translatable="true">π.χ. acid ή benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d ενεργές</string>
     <string name="ui_filter_name_contains_s" translatable="true">όνομα: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">Εμάνιση %1$d</string>
     <string name="ui_widget_daily_desc" translatable="true">Ουσία της ημέρας - μια νέα ουσία καθημερινά</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Αντιγράφηκε</string>
     <string name="ui_copy_row_values" translatable="true">Αντιγραφή όλων των τιμών της γραμμής</string>
     <string name="ui_structure_search_summary" translatable="true">Λειτουργία %1$s · %2$d%% ομοιότητα · %3$d αποτελέσματα</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">Προσθήκη λειτουργίας %1$s</string>
     <string name="ui_structure_search_import_hint" translatable="true">Επικολλήστε SMILES όπως CCO ή CC(=O)O, InChI ή αρχείο V2000 MOL</string>
     <string name="ui_faq_widget_daily_q" translatable="true">Ποια είναι η διαφορά μεταξύ των δύο widget;</string>
     <string name="ui_faq_widget_daily_a" translatable="true">Το widget «Ένωση της ημέρας» προκύπτει από την ημερομηνία, οπότε δείχνει την ίδια ένωση όλη την ημέρα και αλλάζει τα μεσάνυχτα. Το widget «Τυχαία ένωση» επιλέγει κατά παραγγελία — πατήστε το κουμπί ανανέωσης όποτε θέλετε νέα.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Περιλαμβάνει 1532 ουσίες, 211 ιόντα, 122 λειτουργικές ομάδες και 326 αντιδράσεις, όλα διαθέσιμα εκτός σύνδεσης. Τα 118 στοιχεία του περιοδικού πίνακα βρίσκονται στον περιοδικό πίνακα, οπότε οι δύο πηγές δεν διπλασιάζονται ποτέ.</string>
     <string name="ui_faq_languages_q" translatable="true">Ποιες γλώσσες υποστηρίζει το ChemSearch;</string>
     <string name="ui_faq_languages_a" translatable="true">Η διεπαφή είναι πλήρως μεταφρασμένη σε 15 γλώσσες: βεγγαλικά, δανικά, γερμανικά, ελληνικά, ισπανικά, φινλανδικά, γαλλικά, ιταλικά, ιαπωνικά, ολλανδικά, νορβηγικά, πολωνικά, πορτογαλικά, ρωσικά και σουηδικά. Αλλάξτε όποτε θέλετε στις Ρυθμίσεις > Γλώσσα.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Νέες λειτουργίες</string>
     <string name="ui_section_whats_new" translatable="true">Τι νέο υπάρχει</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Προστέθηκαν φάσματα ενώσεων και η βάση δεδομένων χημικής αναφοράς επεκτάθηκε σημαντικά</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Φασματοσκοπικά δεδομένα: Οι ενώσεις εμφανίζουν πλέον δημοσιευμένα φάσματα NMR, IR, μάζας, UV και Raman από το PubChem.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Διευρυμένη βάση δεδομένων χημικής αναφοράς</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Ουσίες: Επεκτάθηκε από 575 σε 1532 καταχωρίσεις, καλύπτοντας οξέα, άλατα, οξείδια, μεταλλεύματα, πολυμερή, βιομόρια, φάρμακα, βαφές και άλλα. Αναζήτηση με όνομα, ψευδώνυμο ή τύπο, πλήρως εκτός σύνδεσης.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Ιόντα: Επεκτάθηκε από 108 σε 211 καταχωρίσεις, συμπεριλαμβανομένων κοινών κατιόντων και ανιόντων.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Χαρακτηριστικές ομάδες: Επεκτάθηκε από 71 σε 122 καταχωρίσεις για γρήγορη αναφορά στην οργανική χημεία.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Αντιδράσεις: Επεκτάθηκε από 149 σε 326 καταχωρίσεις, δίνοντας στον προβλεπτή αντιδράσεων εκτός σύνδεσης ευρύτερη κάλυψη.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Αλλαγές</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Λειτουργία καρτών: πλέον ανενεργή εξ ορισμού για πιο επίπεδη και πυκνή διάταξη. Ενεργοποιήστε την ξανά στις Ρυθμίσεις.</string>
     <string name="ui_error_search_not_found_s" translatable="true">Δεν βρέθηκε αντιστοιχία για το “%1$s” στο PubChem. Δοκιμάστε άλλο όνομα, αριθμό CAS ή ελέγξτε την ορθογραφία.</string>
     <string name="ui_error_search_throttled" translatable="true">Το PubChem περιορίζει τα αιτήματα αυτή τη στιγμή. Περιμένετε μερικά δευτερόλεπτα και δοκιμάστε ξανά.</string>
     <string name="ui_error_search_timeout" translatable="true">Το PubChem άργησε πολύ να απαντήσει. Δοκιμάστε ξανά — οι πολύ σύνθετες ερωτήσεις μπορεί να λήξουν.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Νέο στην έκδοση %1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Κορυφαία 5 στοιχεία</string>
     <string name="ui_compound_of_the_day" translatable="true">Η ΕΝΩΣΗ ΤΗΣ ΗΜΕΡΑΣ</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Ένωση της ημέρας</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Εμφάνιση της ημερήσιας κάρτας στην οθόνη αναζήτησης</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Απόκρυψη της ένωσης της ημέρας</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Η κάρτα «Ένωση της ημέρας» αποκρύφθηκε</string>
     <string name="ui_temperature_unit" translatable="true">Μονάδα θερμοκρασίας</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Χρησιμοποιείται για σημεία τήξης και ζέσης στις λεπτομέρειες στοιχείων και τις τάσεις</string>
     <string name="ui_copy_formula" translatable="true">Αντιγραφή τύπου</string>
@@ -1787,14 +1699,48 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Τα αποτελέσματα είναι ντετερμινιστικά: Η ίδια αναζήτηση παρέχει πάντα την ίδια δοκιμαστική ένωση, ώστε οι καταστάσεις να είναι αναπαραγόμενες. Τίποτα δεν φεύγει από τη συσκευή όσο η λειτουργία είναι ενεργή.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">ΧΩΡΙΣ ΣΥΝΔΕΣΗ</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">Η λειτουργία δοκιμής χωρίς σύνδεση είναι ενεργή: Όλα τα αποτελέσματα ειναι προσομοιωμένα δεδομένα</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Όλοι οι αποτελέσματες είναι προσομοιωμένοι</string>
     <string name="ui_spectral_information" translatable="true">Φασματοσκοπικές πληροφορίες</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">Φόρτωση φασμάτων PubChem...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Πηγή: συλλογές φασμάτων PubChem</string>
     <string name="ui_info_spectral_what_body" translatable="true">Πειραματικά φάσματα που δημοσιεύονται στο PubChem, ομαδοποιημένα κατά τεχνική (NMR, MS, IR, UV, Raman). Οι τιμές προέρχονται από την αρχική πηγή, επομένως τα όργανα, οι διαλύτες και οι μονάδες διαφέρουν μεταξύ των εγγραφών.</string>
     <string name="ui_info_spectral_why_body" translatable="true">Δεν έχουν όλες οι ουσίες δημοσιευμένα φάσματα. Όταν το PubChem δεν έχει κανένα, αυτή η ενότητα παραμένει κρυφή· η σελίδα της ουσίας στο PubChem εξακολουθεί να παραθέτει ό,τι είναι διαθέσιμο.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d στοιχείο</item>
+        <item quantity="other">%1$d στοιχεία</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">Καταγράφηκε %1$d γραμμή</item>
+        <item quantity="other">Καταγράφηκαν %1$d γραμμές</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d αντιστοίχιση</item>
+        <item quantity="other">%1$d αντιστοιχίσεις</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">Βρέθηκε %1$d αντιστοίχιση</item>
+        <item quantity="other">Βρέθηκαν %1$d αντιστοιχίσεις</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d σχετική καταχώριση</item>
+        <item quantity="other">%1$d σχετικές καταχωρίσεις</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d αναφορά κατάρρευσης</item>
         <item quantity="other">%1$d αναφορές κατάρρευσης</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Διορθώσεις αναγνωσιμότητας, αξιοπιστίας και ασφάλειας δεδομένων σε όλη την εφαρμογή</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Βελτιώσεις και διορθώσεις</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">Όταν διαγράφετε μια πρόσφατη αναζήτηση, ένα αγαπημένο ή ένα αντίγραφο εκτός σύνδεσης, η γραμμή ειδοποιήσεων προσφέρει «Αναίρεση» και η καταχώριση επιστρέφει.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">Ο εξισορροπητής αντιμετωπίζει τα Fe3+ και OH- ως ιόντα, οπότε εξισώσεις όπως Fe3+ + 3OH- → Fe(OH)3 εξισορροπούνται και τα φορτία εμφανίζονται ως εκθέτες αντί για πλήθη ατόμων.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Τα χρώματα των στοιχείων είναι διορθωμένα ως προς την αντίθεση, ώστε υδρογόνο, άνθρακας και μέταλλα να παραμένουν ορατά σε φωτεινό και σκοτεινό θέμα.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Οι προτάσεις αναζήτησης ανοίγουν ακριβώς κάτω από το πεδίο αναζήτησης αντί να αιωρούνται πάνω από τη σελίδα.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">Ο καθαρισμός της προσωρινής μνήμης διαγράφει μόνο τις ενώσεις που αποθήκευσε το ChemSearch, ακόμη και με προσαρμοσμένο φάκελο.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Κάθε widget αρχικής οθόνης ανοίγει τη δική του ένωση και η περιστροφή της οθόνης δεν επαναλαμβάνει πλέον αναζήτηση widget ή συντόμευσης.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Οι αργές αποκρίσεις εμφανίζονται ως επαναλήψιμα timeouts, με τη σωστή σοβαρότητα σε αποτυχημένες αποθηκεύσεις και αναζητήσεις.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">Οι ομάδες 7 και 30 ημερών στο ιστορικό περιλαμβάνουν πλέον την οριακή ημέρα.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Η αλλαγή αγαπημένων δεν επαναφέρει πλέον φίλτρο και ταξινόμηση.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Οι σελίδες στοιχείου και καταχώρισης βάσης δεν εμφανίζουν πλέον δύο βέλη επιστροφής.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Η επαναφορά αντιγράφου ασφαλείας δεν μπορεί πλέον να επαναφέρει μισοεφαρμοσμένη κατάσταση ρυθμίσεων.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">Η βάση εκτός σύνδεσης φορτώνει στο παρασκήνιο και τα δεκαδικά κρατούν ένα διαχωριστικό σε κάθε γλώσσα.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">Το κουμπί τυχαίας ένωσης δεν καλύπτει πλέον την τελευταία σειρά και το TalkBack διαβάζει κάθε καρτέλα μία φορά.</string>
 </resources>

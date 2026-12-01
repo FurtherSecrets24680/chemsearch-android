@@ -165,7 +165,7 @@ object ApiClient {
         .readTimeout(20.seconds)
         .addInterceptor { chain ->
             val request: Request = chain.request().newBuilder()
-                .header("User-Agent", "ChemSearch/1.0 (Android; github.com/FurtherSecrets24680)")
+                .header("User-Agent", CHEMSEARCH_USER_AGENT)
                 .header("Accept", "application/json")
                 .build()
             chain.proceed(request)
@@ -177,7 +177,7 @@ object ApiClient {
         .readTimeout(20.seconds)
         .addInterceptor { chain ->
             val request: Request = chain.request().newBuilder()
-                .header("User-Agent", "ChemSearch/1.0 (Android; github.com/FurtherSecrets24680)")
+                .header("User-Agent", CHEMSEARCH_USER_AGENT)
                 .header("Accept", "application/vnd.github+json")
                 .build()
             chain.proceed(request)

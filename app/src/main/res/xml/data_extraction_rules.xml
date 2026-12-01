@@ -1,15 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?><!--
-   Sample data extraction rules file; uncomment and customize as necessary.
-   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
-   for details.
+   Cloud backup / device transfer rules (API 31+).
+
+   Settings are spread over SharedPreferences (encrypted AI keys, favorites,
+   history) and a DataStore mirror (theme, language, welcome state, description
+   source). The two must be excluded together, otherwise a restore brings back
+   half a settings snapshot: the DataStore mirror alone reinstates
+   welcome_skipped and a description source whose provider key lives in the
+   excluded preferences. Moving data between devices goes through the explicit
+   Settings/Library JSON export instead.
 -->
 <data-extraction-rules>
     <cloud-backup>
         <exclude domain="sharedpref" path="chemsearch_prefs.xml" />
+        <exclude domain="file" path="datastore/" />
         <exclude domain="file" path="crash_logs/" />
     </cloud-backup>
     <device-transfer>
         <exclude domain="sharedpref" path="chemsearch_prefs.xml" />
+        <exclude domain="file" path="datastore/" />
         <exclude domain="file" path="crash_logs/" />
     </device-transfer>
 </data-extraction-rules>

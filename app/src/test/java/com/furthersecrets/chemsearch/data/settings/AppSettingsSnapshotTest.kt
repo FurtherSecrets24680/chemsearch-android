@@ -94,7 +94,8 @@ class AppSettingsSnapshotTest {
         assertEquals(CacheRetention.MANUAL, snapshot.cacheRetention)
         assertFalse(snapshot.reduceMotion)
         assertFalse(snapshot.highContrastOutlines)
-        assertTrue(snapshot.cardsEnabled)
+        // Cards are opt-in since the flat layout became the default.
+        assertFalse(snapshot.cardsEnabled)
     }
 
     @Test

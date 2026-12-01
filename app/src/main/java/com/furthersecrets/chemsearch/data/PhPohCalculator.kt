@@ -64,8 +64,8 @@ fun formatPhPohNumber(value: Double): String {
     val absValue = abs(value)
     return when {
         value == 0.0 -> "0"
-        absValue >= 0.001 && absValue < 10000 -> trimTrailingZeros("%.4f".format(value))
-        else -> "%.3e".format(value)
+        absValue >= 0.001 && absValue < 10000 -> trimTrailingZeros(formatDecimal(value, 4))
+        else -> formatScientific(value)
     }
 }
 

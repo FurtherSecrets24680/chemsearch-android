@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name" translatable="false">chemsearch</string>
+    <string name="app_name" translatable="false">ChemSearch</string>
     <!-- Shared across multiple screens -->
     <string name="ui_chemsearch_2" translatable="true">ChemSearch</string>
     <string name="ui_close" translatable="true">Закрыть</string>
@@ -16,7 +16,6 @@
     <string name="ui_clipboard_preferences" translatable="true">Настройки</string>
     <string name="ui_clipboard_logs" translatable="true">Логи</string>
     <string name="ui_clipboard_network_diagnostics" translatable="true">Диагностика сети</string>
-    <string name="ui_clipboard_memory" translatable="true">Память</string>
     <string name="ui_clipboard_endpoints" translatable="true">Конечные точки</string>
     <string name="ui_complete_ionic_equation" translatable="true">Полное ионическое уравнение</string>
     <string name="ui_molecular_equation" translatable="true">Молекулярное уравнение</string>
@@ -121,7 +120,6 @@
     <!-- ChemicalDatabaseUi.kt -->
     <string name="ui_all_s" translatable="true">Все %1$s</string>
     <string name="ui_entries_count" translatable="true">%1$d записей</string>
-    <string name="ui_error_no_release_tag" translatable="true">Тег релиза не найден.</string>
     <string name="ui_error_update_check_failed" translatable="true">Ошибка проверки обновления.</string>
     <string name="ui_error_no_apk_download_link" translatable="true">Ссылка на загрузку APK не найдена.</string>
     <string name="ui_error_update_download_failed" translatable="true">Не удалось обновить загрузку.</string>
@@ -310,7 +308,6 @@
     <string name="ui_clear_recent_searches" translatable="true">Очистить недавние запросы?</string>
     <string name="ui_this_removes_your_recent_search_list_on_this" translatable="true">Это удалит список недавних запросов на этом устройстве.</string>
     <string name="ui_clear_all" translatable="true">Очистить всё</string>
-    <string name="ui_synonym" translatable="true">Синоним</string>
     <string name="ui_regenerate" translatable="true">Сгенерировать заново</string>
     <string name="ui_no_ghs_classification_available" translatable="true">Классификация GHS недоступна.</string>
     <string name="ui_pictograms" translatable="true">ПИКТОГРАММЫ</string>
@@ -370,13 +367,11 @@
     <string name="ui_directory_path" translatable="true">Путь к папке</string>
     <string name="ui_leave_blank_for_default" translatable="true">Оставьте пустым, чтобы использовать значение по умолчанию</string>
     <string name="ui_export_library" translatable="true">Экспорт библиотеки</string>
-    <string name="ui_chemsearch_molfile" translatable="true">Молфайл ChemSearch</string>
     <string name="ui_merge_the_backup_with_your_current_library_or" translatable="true">Объедините резервную копию с текущей библиотекой или замените текущие избранные и загрузки данными из файла резервной копии.</string>
     <string name="ui_enter_a_custom_path_or_leave_blank_to" translatable="true">Введите свой путь или оставьте поле пустым, чтобы использовать стандартный каталог кэша приложения.</string>
     <string name="ui_default_app_internal_cache_custom_paths_must_be" translatable="true">По умолчанию: внутренний кэш приложения. Пользовательские пути должны поддерживать запись.</string>
     <!-- SettingsUi.kt: General settings -->
     <string name="ui_settings" translatable="true">Настройки</string>
-    <string name="ui_settings_2" translatable="true">Настройки</string>
     <string name="ui_theme_mode" translatable="true">Режим темы</string>
     <string name="ui_color_scheme" translatable="true">Цветовая схема</string>
     <string name="ui_language">Язык</string>
@@ -397,8 +392,6 @@
     <string name="ui_language_portuguese">Português</string>
     <string name="ui_language_russian">Русский</string>
     <string name="ui_language_swedish">Svenska</string>
-    <string name="ui_language_restart">Приложение перезапустится, чтобы применить язык.</string>
-    <string name="ui_automatically_shown_when_you_search_a_compound" translatable="true">Показывается автоматически при поиске соединения</string>
     <string name="ui_chemsearch_app_icon" translatable="true">Значок приложения ChemSearch</string>
     <string name="ui_move_up" translatable="true">Переместить вверх</string>
     <string name="ui_move_down" translatable="true">Переместить вниз</string>
@@ -412,7 +405,6 @@
     <string name="ui_legal_and_safety" translatable="true">ПРАВО И БЕЗОПАСНОСТЬ</string>
     <string name="ui_open_saved_compounds_offline_copies_the_periodic_table" translatable="true">Открывайте сохранённые соединения, офлайн-копии, периодическую таблицу или химическую базу данных.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_favorite" translatable="true">Режим сортировки: используйте стрелки для перемещения избранных элементов.</string>
-    <string name="ui_tap_the_arrows_to_move_favorites" translatable="true">Нажимайте стрелки, чтобы перемещать избранное.</string>
     <string name="ui_tap_a_card_to_open_favorites_are_stored" translatable="true">Нажмите на карточку, чтобы открыть. Избранное хранится только на этом устройстве.</string>
     <string name="ui_reorder_mode_use_the_arrows_to_move_items" translatable="true">Режим сортировки: используйте стрелки для перемещения элементов.</string>
     <string name="ui_no_matches_found" translatable="true">Совпадений не найдено.</string>
@@ -437,7 +429,6 @@
     <string name="ui_copied_masked_prefs" translatable="true">Скопированы настройки со скрытыми значениями</string>
     <string name="ui_copied_d_lines" translatable="true">Скопировано строк: %1$d</string>
     <string name="ui_diagnostics_copied" translatable="true">Диагностика скопирована</string>
-    <string name="ui_copied_memory_snapshot" translatable="true">Снимок памяти скопирован</string>
     <string name="ui_all_preferences_wiped" translatable="true">Все настройки удалены. Перезапустите приложение.</string>
     <string name="ui_grant_notification_permission" translatable="true">Сначала предоставьте разрешение на уведомления</string>
     <string name="ui_test_notification_sent" translatable="true">Тестовое уведомление отправлено</string>
@@ -448,16 +439,12 @@
     <string name="ui_debug_settings" translatable="true">НАСТРОЙКИ ОТЛАДКИ</string>
     <string name="ui_sharedpreferences_dump" translatable="true">Дамп SharedPreferences</string>
     <string name="ui_no_keys_stored" translatable="true">Ключи не сохранены.</string>
-    <string name="ui_prefs" translatable="true">настройки</string>
     <string name="ui_live_logs" translatable="true">Журнал в реальном времени</string>
-    <string name="ui_logs" translatable="true">журналы</string>
     <string name="ui_network_diagnostics" translatable="true">Диагностика сети</string>
-    <string name="ui_network_diagnostics_2" translatable="true">network_diagnostics</string>
     <string name="ui_memory_info" translatable="true">Информация о памяти</string>
     <string name="ui_jvm_heap" translatable="true">Куча JVM</string>
     <string name="ui_system_ram" translatable="true">Системная ОЗУ</string>
     <string name="ui_low_memory" translatable="true">Мало памяти</string>
-    <string name="ui_memory" translatable="true">память</string>
     <string name="ui_wipe_all_preferences" translatable="true">Удалить все настройки?</string>
     <string name="ui_this_clears_legacy_preferences_encrypted_key_records_history" translatable="true">Будут удалены устаревшие настройки, зашифрованные записи ключей, история, избранное и флаги отладки. Настройки DataStore, загрузки в Room и файлы кэша не удаляются. Настройки отладки придётся разблокировать заново.</string>
     <string name="ui_wipe_now" translatable="true">Удалить сейчас</string>
@@ -466,7 +453,6 @@
     <string name="ui_crash_now" translatable="true">Вызвать сбой</string>
     <string name="ui_verbose_logging" translatable="true">Подробное журналирование</string>
     <string name="ui_tag_chemsearch" translatable="true">Tag: ChemSearch</string>
-    <string name="ui_endpoints" translatable="true">Точки подключения</string>
     <string name="ui_hide_debug_settings" translatable="true">Скрыть настройки отладки</string>
     <string name="ui_debug_settings_title" translatable="true">Настройки отладки</string>
     <string name="ui_debug_verbose_logging_body" translatable="true">Включает журналы отладки (помеченные \'ChemSearch\') в Logcat и буфере приложений. Ошибки всегда фиксируются. Отключите, чтобы уменьшить шум.</string>
@@ -658,7 +644,6 @@
     <string name="ui_limiting_reagent_label" translatable="true">Ограничение реагента</string>
     <string name="ui_mole_ratios_relative_to_limiting_reagent" translatable="true">МОЛЬНЫЕ СООТНОШЕНИЯ (относительно ограничивающего реагента)</string>
     <string name="ui_theoretical_yield" translatable="true">ТЕОРЕТИЧЕСКИЙ ВЫХОД</string>
-    <string name="ui_excess_reactants" translatable="true">ИЗБЫТОЧНЫЕ РЕАГЕНТЫ</string>
     <string name="ui_target_product" translatable="true">Целевой продукт:</string>
     <string name="ui_actual_yield_optional" translatable="true">Фактический выход (необязательно)</string>
     <string name="ui_e_g_1_25" translatable="true">напр. 1.25</string>
@@ -846,12 +831,10 @@
     <string name="ui_faq_debug_q" translatable="true">Как разблокировать параметры отладки?</string>
     <string name="ui_faq_debug_a" translatable="true">Нажмите номер сборки на экране О программе пять раз. Параметры отладки - это диагностика, проверка конечной точки, журналы и тесты разработчиков.</string>
     <string name="ui_frequently_asked_questions" translatable="true">Часто задаваемые вопросы</string>
-    <string name="ui_settings_favorites" translatable="true">Избранное</string>
     <string name="ui_formula_display" translatable="true">Формула дисплея</string>
     <string name="ui_import_settings" translatable="true">Импорт настроек</string>
     <string name="ui_live_log_viewer" translatable="true">Просмотр журнала</string>
     <string name="ui_ai_provider_and_keys" translatable="true">AI-провайдер и ключи</string>
-    <string name="ui_dark_mode" translatable="true">Темный режим</string>
     <string name="ui_search_history" translatable="true">История поиска</string>
     <string name="ui_autosuggestions" translatable="true">Автоподсказки</string>
     <string name="ui_compact_mode" translatable="true">Компактный режим</string>
@@ -927,19 +910,15 @@
     <string name="ui_subtitle_show_more_content" translatable="true">Показать больше содержимого на экране</string>
     <string name="ui_subtitle_use_calmer_transitions" translatable="true">Использовать более спокойные переходы и изменения размеров</string>
     <string name="ui_subtitle_notify_new_version" translatable="true">Уведомлять при наличии новой версии</string>
-    <string name="ui_subtitle_try_different" translatable="true">Попробуйте другое имя, формулу или CID.</string>
     <string name="ui_subtitle_quick_answers" translatable="true">Быстрые ответы о ChemSearch</string>
     <string name="ui_subtitle_substances_etc" translatable="true">Вещества, группы, реакции</string>
     <string name="ui_subtitle_tap_download_icon" translatable="true">Нажмите на значок загрузки под звёздочкой на любом участке</string>
-    <string name="ui_subtitle_tap_star_icon" translatable="true">Нажмите на значок звезды на любом соединении</string>
     <string name="ui_subtitle_throws_exception" translatable="true">Бросает необработанное исключение для тестирования</string>
     <string name="ui_subtitle_jvm_system_ram" translatable="true">JVM куча + системная ОЗУ</string>
     <!-- SettingsUi.kt: labels, actions, dialogs -->
     <string name="ui_amoled_mode" translatable="true">Режим AMOLED</string>
     <string name="ui_amoled_mode_dark_subtitle" translatable="true">Правда черный фон для каждой цветовой схемы</string>
     <string name="ui_amoled_mode_light_subtitle" translatable="true">Включите темный режим для использования режима AMOLED</string>
-    <string name="ui_currently_dark" translatable="true">Сейчас темный</string>
-    <string name="ui_currently_light" translatable="true">Светлый</string>
     <string name="ui_structure_view_2d" translatable="true">2Д</string>
     <string name="ui_structure_view_3d" translatable="true">3D</string>
     <string name="ui_structure_view_last_used" translatable="true">Последнее использованное</string>
@@ -964,7 +943,6 @@
     <string name="ui_color_emerald" translatable="true">Изумруд</string>
     <string name="ui_color_rose" translatable="true">Роза</string>
     <string name="ui_color_amber" translatable="true">Янтарный</string>
-    <string name="ui_section_data" translatable="true">Данные</string>
     <string name="ui_section_updates" translatable="true">Обновления</string>
     <string name="ui_reference" translatable="true">Артикул</string>
     <string name="ui_open" translatable="true">Открыть</string>
@@ -1066,7 +1044,6 @@
     <string name="ui_trend_density_desc" translatable="true">Масса по объему единицы вблизи стандартных условий при включении.</string>
     <string name="ui_trend_melting_point_desc" translatable="true">Температура, при которой элемент меняется от твердого к жидкости.</string>
     <string name="ui_trend_boiling_point_desc" translatable="true">Температура, при которой элемент меняется от жидкости к газу.</string>
-    <string name="ui_trend_variable" translatable="true">Вариации</string>
     <string name="ui_trend_electronegativity" translatable="true">Электроника</string>
     <string name="ui_trend_atomic_radius" translatable="true">Атомный радиус</string>
     <string name="ui_trend_ionization_energy" translatable="true">Энергия ионизации</string>
@@ -1080,53 +1057,10 @@
     <string name="ui_trend_summary_footer" translatable="true">%1$d перечисленные значения · Диапазон %2$s</string>
     <string name="ui_na" translatable="true">н/д</string>
     <!-- StructureSearch modes -->
-    <string name="ui_structure_search_exact" translatable="true">Точно</string>
-    <string name="ui_structure_search_similar" translatable="true">Похожие</string>
-    <string name="ui_structure_search_contains" translatable="true">Содержит</string>
-    <string name="ui_structure_search_part_of" translatable="true">Часть</string>
-    <string name="ui_structure_search_exact_desc" translatable="true">Найти ту же структуру</string>
-    <string name="ui_structure_search_similar_desc" translatable="true">Найти 2D совпадения</string>
-    <string name="ui_structure_search_contains_desc" translatable="true">Найти соединения, содержащие этот рисунок</string>
-    <string name="ui_structure_search_part_of_desc" translatable="true">Найти структуры внутри этого рисунка</string>
     <!-- StructureSearch rings -->
-    <string name="ui_ring_cyclopropane" translatable="true">Циклопропан</string>
-    <string name="ui_ring_cyclobutane" translatable="true">Циклобутан</string>
-    <string name="ui_ring_cyclopentane" translatable="true">Циклопентан</string>
-    <string name="ui_ring_cyclohexane" translatable="true">Циклогексан</string>
-    <string name="ui_ring_cycloheptane" translatable="true">Циклогептан</string>
-    <string name="ui_ring_cyclooctane" translatable="true">Циклооктан</string>
-    <string name="ui_ring_benzene" translatable="true">Бензен</string>
-    <string name="ui_ring_pyridine" translatable="true">Пиридин</string>
-    <string name="ui_ring_furan" translatable="true">Фуран</string>
-    <string name="ui_ring_thiophene" translatable="true">Тхиопхен</string>
-    <string name="ui_ring_pyrrole" translatable="true">Пиррол</string>
-    <string name="ui_ring_imidazole" translatable="true">Имидазол</string>
-    <string name="ui_ring_oxazole" translatable="true">Океазоло</string>
-    <string name="ui_ring_thiazole" translatable="true">Триазоль</string>
     <!-- StructureSearch chains -->
-    <string name="ui_chain_ethyl" translatable="true">Этиловая цепь</string>
-    <string name="ui_chain_propyl" translatable="true">Пропилцевая цепь</string>
-    <string name="ui_chain_butyl" translatable="true">Мягкая цепь</string>
-    <string name="ui_chain_hexyl" translatable="true">Гексилцепь</string>
-    <string name="ui_chain_carbonyl" translatable="true">Карбонил</string>
-    <string name="ui_chain_nitrile" translatable="true">Нитрил</string>
-    <string name="ui_chain_hydroxyl" translatable="true">Гидроксил</string>
-    <string name="ui_chain_amino" translatable="true">Амино</string>
     <!-- StructureSearch warnings -->
-    <string name="ui_structure_warning_no_bonds" translatable="true">Добавьте хотя бы одну облигацию, чтобы PubChem мог сравнить структуру.</string>
-    <string name="ui_structure_warning_disconnected" translatable="true">Подключите все фрагменты перед поиском.</string>
-    <string name="ui_structure_warning_large" translatable="true">Очень большие рисунки могут быть медленными или могут быть отклонены PubChem.</string>
-    <string name="ui_structure_warning_aromatic" translatable="true">Ароматические облигации экспортируются как 4 типа ароматических облигаций V2000.</string>
     <!-- FormulaParser validation messages -->
-    <string name="ui_formula_parser_empty" translatable="true">Введите формулу</string>
-    <string name="ui_formula_parser_invalid_char" translatable="true">Не удалось разобрать формулу около \'%1$s\'</string>
-    <string name="ui_formula_parser_unparseable" translatable="true">Не удалось разобрать формулу</string>
-    <string name="ui_formula_parser_zero_count" translatable="true">Количество элементов должно быть больше нуля</string>
-    <string name="ui_formula_parser_invalid_multiplier" translatable="true">Неверный ведущий мультипликатор</string>
-    <string name="ui_formula_parser_multiplier_empty" translatable="true">За множителем должна следовать формула</string>
-    <string name="ui_formula_parser_invalid_character" translatable="true">Недопустимый символ формулы \'%1$s\'</string>
-    <string name="ui_formula_parser_unclosed_group" translatable="true">Незакрытая группа</string>
-    <string name="ui_formula_parser_unmatched_group" translatable="true">Закрытие группы без совпадения</string>
     <!-- StructureStatus labels -->
     <string name="ui_structure_status_pubchem_3d" translatable="true">Сопровождающий PubChem 3D</string>
     <string name="ui_structure_status_generated_fallback" translatable="true">Сгенерированный резервный</string>
@@ -1141,8 +1075,6 @@
     <string name="ui_source_pubchem_pug_view" translatable="true">PubChem PUG View</string>
     <string name="ui_source_nci_cadd_resolver" translatable="true">NCI/CADD Resolver</string>
     <string name="ui_source_unece_ghs" translatable="true">UNECE GHS</string>
-    <string name="ui_source_android_offline_first" translatable="true">Сначала Android оффлайн</string>
-    <string name="ui_source_pubchem_ghs" translatable="true">PubChem GHS Классификация</string>
     <string name="ui_credit_github_repository" translatable="true">GitHub repository</string>
     <string name="ui_credit_latest_release" translatable="true">Latest release</string>
     <string name="ui_credit_wiki" translatable="true">Wiki</string>
@@ -1226,7 +1158,6 @@
     <string name="ui_mw" translatable="true">MW %1$s</string>
     <string name="ui_charge_value" translatable="true">заряд %1$s</string>
     <!-- SdfFallback -->
-    <string name="ui_sdf_fallback_message" translatable="true">Генерируется оценка из %1$s с помощью резолвера NCI/CADD.</string>
     <!-- SearchUi info dialogs -->
     <string name="ui_info_iupac_name" translatable="true">Название IUPAC</string>
     <string name="ui_info_iupac_name_body" translatable="true">Систематическое название, присвоенное Международному союзу по химии и применяемой химии, уникально описывает структуру с использованием стандартной конвенции о наименовании.</string>
@@ -1522,13 +1453,13 @@
     <string name="ui_smiles_info_limitations_body" translatable="true">Только SMILES строки, признанные PubChem, могут быть визуализированы.</string>
     <!-- ToolsScreen InfoDialog: Reaction Balancer -->
     <string name="ui_balancer_info_how_to_enter_term" translatable="true">Как ввести уравнения</string>
-    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Введите реагенты слева и продукты справа, разделённые символом \'⟶\'. Соединения разделяйте знаком \'+\'. Пример: H2 + O2 ⟶ H2O</string>
+    <string name="ui_balancer_info_how_to_enter_body" translatable="true">Введите реагенты слева, продукты справа, разделяя их «⟶». Вещества разделяйте «+». Пример: H2 + O2 ⟶ H2O. Заряд пишется после формулы: Fe3+, OH- или SO4^2-, если заряд содержит больше одной цифры.</string>
     <string name="ui_balancer_info_coefficients_term" translatable="true">Коэффициенты</string>
     <string name="ui_balancer_info_coefficients_body" translatable="true">Не вводите коэффициенты. Приложение определит их само. H2 + O2 ⟶ H2O, а не 2H2 + O2 ⟶ 2H2O.</string>
     <string name="ui_balancer_info_how_it_works_term" translatable="true">Как это работает</string>
     <string name="ui_balancer_info_how_it_works_body" translatable="true">Балансировщик собирает матрицу элементов и решает систему с использованием Гауссового исключения с точной рациональной арифметикой для нахождения целочисленных коэффициентов.</string>
     <string name="ui_balancer_info_supported_formulas_term" translatable="true">Поддерживаемые формулы</string>
-    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Поддерживаются стандартные молекулярные формулы с круглыми скобками, например Ca(OH)2, Al2(SO4)3.</string>
+    <string name="ui_balancer_info_supported_formulas_body" translatable="true">Поддерживаются стандартные формулы со скобками, например Ca(OH)2, Al2(SO4)3. Число атомов показывается нижним индексом, а заряд — верхним, поэтому Fe3+ + 3OH- ⟶ Fe(OH)3 уравнивается и по заряду.</string>
     <string name="ui_balancer_info_limitations_body" translatable="true">Уравнения, которые не могут быть сбалансированы целыми стехиометрическими коэффициентами (например, некоторые окислительно-восстановительные реакции, требующие метода полуреакций), могут быть решены некорректно.</string>
     <string name="ui_balancer_info_verification_term" translatable="true">Проверка</string>
     <string name="ui_balancer_info_verification_body" translatable="true">Таблица подсчета элементов ниже результата показывает, что атомы сохранены. Вы можете проверить баланс вручную.</string>
@@ -1584,8 +1515,6 @@
     <string name="ui_error_draw_structure_first" translatable="true">Нарисуйте или импортируйте структуру перед очисткой.</string>
     <string name="ui_error_paste_structure_first" translatable="true">Сначала вставьте SMILES, InChI или molfile.</string>
     <string name="ui_error_no_models_returned" translatable="true">Модели не получены. Остаются значения по умолчанию.</string>
-    <string name="ui_error_chemical_not_found_try_other" translatable="true">Химическое соединение не найдено. Попробуйте другое название или написание.</string>
-    <string name="ui_error_not_found" translatable="true">Не найдено</string>
     <string name="ui_error_could_not_load_compound" translatable="true">Не удалось загрузить соединение (CID %1$d).</string>
     <string name="ui_error_could_not_clean" translatable="true">Не удалось очистить эту структуру.</string>
     <string name="ui_error_no_structure_matches" translatable="true">Совпадающие структуры не найдены.</string>
@@ -1633,24 +1562,18 @@
     <string name="ui_prop_covalent_units" translatable="true">Ковалентно связанные единицы</string>
     <string name="ui_prop_hbond_acceptors" translatable="true">Акцепторы водородных связей</string>
     <string name="ui_filter_includes_s" translatable="true">Включает %1$s</string>
-    <string name="ui_filter_no_filters" translatable="true">Нет фильтров</string>
     <string name="ui_prop_exact_mass" translatable="true">Точная масса</string>
     <string name="ui_saved_search_count_one" translatable="true">1 сохранённый поиск</string>
     <string name="ui_prop_monoisotopic_mass" translatable="true">Моноизотопная масса</string>
-    <string name="ui_db_summary_ions" translatable="true">Ионы</string>
-    <string name="ui_group_period_d" translatable="true">Группа %1$d, период %2$d</string>
     <string name="ui_prop_count_total" translatable="true">всего %1$d</string>
     <string name="ui_filter_has_ghs" translatable="true">Есть GHS</string>
-    <string name="ui_db_summary_reactions" translatable="true">Реакции</string>
     <string name="ui_prop_hbond_donors" translatable="true">Доноры водородных связей</string>
     <string name="ui_prop_donor_features_3d" translatable="true">3D-характеристики доноров</string>
     <string name="ui_filter_mw_le_s" translatable="true">ММ &lt;= %1$s</string>
     <string name="ui_prop_count_defined" translatable="true">определено: %1$d</string>
     <string name="ui_prop_effective_rotors_3d" translatable="true">Эффективные 3D-ротаторы</string>
-    <string name="ui_db_summary_substances" translatable="true">Вещества</string>
     <string name="ui_prop_heavy_atom_count" translatable="true">Число тяжёлых атомов</string>
     <string name="ui_prop_conformer_count_3d" translatable="true">Число 3D-конформеров</string>
-    <string name="ui_db_summary_functional_groups" translatable="true">Функциональные группы</string>
     <string name="ui_filter_has_3d" translatable="true">Есть 3D</string>
     <string name="ui_filter_charge_s" translatable="true">Заряд %1$s</string>
     <string name="ui_prop_conformer_rmsd" translatable="true">RMSD конформера</string>
@@ -1667,7 +1590,6 @@
     <string name="ui_reactant_n">Реагент %1$d</string>
     <string name="ui_add_reactant">Добавить реагент</string>
     <string name="ui_predict_reaction">Предсказать продукты</string>
-    <string name="ui_error_enter_two_reactants">Введите два реагента.</string>
     <string name="ui_error_enter_reactant" translatable="true">Введите хотя бы один реагент.</string>
     <string name="ui_pred_rule_decomposition" translatable="true">Правило разложения</string>
     <string name="ui_pred_note_oxygen_gas" translatable="true">газообразный кислород</string>
@@ -1703,18 +1625,15 @@
     <string name="ui_copied_summary">Сводка скопирована</string>
     <string name="ui_consumption_label">израсходовано %1$s%%</string>
     <string name="ui_atom_economy_label">Атомная экономия: %1$s%%</string>
-    <string name="ui_widget_name_placeholder" translatable="true">Открыть ChemSearch…</string>
     <string name="ui_widget_random_refresh" translatable="true">Новое случайное соединение</string>
     <string name="ui_widget_todays_pick" translatable="true">Выбор дня</string>
     <string name="ui_widget_random_tap_refresh" translatable="true">Нажмите «Обновить» для другого</string>
-    <string name="ui_widget_refresh" translatable="true">Обновить</string>
     <string name="ui_section_what_to_search" translatable="true">Что искать</string>
     <string name="ui_section_narrow_by" translatable="true">Уточнить по</string>
     <string name="ui_section_properties" translatable="true">Свойства</string>
     <string name="ui_section_results" translatable="true">Результаты</string>
     <string name="ui_name_contains" translatable="true">Имя содержит</string>
     <string name="ui_name_contains_hint" translatable="true">напр. acid или benz</string>
-    <string name="ui_filters_active_count" translatable="true">%1$d активных</string>
     <string name="ui_filter_name_contains_s" translatable="true">имя: %1$s</string>
     <string name="ui_results_limit_n" translatable="true">Показать %1$d</string>
     <string name="ui_widget_daily_desc" translatable="true">Вещество дня - новое вещество каждый день</string>
@@ -1725,7 +1644,6 @@
     <string name="ui_copied_short" translatable="true">Скопировано</string>
     <string name="ui_copy_row_values" translatable="true">Копировать все значения этой строки</string>
     <string name="ui_structure_search_summary" translatable="true">Режим %1$s · %2$d%% сходства · %3$d результатов</string>
-    <string name="ui_structure_search_add_mode_chip" translatable="true">Добавить режим %1$s</string>
     <string name="ui_structure_search_import_hint" translatable="true">Вставьте SMILES, например CCO или CC(=O)O, InChI или файл MOL V2000</string>
     <string name="ui_faq_widget_daily_q" translatable="true">В чём разница между двумя виджетами?</string>
     <string name="ui_faq_widget_daily_a" translatable="true">Виджет «Соединение дня» определяет свой выбор по календарной дате, поэтому весь день показывает одно и то же соединение и меняется в полночь. Виджет «Случайное соединение» выбирает по требованию — нажмите его кнопку обновления для нового в любой момент.</string>
@@ -1735,17 +1653,7 @@
     <string name="ui_faq_database_size_a" translatable="true">Она включает 1532 веществ, 211 ионов, 122 функциональную группу и 326 реакций, всё доступно офлайн. 118 элементов периодической таблицы находятся в самой таблице, поэтому эти два справочника никогда не дублируют друг друга.</string>
     <string name="ui_faq_languages_q" translatable="true">Какие языки поддерживает ChemSearch?</string>
     <string name="ui_faq_languages_a" translatable="true">Интерфейс полностью переведён на 15 языков: бенгальский, датский, немецкий, греческий, испанский, финский, французский, итальянский, японский, нидерландский, норвежский, польский, португальский, русский и шведский. Изменить можно в любой момент в Настройки > Язык.</string>
-    <string name="ui_whats_new_section_features" translatable="true">Новые функции</string>
     <string name="ui_section_whats_new" translatable="true">Что нового</string>
-    <string name="ui_whats_new_intro_database" translatable="true">Добавлены спектры соединений и значительно расширена справочная химическая база данных</string>
-    <string name="ui_whats_new_bullet_spectral" translatable="true">Спектральные данные: для соединений теперь отображаются опубликованные спектры ЯМР, ИК, масс-, УФ- и рамановские спектры из PubChem.</string>
-    <string name="ui_whats_new_bullet_database_group" translatable="true">Расширенная справочная химическая база данных</string>
-    <string name="ui_whats_new_bullet_database" translatable="true">Вещества: расширено с 575 до 1532 записей, включая кислоты, соли, оксиды, руды, полимеры, биомолекулы, лекарства, красители и другое. Поиск по названию, синониму или формуле, полностью офлайн.</string>
-    <string name="ui_whats_new_bullet_ions" translatable="true">Ионы: расширено с 108 до 211 записей, включая распространённые катионы и анионы.</string>
-    <string name="ui_whats_new_bullet_functional_groups" translatable="true">Функциональные группы: расширено с 71 до 122 записей для быстрой справки по органической химии.</string>
-    <string name="ui_whats_new_bullet_reactions" translatable="true">Реакции: расширено с 149 до 326 записей, что даёт офлайн-предсказателю реакций более широкий охват.</string>
-    <string name="ui_whats_new_section_changes" translatable="true">Изменения</string>
-    <string name="ui_whats_new_bullet_cards_default" translatable="true">Режим карточек: теперь отключён по умолчанию — более плоский и плотный макет. Включается в настройках.</string>
     <string name="ui_error_search_not_found_s" translatable="true">Совпадения для “%1$s” в PubChem не найдено. Попробуйте другое название, номер CAS или проверьте написание.</string>
     <string name="ui_error_search_throttled" translatable="true">PubChem сейчас ограничивает количество запросов. Подождите несколько секунд и попробуйте снова.</string>
     <string name="ui_error_search_timeout" translatable="true">PubChem отвечал слишком долго. Попробуйте снова — очень сложные запросы могут превысить лимит времени.</string>
@@ -1767,6 +1675,10 @@
     <string name="ui_about_whats_new_s" translatable="true">Новое в версии %1$s</string>
     <string name="ui_trend_top_elements" translatable="true">Топ-5 элементов</string>
     <string name="ui_compound_of_the_day" translatable="true">СОЕДИНЕНИЕ ДНЯ</string>
+    <string name="ui_compound_of_the_day_card" translatable="true">Соединение дня</string>
+    <string name="ui_subtitle_compound_of_the_day_card" translatable="true">Показывать карточку дня на экране поиска</string>
+    <string name="ui_dismiss_compound_of_the_day" translatable="true">Скрыть соединение дня</string>
+    <string name="ui_compound_of_the_day_hidden" translatable="true">Карточка «Соединение дня» скрыта</string>
     <string name="ui_temperature_unit" translatable="true">Единица температуры</string>
     <string name="ui_subtitle_temperature_unit" translatable="true">Используется для температур плавления и кипения в деталях элементов и трендах</string>
     <string name="ui_copy_formula" translatable="true">Копировать формулу</string>
@@ -1787,16 +1699,60 @@
     <string name="ui_offline_test_mode_footer" translatable="true">Результаты детерминированные: одинаковый запрос всегда даёт одинаковое тестовое соединение, поэтому состояния интерфейса воспроизводимы. Пока этот режим включён, ничего не покидает устройство.</string>
     <string name="ui_offline_test_mode_badge" translatable="true">БЕЗ СЕТИ</string>
     <string name="ui_offline_test_mode_active_banner" translatable="true">Автономный тестовый режим активен: все результаты на этом экране — имитированные фиктивные данные</string>
-    <string name="ui_offline_test_mode_active_note" translatable="true">Все результаты имитированы</string>
     <string name="ui_spectral_information" translatable="true">Спектральная информация</string>
     <string name="ui_loading_pubchem_spectra" translatable="true">Загрузка спектров PubChem...</string>
     <string name="ui_source_pubchem_spectra" translatable="true">Источник: коллекции спектров PubChem</string>
     <string name="ui_info_spectral_what_body" translatable="true">Экспериментальные спектры, опубликованные в PubChem, сгруппированные по методу (NMR, MS, IR, UV, Raman). Значения взяты из первоисточника, поэтому приборы, растворители и единицы измерения различаются между записями.</string>
     <string name="ui_info_spectral_why_body" translatable="true">Не у всех веществ есть опубликованные спектры. Если в PubChem их нет, этот раздел остаётся скрытым; на странице вещества в PubChem по-прежнему перечислено всё доступное.</string>
+    <plurals name="ui_element_count">
+        <item quantity="one">%1$d элемент</item>
+        <item quantity="few">%1$d элемента</item>
+        <item quantity="many">%1$d элементов</item>
+        <item quantity="other">%1$d элемента</item>
+    </plurals>
+    <plurals name="ui_lines_captured">
+        <item quantity="one">%1$d строка записана</item>
+        <item quantity="few">%1$d строки записано</item>
+        <item quantity="many">%1$d строк записано</item>
+        <item quantity="other">%1$d строки записано</item>
+    </plurals>
+    <plurals name="ui_matches_count">
+        <item quantity="one">%1$d совпадение</item>
+        <item quantity="few">%1$d совпадения</item>
+        <item quantity="many">%1$d совпадений</item>
+        <item quantity="other">%1$d совпадения</item>
+    </plurals>
+    <plurals name="ui_matches_found">
+        <item quantity="one">Найдено %1$d совпадение</item>
+        <item quantity="few">Найдено %1$d совпадения</item>
+        <item quantity="many">Найдено %1$d совпадений</item>
+        <item quantity="other">Найдено %1$d совпадения</item>
+    </plurals>
+    <plurals name="ui_matching_entries">
+        <item quantity="one">%1$d подходящая запись</item>
+        <item quantity="few">%1$d подходящие записи</item>
+        <item quantity="many">%1$d подходящих записей</item>
+        <item quantity="other">%1$d подходящей записи</item>
+    </plurals>
     <plurals name="ui_crash_reports_count">
         <item quantity="one">%1$d отчёт о сбое</item>
         <item quantity="few">%1$d отчёта о сбое</item>
         <item quantity="many">%1$d отчётов о сбое</item>
         <item quantity="other">%1$d отчёта о сбое</item>
     </plurals>
+    <string name="ui_whats_new_intro_11606" translatable="true">Исправления читаемости, надёжности и сохранности данных во всём приложении</string>
+    <string name="ui_whats_new_section_changes" translatable="true">Улучшения и исправления</string>
+    <string name="ui_whats_new_bullet_undo" translatable="true">При удалении недавнего запроса, избранного или офлайн-копии в панели уведомлений появляется «Отменить», и запись возвращается.</string>
+    <string name="ui_whats_new_bullet_ionic_equations" translatable="true">Балансировщик считает Fe3+ и OH- ионами, поэтому уравнения вида Fe3+ + 3OH- → Fe(OH)3 уравниваются, а заряды показываются верхним индексом, а не как число атомов.</string>
+    <string name="ui_whats_new_bullet_elemental_colors" translatable="true">Цвета элементов скорректированы по контрасту, поэтому водород, углерод и металлы остаются видны в светлой и тёмной теме.</string>
+    <string name="ui_whats_new_bullet_suggestions" translatable="true">Подсказки поиска открываются прямо под полем поиска, а не поверх страницы.</string>
+    <string name="ui_whats_new_bullet_cache_safety" translatable="true">Очистка кэша удаляет только соединения, сохранённые ChemSearch, даже при своей папке кэша.</string>
+    <string name="ui_whats_new_bullet_widgets" translatable="true">Каждый виджет на главном экране открывает своё соединение, а поворот экрана больше не повторяет поиск из виджета или ярлыка.</string>
+    <string name="ui_whats_new_bullet_timeout_handling" translatable="true">Медленные ответы считаются повторяемыми тайм-аутами, а неудачные сохранения и запросы показывают правильную важность.</string>
+    <string name="ui_whats_new_bullet_recent_days" translatable="true">Группы «7 дней» и «30 дней» в истории теперь включают граничный день.</string>
+    <string name="ui_whats_new_bullet_library_filter" translatable="true">Изменение избранного больше не сбрасывает фильтр и сортировку.</string>
+    <string name="ui_whats_new_bullet_reference_back" translatable="true">Страницы элемента и записи базы больше не показывают две стрелки назад.</string>
+    <string name="ui_whats_new_bullet_backup" translatable="true">Восстановление резервной копии больше не возвращает наполовину применённые настройки.</string>
+    <string name="ui_whats_new_bullet_startup" translatable="true">Офлайн-база загружается в фоне, а десятичные числа сохраняют один разделитель в любом языке.</string>
+    <string name="ui_whats_new_bullet_layout" translatable="true">Кнопка случайного соединения больше не закрывает последнюю строку, а TalkBack читает каждую вкладку один раз.</string>
 </resources>

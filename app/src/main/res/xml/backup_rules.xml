@@ -1,11 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?><!--
-   Sample backup rules file; uncomment and customize as necessary.
-   See https://developer.android.com/guide/topics/data/autobackup
-   for details.
-   Note: This file is ignored for devices older than API 31
-   See https://developer.android.com/about/versions/12/backup-restore
+   Auto Backup rules (API 26-30) for ChemSearch.
+
+   Settings live in two stores that must stay in sync:
+     * SharedPreferences (chemsearch_prefs.xml) — legacy source of truth, also
+       holds the encrypted AI provider keys and the favorites/history JSON.
+     * DataStore (files/datastore/chemsearch_settings.preferences_pb) — the
+       durable mirror of the same settings.
+
+   Both are excluded on purpose: AI keys are encrypted with an Android Keystore
+   key that is never restored, so restoring the preferences would leave
+   undecryptable values behind. Restoring only the DataStore mirror is worse:
+   it reinstates a partial settings snapshot (theme, language, welcome_skipped,
+   description source) on top of a fresh install, which skipped onboarding and
+   left the AI description source selected with no provider key. Users move
+   their data with the explicit Settings/Library JSON export instead.
 -->
 <full-backup-content>
     <exclude domain="sharedpref" path="chemsearch_prefs.xml" />
+    <exclude domain="file" path="datastore/" />
     <exclude domain="file" path="crash_logs/" />
 </full-backup-content>

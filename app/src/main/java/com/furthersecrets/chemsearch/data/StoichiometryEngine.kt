@@ -54,7 +54,7 @@ object StoichiometryEngine {
         return if (rounded == kotlin.math.floor(rounded)) {
             rounded.toLong().toString()
         } else {
-            "%.6f".format(rounded).trimEnd('0').trimEnd('.')
+            formatDecimal(rounded, 6).trimEnd('0').trimEnd('.')
         }
     }
 

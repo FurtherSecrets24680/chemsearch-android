@@ -77,6 +77,9 @@ class SettingsManager(
     private val _cardsEnabled = MutableStateFlow(prefs.getBoolean("cards_enabled", false))
     val cardsEnabled: StateFlow<Boolean> = _cardsEnabled.asStateFlow()
 
+    private val _compoundOfDayHidden = MutableStateFlow(settingsRepository.savedCompoundOfDayHidden())
+    val compoundOfDayHidden: StateFlow<Boolean> = _compoundOfDayHidden.asStateFlow()
+
     private val _appLanguage = MutableStateFlow(
         AppLanguage.fromPreferenceKey(prefs.getString("language", AppLanguage.SYSTEM.preferenceKey))
     )
@@ -113,7 +116,9 @@ class SettingsManager(
             _reduceMotion.value = settings.reduceMotion
             _highContrastOutlines.value = settings.highContrastOutlines
             _cardsEnabled.value = settings.cardsEnabled
+            _compoundOfDayHidden.value = settings.compoundOfDayHidden
             _appLanguage.value = settings.language
+            _temperatureUnit.value = settings.temperatureUnit
             onSnapshot(settings)
         }
     }
@@ -194,6 +199,11 @@ class SettingsManager(
         settingsRepository.setCardsEnabled(enabled)
     }
 
+    fun setCompoundOfDayHidden(hidden: Boolean) {
+        _compoundOfDayHidden.value = hidden
+        settingsRepository.setCompoundOfDayHidden(hidden)
+    }
+
     fun setAppLanguage(language: AppLanguage) {
         _appLanguage.value = language
         settingsRepository.setAppLanguage(language)
@@ -236,6 +246,8 @@ class SettingsManager(
         _reduceMotion.value = prefs.getBoolean("reduce_motion", false)
         _highContrastOutlines.value = prefs.getBoolean("high_contrast_outlines", false)
         _cardsEnabled.value = prefs.getBoolean("cards_enabled", false)
+        _compoundOfDayHidden.value = settingsRepository.savedCompoundOfDayHidden()
+        _temperatureUnit.value = settingsRepository.savedTemperatureUnit()
         _appLanguage.value = AppLanguage.fromPreferenceKey(
             prefs.getString("language", AppLanguage.SYSTEM.preferenceKey)
         )

@@ -138,6 +138,14 @@ class SettingsRepository(
         DebugLog.d("ChemSearch", "Cards → ${if (enabled) "on" else "off"}")
     }
 
+    fun setCompoundOfDayHidden(hidden: Boolean) {
+        prefs.edit().putBoolean(PREF_COMPOUND_OF_DAY_HIDDEN, hidden).apply()
+        scope.launch { settingsStore.setCompoundOfDayHidden(hidden) }
+        DebugLog.d("ChemSearch", "Compound of the day card → ${if (hidden) "hidden" else "shown"}")
+    }
+
+    fun savedCompoundOfDayHidden(): Boolean = prefs.getBoolean(PREF_COMPOUND_OF_DAY_HIDDEN, false)
+
     fun setAppLanguage(language: AppLanguage) {
         prefs.edit().putString("language", language.preferenceKey).apply()
         scope.launch { settingsStore.setLanguage(language) }
